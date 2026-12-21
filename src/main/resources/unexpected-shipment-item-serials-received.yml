@@ -1,0 +1,26 @@
+databaseChangeLog:
+
+  - changeSet:
+      id: create_unexpected_shipment_item_serials_received_table
+      author: mileg
+      changes:
+        - createTable:
+            tableName: unexpected_shipment_item_serials_received
+            columns:
+              - column:
+                  constraints:
+                    nullable: false
+                  name: unexpected_shipment_item_id
+                  type: BIGINT
+              - column:
+                  name: serial_number
+                  type: VARCHAR(40)
+                  constraints:
+                    nullable: false
+            foreignKeys:
+              - foreignKey:
+                  constraintName: fk_unexpected_shipment_item_serials_received
+                  referencedTableName: unexpected_shipment_item
+                  referencedColumnNames: id
+                  baseColumnNames: unexpected_shipment_item_id
+

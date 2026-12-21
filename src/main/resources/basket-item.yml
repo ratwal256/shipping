@@ -1,0 +1,83 @@
+databaseChangeLog:
+  - changeSet:
+      id: 1671108854065-2
+      author: mileg
+      changes:
+        - createSequence:
+            dataType: bigint
+            incrementBy: 1
+            minValue: 1
+            sequenceName: basket_item_id_seq
+            startValue: 1
+
+  - changeSet:
+      id: 1671108854065-4
+      author: mileg
+      changes:
+        - createTable:
+            columns:
+              - column:
+                  constraints:
+                    nullable: false
+                    primaryKey: true
+                    primaryKeyName: basket_item_pkey
+                  name: id
+                  type: BIGINT
+              - column:
+                  constraints:
+                    nullable: false
+                  name: created_at
+                  type: TIMESTAMP WITHOUT TIME ZONE
+              - column:
+                  constraints:
+                    nullable: false
+                  name: created_by
+                  type: VARCHAR(255)
+              - column:
+                  constraints:
+                    nullable: false
+                  name: item_number
+                  type: VARCHAR(10)
+              - column:
+                  constraints:
+                    nullable: false
+                  name: quantity
+                  type: INTEGER
+              - column:
+                  name: updated_at
+                  type: TIMESTAMP WITHOUT TIME ZONE
+              - column:
+                  name: updated_by
+                  type: VARCHAR(255)
+              - column:
+                  constraints:
+                    nullable: false
+                  name: basket_id
+                  type: BIGINT
+            tableName: basket_item
+
+  - changeSet:
+      id: 1671108854065-8
+      author: mileg
+      changes:
+        - addForeignKeyConstraint:
+            baseColumnNames: basket_id
+            baseTableName: basket_item
+            constraintName: fk_basket_item_basket
+            referencedColumnNames: id
+            referencedTableName: basket
+            validate: true
+
+  - changeSet:
+      id: add-type-column
+      author: mileg
+      changes:
+        - addColumn:
+            tableName: basket_item
+            columns:
+              - column:
+                  name: type
+                  type: VARCHAR(25)
+                  constraints:
+                    nullable: false
+                  defaultValue: 'MANUAL_ORDER'

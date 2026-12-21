@@ -1,0 +1,1009 @@
+{
+    "openapi": "3.0.1",
+    "info": {
+        "description": "SMRBO Store Service",
+        "title": "store-service",
+        "version": "1.0.0-20231113091648-30"
+    },
+    "servers": [
+        {
+            "url": "https://store-service-dev.smrbo.np-nuuazure.dk",
+            "description": "Generated server url"
+        }
+    ],
+    "paths": {
+        "/v1/store": {
+            "get": {
+                "description": "Get all stores",
+                "operationId": "getAllStores",
+                "responses": {
+                    "200": {
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/StoreResponse"
+                                }
+                            }
+                        },
+                        "description": "OK"
+                    }
+                },
+                "security": [
+                    {
+                        "Azure_AD": [
+
+                        ],
+                        "bearerAuth": [
+
+                        ]
+                    }
+                ],
+                "tags": [
+                    "StoreManagement"
+                ]
+            },
+            "post": {
+                "description": "Create a store",
+                "operationId": "createStore",
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/StoreCreateRequest"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "responses": {
+                    "200": {
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/StoreResponse"
+                                }
+                            }
+                        },
+                        "description": "OK"
+                    }
+                },
+                "security": [
+                    {
+                        "Azure_AD": [
+
+                        ],
+                        "bearerAuth": [
+
+                        ]
+                    }
+                ],
+                "tags": [
+                    "StoreManagement"
+                ]
+            }
+        },
+        "/v1/store/upload": {
+            "post": {
+                "description": "Upload file from https://yousee.dk/hjaelp/_next/data/zfly5bKGo_CqvcUDmtVEz/butik.json",
+                "operationId": "uploadStoreData",
+                "requestBody": {
+                    "content": {
+                        "multipart/form-data": {
+                            "schema": {
+                                "type": "object",
+                                "properties": {
+                                    "file": {
+                                        "type": "string",
+                                        "format": "binary"
+                                    }
+                                },
+                                "required": [
+                                    "file"
+                                ]
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "type": "array",
+                                    "items": {
+                                        "$ref": "#/components/schemas/Store"
+                                    }
+                                }
+                            }
+                        },
+                        "description": "OK"
+                    }
+                },
+                "security": [
+                    {
+                        "Azure_AD": [
+
+                        ],
+                        "bearerAuth": [
+
+                        ]
+                    }
+                ],
+                "summary": "Upload JSON file with store info",
+                "tags": [
+                    "StoreManagement"
+                ]
+            }
+        },
+        "/v1/store/{aoId}": {
+            "delete": {
+                "description": "Delete a store",
+                "operationId": "deleteStore",
+                "parameters": [
+                    {
+                        "description": "AO id of a Store",
+                        "example": 7878,
+                        "in": "path",
+                        "name": "aoId",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/StoreResponse"
+                                }
+                            }
+                        },
+                        "description": "OK"
+                    }
+                },
+                "security": [
+                    {
+                        "Azure_AD": [
+
+                        ],
+                        "bearerAuth": [
+
+                        ]
+                    }
+                ],
+                "tags": [
+                    "StoreManagement"
+                ]
+            },
+            "get": {
+                "description": "Get a store by id",
+                "operationId": "findStore",
+                "parameters": [
+                    {
+                        "description": "Get Store by AO Id",
+                        "example": 7878,
+                        "in": "path",
+                        "name": "aoId",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/StoreResponse"
+                                }
+                            }
+                        },
+                        "description": "OK"
+                    }
+                },
+                "security": [
+                    {
+                        "Azure_AD": [
+
+                        ],
+                        "bearerAuth": [
+
+                        ]
+                    }
+                ],
+                "tags": [
+                    "StoreManagement"
+                ]
+            },
+            "put": {
+                "description": "Update a store",
+                "operationId": "updateStore",
+                "parameters": [
+                    {
+                        "description": "AO id of a Store",
+                        "example": 7878,
+                        "in": "path",
+                        "name": "aoId",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    }
+                ],
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/StoreUpdateRequest"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "responses": {
+                    "200": {
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/StoreResponse"
+                                }
+                            }
+                        },
+                        "description": "OK"
+                    }
+                },
+                "security": [
+                    {
+                        "Azure_AD": [
+
+                        ],
+                        "bearerAuth": [
+
+                        ]
+                    }
+                ],
+                "tags": [
+                    "StoreManagement"
+                ]
+            }
+        },
+        "/v1/stores": {
+            "get": {
+                "description": "Return a list of all stores for online",
+                "operationId": "getStoreListings",
+                "responses": {
+                    "200": {
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/StoreListingsResponse"
+                                }
+                            }
+                        },
+                        "description": "OK"
+                    }
+                },
+                "security": [
+                    {
+                        "Azure_AD": [
+                        ],
+                        "bearerAuth": [
+                        ]
+                    }
+                ],
+                "tags": [
+                    "StoreListings"
+                ]
+            }
+        },
+        "/v1/stores/planogram": {
+            "get": {
+                "description": "Return a list of all stores for online",
+                "operationId": "getStoreListings_1",
+                "responses": {
+                    "200": {
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/StoreListingsResponse"
+                                }
+                            }
+                        },
+                        "description": "OK"
+                    }
+                },
+                "security": [
+                    {
+                        "Azure_AD": [
+
+                        ],
+                        "bearerAuth": [
+
+                        ]
+                    }
+                ],
+                "tags": [
+                    "StoreListings"
+                ]
+            }
+        }
+    },
+    "components": {
+        "schemas": {
+            "Location": {
+                "required": [
+                    "lat",
+                    "lon"
+                ],
+                "type": "object",
+                "properties": {
+                    "lat": {
+                        "type": "string",
+                        "description": "Latitude",
+                        "example": "55.660422"
+                    },
+                    "lon": {
+                        "type": "string",
+                        "description": "Longitude",
+                        "example": "12.561734"
+                    }
+                },
+                "description": "The stores GPS coordinates"
+            },
+            "NonStandardOpeningHours": {
+                "required": [
+                    "date",
+                    "name"
+                ],
+                "type": "object",
+                "properties": {
+                    "aoId": {
+                        "$ref": "#/components/schemas/Store"
+                    },
+                    "closeTime": {
+                        "type": "string"
+                    },
+                    "closed": {
+                        "type": "boolean"
+                    },
+                    "date": {
+                        "type": "string",
+                        "format": "date"
+                    },
+                    "id": {
+                        "type": "integer",
+                        "format": "int64"
+                    },
+                    "name": {
+                        "maxLength": 255,
+                        "minLength": 0,
+                        "type": "string"
+                    },
+                    "openTime": {
+                        "type": "string"
+                    }
+                }
+            },
+            "NonStandardOpeningHoursRequest": {
+                "required": [
+                    "closed",
+                    "date",
+                    "name"
+                ],
+                "type": "object",
+                "properties": {
+                    "closeTime": {
+                        "type": "string"
+                    },
+                    "closed": {
+                        "type": "boolean",
+                        "description": "Is the store closed",
+                        "example": false
+                    },
+                    "date": {
+                        "type": "string",
+                        "description": "Date for this non standard opening hour",
+                        "format": "date",
+                        "example": "2023-12-25"
+                    },
+                    "name": {
+                        "type": "string",
+                        "description": "Name of the exception",
+                        "example": "Christmas"
+                    },
+                    "openTime": {
+                        "type": "string"
+                    }
+                },
+                "description": "Request to create a Store special day."
+            },
+            "OpeningHours": {
+                "required": [
+                    "weekday"
+                ],
+                "type": "object",
+                "properties": {
+                    "aoId": {
+                        "$ref": "#/components/schemas/Store"
+                    },
+                    "closeTime": {
+                        "type": "string"
+                    },
+                    "closed": {
+                        "type": "boolean"
+                    },
+                    "id": {
+                        "type": "integer",
+                        "format": "int64"
+                    },
+                    "openTime": {
+                        "type": "string"
+                    },
+                    "weekday": {
+                        "type": "string",
+                        "enum": [
+                            "MONDAY",
+                            "TUESDAY",
+                            "WEDNESDAY",
+                            "THURSDAY",
+                            "FRIDAY",
+                            "SATURDAY",
+                            "SUNDAY"
+                        ]
+                    }
+                }
+            },
+            "OpeningHoursRequest": {
+                "required": [
+                    "closed"
+                ],
+                "type": "object",
+                "properties": {
+                    "closeTime": {
+                        "type": "string"
+                    },
+                    "closed": {
+                        "type": "boolean",
+                        "description": "Is the store closed",
+                        "example": false
+                    },
+                    "openTime": {
+                        "type": "string"
+                    }
+                },
+                "description": "Request to create a Store Hours"
+            },
+            "Store": {
+                "required": [
+                    "aoId",
+                    "name"
+                ],
+                "type": "object",
+                "properties": {
+                    "address1": {
+                        "type": "string"
+                    },
+                    "address2": {
+                        "type": "string"
+                    },
+                    "aoId": {
+                        "type": "integer",
+                        "description": "AO ID",
+                        "format": "int32",
+                        "example": 7878
+                    },
+                    "city": {
+                        "type": "string"
+                    },
+                    "description": {
+                        "type": "string"
+                    },
+                    "email": {
+                        "maxLength": 255,
+                        "minLength": 0,
+                        "type": "string"
+                    },
+                    "endDate": {
+                        "type": "string",
+                        "format": "date"
+                    },
+                    "geoblock": {
+                        "maxLength": 255,
+                        "minLength": 0,
+                        "type": "string"
+                    },
+                    "irisLocationId": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "irisServiceId": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "latitude": {
+                        "type": "number",
+                        "format": "double"
+                    },
+                    "longitude": {
+                        "type": "number",
+                        "format": "double"
+                    },
+                    "name": {
+                        "maxLength": 255,
+                        "minLength": 0,
+                        "type": "string",
+                        "description": "Name of the store",
+                        "example": "YouSee Roskilde"
+                    },
+                    "nonStandardOpeningHours": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/NonStandardOpeningHours"
+                        }
+                    },
+                    "onlineStreetViewLink": {
+                        "type": "string"
+                    },
+                    "openingHours": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/OpeningHours"
+                        }
+                    },
+                    "phone": {
+                        "type": "string"
+                    },
+                    "postal": {
+                        "type": "string"
+                    },
+                    "startDate": {
+                        "type": "string",
+                        "format": "date"
+                    }
+                }
+            },
+            "StoreCreateRequest": {
+                "required": [
+                    "aoId",
+                    "email",
+                    "latitude",
+                    "longitude"
+                ],
+                "type": "object",
+                "properties": {
+                    "address1": {
+                        "type": "string",
+                        "description": "Street name and number",
+                        "example": "Hovedgaden 1"
+                    },
+                    "address2": {
+                        "type": "string",
+                        "description": "additional address information",
+                        "example": "Butik 1"
+                    },
+                    "aoId": {
+                        "type": "integer",
+                        "description": "AO Id",
+                        "format": "int32",
+                        "example": 600631
+                    },
+                    "city": {
+                        "type": "string",
+                        "description": "City",
+                        "example": "Copenhagen"
+                    },
+                    "description": {
+                        "type": "string",
+                        "description": "Description",
+                        "example": "Nuuday "
+                    },
+                    "email": {
+                        "type": "string",
+                        "description": "Email",
+                        "example": "aa@bb.com"
+                    },
+                    "geoblock": {
+                        "type": "string",
+                        "description": "Geo location",
+                        "example": "Syd- og Vestjylland"
+                    },
+                    "irisLocationId": {
+                        "type": "integer",
+                        "description": "Iris Location Id",
+                        "format": "int32",
+                        "example": 1234
+                    },
+                    "irisServiceId": {
+                        "type": "integer",
+                        "description": "Iris Service Id",
+                        "format": "int32",
+                        "example": 1234
+                    },
+                    "latitude": {
+                        "type": "number",
+                        "description": "Latitude",
+                        "format": "double",
+                        "example": 55.660422
+                    },
+                    "longitude": {
+                        "type": "number",
+                        "description": "Longitude",
+                        "format": "double",
+                        "example": 12.561734
+                    },
+                    "name": {
+                        "type": "string",
+                        "description": "Name of shop",
+                        "example": "Yousee"
+                    },
+                    "nonStandardOpeningHours": {
+                        "type": "array",
+                        "description": "The stores non standard opening hours",
+                        "items": {
+                            "$ref": "#/components/schemas/NonStandardOpeningHoursRequest"
+                        }
+                    },
+                    "onlineStreetViewLink": {
+                        "type": "string",
+                        "description": "Street view",
+                        "example": "https://goo.gl/maps/nFswNbxAF2SdSvgMA"
+                    },
+                    "openingHours": {
+                        "type": "object",
+                        "additionalProperties": {
+                            "$ref": "#/components/schemas/OpeningHoursRequest"
+                        },
+                        "description": "The stores opening hours"
+                    },
+                    "phone": {
+                        "type": "string",
+                        "description": "Phone number",
+                        "example": "12345678"
+                    },
+                    "postal": {
+                        "type": "string",
+                        "description": "Postal code",
+                        "example": "2100"
+                    }
+                },
+                "description": "Request to create a Store"
+            },
+            "StoreDetails": {
+                "required": [
+                    "aoId",
+                    "description",
+                    "name"
+                ],
+                "type": "object",
+                "properties": {
+                    "address1": {
+                        "type": "string"
+                    },
+                    "address2": {
+                        "type": "string"
+                    },
+                    "aoId": {
+                        "type": "integer",
+                        "description": "AO ID",
+                        "format": "int32",
+                        "example": 7878
+                    },
+                    "city": {
+                        "type": "string"
+                    },
+                    "description": {
+                        "type": "string",
+                        "description": "Longer description of the store for the website",
+                        "example": "This store..blabla."
+                    },
+                    "email": {
+                        "maxLength": 255,
+                        "minLength": 0,
+                        "type": "string"
+                    },
+                    "endDate": {
+                        "type": "string",
+                        "format": "date"
+                    },
+                    "geoblock": {
+                        "maxLength": 255,
+                        "minLength": 0,
+                        "type": "string"
+                    },
+                    "irisLocationId": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "irisServiceId": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "latitude": {
+                        "type": "number",
+                        "format": "double"
+                    },
+                    "longitude": {
+                        "type": "number",
+                        "format": "double"
+                    },
+                    "name": {
+                        "type": "string",
+                        "description": "Name of the store",
+                        "example": "YouSee Roskilde"
+                    },
+                    "nonStandardOpeningHours": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/NonStandardOpeningHours"
+                        }
+                    },
+                    "onlineStreetViewLink": {
+                        "type": "string"
+                    },
+                    "openingHours": {
+                        "type": "object",
+                        "additionalProperties": {
+                            "$ref": "#/components/schemas/OpeningHours"
+                        }
+                    },
+                    "phone": {
+                        "type": "string"
+                    },
+                    "postal": {
+                        "type": "string"
+                    },
+                    "startDate": {
+                        "type": "string",
+                        "format": "date"
+                    }
+                },
+                "description": "List of all stores and their information."
+            },
+            "StoreListing": {
+                "required": [
+                    "address1",
+                    "city",
+                    "description",
+                    "email",
+                    "id",
+                    "location",
+                    "name",
+                    "onlineStreetViewLink",
+                    "openingHours",
+                    "phoneNumber",
+                    "zipcode"
+                ],
+                "type": "object",
+                "properties": {
+                    "address1": {
+                        "type": "string",
+                        "description": "First address line for store",
+                        "example": "R\u00f8dovre Centrum 1, G, St."
+                    },
+                    "address2": {
+                        "type": "string",
+                        "description": "Second address line for store",
+                        "example": "Butik 51"
+                    },
+                    "city": {
+                        "type": "string",
+                        "description": "City name for the store",
+                        "example": "R\u00f8dovre"
+                    },
+                    "description": {
+                        "type": "string",
+                        "description": "Description of the store",
+                        "example": "I YouSee R\u00f8dovre Centrum tilbyder vi de bedste l\u00f8sninger indenfor tv, bredb\u00e5nd..."
+                    },
+                    "email": {
+                        "type": "string",
+                        "description": "Public contact e-mail for store",
+                        "example": "rodovre@yousee.dk"
+                    },
+                    "id": {
+                        "type": "string",
+                        "description": "Id of the store to be used as reference in stock system",
+                        "example": "7864"
+                    },
+                    "location": {
+                        "$ref": "#/components/schemas/Location"
+                    },
+                    "name": {
+                        "type": "string",
+                        "description": "Name of the store",
+                        "example": "YouSee R\u00f8dovre Centrum"
+                    },
+                    "onlineStreetViewLink": {
+                        "type": "string",
+                        "description": "Link to Google street view for store",
+                        "example": "https://goo.gl/maps/pfHkigpQE4k3qsRw9"
+                    },
+                    "openingHours": {
+                        "type": "array",
+                        "description": "Opening hours for the next 7 days",
+                        "items": {
+                            "$ref": "#/components/schemas/OpeningHours"
+                        }
+                    },
+                    "phoneNumber": {
+                        "type": "string",
+                        "description": "Public phone number for store",
+                        "example": "70 12 17 83"
+                    },
+                    "zipcode": {
+                        "type": "string",
+                        "description": "The postal code for the store",
+                        "example": "2610"
+                    }
+                },
+                "description": "List of all stores and their information."
+            },
+            "StoreListingsResponse": {
+                "type": "object",
+                "properties": {
+                    "stores": {
+                        "type": "array",
+                        "description": "List of all stores and their information.",
+                        "items": {
+                            "$ref": "#/components/schemas/StoreListing"
+                        }
+                    }
+                },
+                "description": "Response to Get All Stores"
+            },
+            "StoreResponse": {
+                "required": [
+                    "message",
+                    "result"
+                ],
+                "type": "object",
+                "properties": {
+                    "message": {
+                        "type": "string",
+                        "description": "A more detailed error message if result is not SUCCESS"
+                    },
+                    "result": {
+                        "type": "string",
+                        "description": "If result is INPUT_ERROR or INTERNAL_ERROR the message property will contain details about the error.",
+                        "enum": [
+                            "SUCCESS",
+                            "INPUT_ERROR",
+                            "INTERNAL_ERROR"
+                        ]
+                    },
+                    "stores": {
+                        "type": "array",
+                        "description": "List of all stores and their information.",
+                        "items": {
+                            "$ref": "#/components/schemas/StoreDetails"
+                        }
+                    },
+                    "trackingId": {
+                        "type": "string",
+                        "description": "Internal tracking id that can be used to identify the request in Grafana"
+                    }
+                },
+                "description": "Response to create a Store"
+            },
+            "StoreUpdateRequest": {
+                "required": [
+                    "email"
+                ],
+                "type": "object",
+                "properties": {
+                    "address1": {
+                        "type": "string",
+                        "description": "Street name and number",
+                        "example": "Hovedgaden 1"
+                    },
+                    "address2": {
+                        "type": "string",
+                        "description": "additional address information",
+                        "example": "Butik 1"
+                    },
+                    "city": {
+                        "type": "string",
+                        "description": "City",
+                        "example": "Copenhagen"
+                    },
+                    "description": {
+                        "type": "string",
+                        "description": "Description",
+                        "example": "Nuuday"
+                    },
+                    "email": {
+                        "type": "string",
+                        "description": "Email",
+                        "example": "aa@bb.com"
+                    },
+                    "geoblock": {
+                        "type": "string",
+                        "description": "Geo location",
+                        "example": "Syd- og Vestjylland"
+                    },
+                    "irisLocationId": {
+                        "type": "integer",
+                        "description": "Iris Location Id",
+                        "format": "int32"
+                    },
+                    "irisServiceId": {
+                        "type": "integer",
+                        "description": "Iris Service Id",
+                        "format": "int32"
+                    },
+                    "latitude": {
+                        "type": "number",
+                        "description": "Latitude",
+                        "format": "double",
+                        "example": 55.660422
+                    },
+                    "longitude": {
+                        "type": "number",
+                        "description": "Longitude",
+                        "format": "double",
+                        "example": 12.561734
+                    },
+                    "name": {
+                        "type": "string",
+                        "description": "Name of shop",
+                        "example": "Yousee"
+                    },
+                    "nonStandardOpeningHours": {
+                        "type": "array",
+                        "description": "The stores non standard opening hours",
+                        "items": {
+                            "$ref": "#/components/schemas/NonStandardOpeningHoursRequest"
+                        }
+                    },
+                    "onlineStreetViewLink": {
+                        "type": "string",
+                        "description": "Street view",
+                        "example": "https://goo.gl/maps/nFswNbxAF2SdSvgMA"
+                    },
+                    "openingHours": {
+                        "type": "object",
+                        "additionalProperties": {
+                            "$ref": "#/components/schemas/OpeningHoursRequest"
+                        },
+                        "description": "The stores opening hours"
+                    },
+                    "phone": {
+                        "type": "string",
+                        "description": "Phone number",
+                        "example": "12345678"
+                    },
+                    "postal": {
+                        "type": "string",
+                        "description": "Postal code",
+                        "example": "2100"
+                    }
+                },
+                "description": "Request to create a Store"
+            }
+        },
+        "securitySchemes": {
+            "Azure_AD": {
+                "flows": {
+                    "implicit": {
+                        "authorizationUrl": "https://login.microsoftonline.com/e8dcf6e6-3acc-4af9-9cb2-77f688cb688b/oauth2/v2.0/authorize/",
+                        "scopes": {
+
+                        }
+                    }
+                },
+                "type": "oauth2"
+            },
+            "bearerAuth": {
+                "bearerFormat": "JWT",
+                "scheme": "bearer",
+                "type": "http"
+            }
+        }
+    }
+}

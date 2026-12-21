@@ -1,0 +1,39 @@
+{{- if .Values.ingress.enabled -}}
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+    annotations:
+        kubernetes.io/tls-acme: "true"
+        cert-manager.io/issuer: letsencrypt
+        nginx.ingress.kubernetes.io/affinity: cookie
+        nginx.ingress.kubernetes.io/ssl-redirect: "true"
+        nginx.ingress.kubernetes.io/proxy-read-timeout: '{{.Values.ingress.timeout.read}}'
+        application_service: "{{ .Values.team.name }}"
+        spoc: "{{ .Values.team.spoc }}"
+
+    namespace: {{ .Release.Namespace }}
+    labels:
+        app: {{ template "fullname" . }}
+    name: {{ template "fullname" . }}
+spec:
+{{- if .Values.ingress.public }}
+    ingressClassName: nginx
+{{- else }}
+    ingressClassName: nginx-internal
+{{- end }}
+    tls:
+        - secretName: {{ template "fullname" . }}-cert
+          hosts:
+              - {{ template "fullname" . }}-{{ .Values.environment }}.{{ .Values.subDomain }}.{{ .Values.domain }}
+    rules:
+        - host: {{ template "fullname" . }}-{{ .Values.environment }}.{{ .Values.subDomain }}.{{ .Values.domain }}
+          http:
+              paths:
+                  - path: /
+                    pathType: ImplementationSpecific
+                    backend:
+                        service:
+                            name: {{ template "fullname" . }}
+                            port:
+                                number: {{ .Values.service.port }}
+{{- end }}

@@ -1,0 +1,336 @@
+{
+    "trackingId": "65086fc4ee193352767e91f31817be0c",
+    "result": "SUCCESS",
+    "message": "items found",
+    "inventoryList": [
+        {
+            "itemDetails": {
+                "itemNumber": "349439",
+                "description": "Airties YouSee WiFi Extender Dual 4930D",
+                "manufacturer": "AIRTIES KABLOSUZ ILE",
+                "productType": "Extenders",
+                "itemGroup": "AM35",
+                "itemGroupDescription": "Modem  og tilbehør",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "NONE",
+                "ean": "570724102009",
+                "automaticReplenishment": true,
+                "manualReplenishmentAllowed": true,
+                "costPrice": 274.76,
+                "backOrderAlwaysAllow": true,
+                "backOrderMaxCount": 6,
+                "backOrderFromDate": "2023-08-10"
+            },
+            "inStock": 3,
+            "storeItems": {
+                "7859": {
+                    "PENDING_SHIPMENT": [
+                        {
+                            "stockItemId": 212541,
+                            "storeId": 7859,
+                            "itemNumber": "349439",
+                            "location": "IN_STORE",
+                            "status": "PENDING_SHIPMENT",
+                            "items": []
+                        },
+                        {
+                            "stockItemId": 212562,
+                            "storeId": 7859,
+                            "itemNumber": "349439",
+                            "location": "IN_STORE",
+                            "status": "PENDING_SHIPMENT",
+                            "items": []
+                        },
+                        {
+                            "stockItemId": 212566,
+                            "storeId": 7859,
+                            "itemNumber": "349439",
+                            "location": "IN_STORE",
+                            "status": "PENDING_SHIPMENT",
+                            "items": []
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602360",
+                "description": "Apple 45mm Midnight Sport Band - Regular (Demo)",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Accessories",
+                "itemGroup": "AJ23",
+                "itemGroupDescription": "Mobiltilbehør  - Mobil tilbehør Diverse",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "NONE",
+                "ean": "194252625613",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 264.26
+            },
+            "inStock": 2,
+            "storeItems": {
+                "7859": {
+                    "PENDING_SHIPMENT": [
+                        {
+                            "stockItemId": 212537,
+                            "storeId": 7859,
+                            "itemNumber": "602360",
+                            "location": "IN_STORE",
+                            "status": "PENDING_SHIPMENT",
+                            "items": []
+                        },
+                        {
+                            "stockItemId": 212538,
+                            "storeId": 7859,
+                            "itemNumber": "602360",
+                            "location": "IN_STORE",
+                            "status": "PENDING_SHIPMENT",
+                            "items": []
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "600872",
+                "description": "Apple iPhone 12 | 12 Pro Silicone Case with MagSafe - Black",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Accessories",
+                "itemGroup": "AJ20",
+                "itemGroupDescription": "Mobiltilbehør  - Covers",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "NONE",
+                "ean": "194252169179",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 289.62
+            },
+            "inStock": 1,
+            "storeItems": {
+                "7859": {
+                    "PENDING_SHIPMENT": [
+                        {
+                            "stockItemId": 212549,
+                            "storeId": 7859,
+                            "itemNumber": "600872",
+                            "location": "IN_STORE",
+                            "status": "PENDING_SHIPMENT",
+                            "items": []
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "600282",
+                "description": "Demo iPhone SE 64GB Black",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "END_OF_SALES",
+                "itemSerialType": "IMEI",
+                "ean": "190199502635",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 2018
+            },
+            "inStock": 2,
+            "storeItems": {
+                "7859": {
+                    "PENDING_SHIPMENT": [
+                        {
+                            "stockItemId": 193429,
+                            "storeId": 7859,
+                            "itemNumber": "600282",
+                            "location": "IN_STORE",
+                            "status": "PENDING_SHIPMENT",
+                            "items": [
+                                {
+                                    "type": "IMEI",
+                                    "value": "356482100542414"
+                                }
+                            ]
+                        },
+                        {
+                            "stockItemId": 212545,
+                            "storeId": 7859,
+                            "itemNumber": "600282",
+                            "location": "IN_STORE",
+                            "status": "PENDING_SHIPMENT",
+                            "items": [
+                                {
+                                    "type": "IMEI",
+                                    "value": "357218607552335"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "600631",
+                "description": "iPhone 12 mini 64GB Red",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "END_OF_SALES",
+                "itemSerialType": "IMEI",
+                "ean": "194252013809",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 3854
+            },
+            "inStock": 1,
+            "storeItems": {
+                "7859": {
+                    "PENDING_SHIPMENT": [
+                        {
+                            "stockItemId": 194879,
+                            "storeId": 7859,
+                            "itemNumber": "600631",
+                            "location": "BACK_ROOM",
+                            "status": "PENDING_SHIPMENT",
+                            "items": [
+                                {
+                                    "type": "SERIALNO",
+                                    "value": "352986116114619"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "601575",
+                "description": "iPhone 13 128GB Midnat",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194252707203",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 5195
+            },
+            "inStock": 1,
+            "storeItems": {
+                "7859": {
+                    "PENDING_SHIPMENT": [
+                        {
+                            "stockItemId": 193879,
+                            "storeId": 7859,
+                            "itemNumber": "601575",
+                            "location": "IN_STORE",
+                            "status": "PENDING_SHIPMENT",
+                            "items": [
+                                {
+                                    "type": "IMEI",
+                                    "value": "357573873388743"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "601580",
+                "description": "iPhone 13 256GB Midnat",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194252708552",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 5921.97
+            },
+            "inStock": 1,
+            "storeItems": {
+                "7859": {
+                    "PENDING_SHIPMENT": [
+                        {
+                            "stockItemId": 193888,
+                            "storeId": 7859,
+                            "itemNumber": "601580",
+                            "location": "IN_STORE",
+                            "status": "PENDING_SHIPMENT",
+                            "items": [
+                                {
+                                    "type": "IMEI",
+                                    "value": "355178630911027"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602772",
+                "description": "JBL Tune 770NC, Over-ear ANC BT headphone, Black",
+                "manufacturer": "AURDEL DENMARK A/S",
+                "productType": "Accessories",
+                "itemGroup": "AJ24",
+                "itemGroupDescription": "Mobiltilbehør - Bluetooth headsets",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "NONE",
+                "ean": "6925281974526",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 0
+            },
+            "inStock": 4,
+            "storeItems": {
+                "7859": {
+                    "PENDING_SHIPMENT": [
+                        {
+                            "stockItemId": 212439,
+                            "storeId": 7859,
+                            "itemNumber": "602772",
+                            "location": "IN_STORE",
+                            "status": "PENDING_SHIPMENT",
+                            "items": []
+                        },
+                        {
+                            "stockItemId": 212440,
+                            "storeId": 7859,
+                            "itemNumber": "602772",
+                            "location": "IN_STORE",
+                            "status": "PENDING_SHIPMENT",
+                            "items": []
+                        },
+                        {
+                            "stockItemId": 212441,
+                            "storeId": 7859,
+                            "itemNumber": "602772",
+                            "location": "IN_STORE",
+                            "status": "PENDING_SHIPMENT",
+                            "items": []
+                        },
+                        {
+                            "stockItemId": 212442,
+                            "storeId": 7859,
+                            "itemNumber": "602772",
+                            "location": "IN_STORE",
+                            "status": "PENDING_SHIPMENT",
+                            "items": []
+                        }
+                    ]
+                }
+            }
+        }
+    ],
+    "pageNumber": 0,
+    "pageSize": 100,
+    "totalNumberOfPages": 1,
+    "totalNumberOfItems": 8,
+    "lastPage": true
+}

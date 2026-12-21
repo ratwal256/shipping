@@ -1,0 +1,108 @@
+databaseChangeLog:
+  - preConditions:
+      onFail: HALT
+      onError: HALT
+
+  - include:
+      file: shipment.yml
+      relativeToChangelogFile: true
+
+  - include:
+      file: shipment-item.yml
+      relativeToChangelogFile: true
+
+  - include:
+      file: store-order.yml
+      relativeToChangelogFile: true
+
+  - include:
+      file: store-order-item.yml
+      relativeToChangelogFile: true
+
+  - include:
+      file: basket.yml
+      relativeToChangelogFile: true
+
+  - include:
+      file: basket-item.yml
+      relativeToChangelogFile: true
+
+  - include:
+      file: customer-shipment.yml
+      relativeToChangelogFile: true
+
+  - include:
+      file: customer-shipment-item.yml
+      relativeToChangelogFile: true
+
+  - include:
+      file: store-shipment.yml
+      relativeToChangelogFile: true
+
+  - include:
+      file: store-order-item-shipment.yml
+      relativeToChangelogFile: true
+
+  - include:
+      file: store-order-item-shipment-serials.yml
+      relativeToChangelogFile: true
+
+  - include:
+      file: store-order-item-shipment-serials-received.yml
+      relativeToChangelogFile: true
+
+  - include:
+      file: unexpected-shipment-item.yml
+      relativeToChangelogFile: true
+
+  - include:
+      file: unexpected-shipment-item-serials-received.yml
+      relativeToChangelogFile: true
+
+  - include:
+      file: store-transfer-item.yml
+      relativeToChangelogFile: true
+
+  - include:
+      file: store-transfer-item-serials.yml
+      relativeToChangelogFile: true
+
+  - include:
+      file: store-transfer-item-serials-received.yml
+      relativeToChangelogFile: true
+
+  - include:
+      file: distribution-key.yml
+      relativeToChangelogFile: true
+
+  - include:
+      file: shipment-callback.yml
+      relativeToChangelogFile: true
+
+  - include:
+      file: shipment_address.yaml
+      relativeToChangelogFile: true
+
+  - include:
+      file: create-shipment.yml
+      relativeToChangelogFile: true
+
+  - include:
+      file: create-shipment-item.yml
+      relativeToChangelogFile: true
+
+  - include:
+      file: distribution-order.yml
+      relativeToChangelogFile: true
+
+  - include:
+      file: distribution-order-value.yml
+      relativeToChangelogFile: true
+
+  - include:
+      file: create-shipment-non-specific-item.yml
+      relativeToChangelogFile: true
+
+  - include:
+      file: customer-delivery-address.yml
+      relativeToChangelogFile: true

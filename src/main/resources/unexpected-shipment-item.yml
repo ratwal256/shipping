@@ -1,0 +1,56 @@
+databaseChangeLog:
+
+  - changeSet:
+      id: create-sequence
+      author: mileg
+      changes:
+        - createSequence:
+            cacheSize: 1
+            dataType: bigint
+            incrementBy: 1
+            sequenceName: unexpected_shipment_item_id_seq
+            startValue: 1
+
+  - changeSet:
+      id: create_unexpected_shipment_item_table
+      author: mileg
+      changes:
+        - createTable:
+            tableName: unexpected_shipment_item
+            columns:
+              - column:
+                  constraints:
+                    nullable: false
+                    primaryKey: true
+                    primaryKeyName: unexpected_shipment_item_pkey
+                  name: id
+                  type: BIGINT
+              - column:
+                  name: shipment_id
+                  type: INTEGER
+                  constraints:
+                    nullable: false
+              - column:
+                  name: received_quantity
+                  type: INTEGER
+                  constraints:
+                    nullable: false
+              - column:
+                  constraints:
+                    nullable: false
+                  name: item_number
+                  type: VARCHAR(10)
+              - column:
+                  name: updated_at
+                  type: TIMESTAMP WITHOUT TIME ZONE
+                  constraints:
+                    nullable: false
+              - column:
+                  name: created_at
+                  type: TIMESTAMP WITHOUT TIME ZONE
+                  constraints:
+                    nullable: false
+        - addUniqueConstraint:
+            columnNames: item_number, shipment_id
+            constraintName: uk_unexpected_shipment_item_shipment
+            tableName: unexpected_shipment_item

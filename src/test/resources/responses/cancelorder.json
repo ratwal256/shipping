@@ -1,0 +1,15 @@
+{
+    "cancelOrderLineResponseList": [
+        {
+            "cancelOrderLine": {
+                "quantity": 3,
+                "reference": "926fd85a-f284-4d41-b2a2-1bfe9cfd7789"
+            },
+            "newQuantity": 0,
+            "result": "CANCELLED"
+        }
+    ],
+    "message": "Order has been cancelled",
+    "result": "SUCCESS",
+    "trackingId": "string"
+}

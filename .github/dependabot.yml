@@ -1,0 +1,27 @@
+version: 2
+registries:
+  starters-repo:
+    type: maven-repository
+    url: https://maven.pkg.github.com/nuuday/smrbo-spring-boot-starters
+    username: "legart"
+    password: ${{ secrets.PACKAGES_TOKEN }}
+  plugin-repo:
+    type: maven-repository
+    url: https://maven.pkg.github.com/nuuday/smrbo-spring-boot-gradle-plugin
+    username: "legart"
+    password: ${{ secrets.PACKAGES_TOKEN }}
+updates:
+  - package-ecosystem: "gradle" # See documentation for possible values
+    directory: "/" # Location of package manifests
+    registries: "*"
+    schedule:
+      interval: "daily"
+    commit-message:
+      prefix: "chore"
+      include: "scope"
+
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      # Check for updates to GitHub Actions every weekday
+      interval: "daily"

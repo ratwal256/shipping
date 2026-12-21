@@ -1,0 +1,25 @@
+{
+    "trackingId": "65096f3dd74841f5bf85006f63d06a11",
+    "result": "SUCCESS",
+    "message": "EAN scanned but serial number required to get unit details",
+    "scanResult": "ITEM_FOUND",
+    "itemDetails": {
+        "itemNumber": "349439",
+        "description": "Airties YouSee WiFi Extender Dual 4930D",
+        "manufacturer": "AIRTIES KABLOSUZ ILE",
+        "productType": "Extenders",
+        "itemGroup": "AM35",
+        "itemGroupDescription": "Modem  og tilbehør",
+        "assortmentStatus": "ASSORTMENT",
+        "itemSerialType": "NONE",
+        "ean": "570724102009",
+        "automaticReplenishment": true,
+        "manualReplenishmentAllowed": true,
+        "costPrice": 274.76,
+        "currentValue": 274.76,
+        "backOrderAlwaysAllow": true,
+        "backOrderMaxCount": 6,
+        "backOrderFromDate": "2023-08-10",
+        "availabilityDate": "2023-08-14"
+    }
+}

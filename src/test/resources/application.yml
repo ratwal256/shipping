@@ -1,0 +1,80 @@
+spring:
+  application:
+    name: "shipping-service"
+
+  main:
+    allow-bean-definition-overriding: true
+
+  liquibase:
+    change-log: db-changelog.yml
+
+  config:
+    import: optional:configserver:http://localhost:8888
+
+  security:
+    issuers:
+      https://login.microsoftonline.com/e8dcf6e6-3acc-4af9-9cb2-77f688cb688b/v2.0,
+      https://login.microsoftonline.com/85ee6553-7e86-411e-ac41-09c9374b3253/v2.0,
+      https://sts.windows.net/85ee6553-7e86-411e-ac41-09c9374b3253/
+
+  cache:
+    type: hazelcast
+
+  cloud:
+    azure:
+      compatibility-verifier:
+        enabled: false
+
+  kafka:
+    client-id: shipping-service
+    template:
+      default-topic: shipment
+    producer:
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer
+      value-serializer: org.springframework.kafka.support.serializer.JsonSerializer
+    consumer:
+      key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      value-deserializer: org.springframework.kafka.support.serializer.JsonDeserializer
+      properties:
+        spring.json.trusted.packages: dk.nuuday.smrbo.*
+
+  jpa:
+    show-sql: false
+    hibernate:
+      ddl-auto: none
+
+swagger:
+  application:
+    description: SMRBO Shipping service
+
+iris:
+  endpoint: http://localhost:${wiremock.server.port}/mockIris
+
+store:
+  endpoint: http://localhost:${wiremock.server.port}/mockStore
+
+stock:
+  endpoint: http://localhost:${wiremock.server.port}/mockStock
+
+frontend-notifier-service:
+  endpoint: http://localhost:${wiremock.server.port}/mockFrontendNotifierService
+
+postnord:
+  endpoint: http://localhost:${wiremock.server.port}/mockPostnord
+
+logging:
+  level:
+    com.github.dockerjava.zerodep.shaded: INFO
+
+management:
+  tracing:
+    enabled: true
+    sampling:
+      probability: 0.0
+
+callback:
+  authentication:
+    "[localhost]":
+      url: http://localhost:${wiremock.server.port}/testtoken
+      parameters: >
+        {"username": "testuser", "password": "testpassword"}

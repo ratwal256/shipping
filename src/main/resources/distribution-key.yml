@@ -1,0 +1,138 @@
+databaseChangeLog:
+
+    - changeSet:
+        id: 1690405258222-11
+        author: M93335 (generated)
+        objectQuotingStrategy: QUOTE_ONLY_RESERVED_WORDS
+        changes:
+          - createTable:
+              columns:
+                - column:
+                    autoIncrement: true
+                    constraints:
+                      nullable: false
+                      primaryKey: true
+                      primaryKeyName: distribution_key_value_pkey
+                    name: id
+                    type: BIGINT
+                - column:
+                    constraints:
+                      nullable: false
+                    name: distribution_key_id
+                    type: BIGINT
+                - column:
+                    constraints:
+                      nullable: false
+                    name: key
+                    type: VARCHAR(10)
+                - column:
+                    constraints:
+                      nullable: false
+                    defaultValueNumeric: !!float '0'
+                    name: value
+                    type: BIGINT
+              tableName: distribution_key_value
+
+    - changeSet:
+        id: 1690405258222-12
+        author: M93335 (generated)
+        objectQuotingStrategy: QUOTE_ONLY_RESERVED_WORDS
+        changes:
+          - createTable:
+              columns:
+                - column:
+                    autoIncrement: true
+                    constraints:
+                      nullable: false
+                      primaryKey: true
+                      primaryKeyName: distribution_key_pkey
+                    name: id
+                    type: BIGINT
+                - column:
+                    constraints:
+                      nullable: false
+                    name: type
+                    type: VARCHAR(10)
+                - column:
+                    constraints:
+                      nullable: false
+                    name: name
+                    type: VARCHAR(255)
+                - column:
+                    constraints:
+                      nullable: false
+                    name: created_at
+                    type: TIMESTAMP WITHOUT TIME ZONE
+                - column:
+                    constraints:
+                      nullable: false
+                    name: created_by
+                    type: VARCHAR(255)
+                - column:
+                    constraints:
+                      nullable: false
+                    name: updated_at
+                    type: TIMESTAMP WITHOUT TIME ZONE
+                - column:
+                    constraints:
+                      nullable: false
+                    name: updated_by
+                    type: VARCHAR(255)
+                - column:
+                    name: note
+                    type: VARCHAR(255)
+              tableName: distribution_key
+
+
+    - changeSet:
+        id: 1690405258222-13
+        author: M93335 (generated)
+        objectQuotingStrategy: QUOTE_ONLY_RESERVED_WORDS
+        changes:
+          - addForeignKeyConstraint:
+              baseColumnNames: distribution_key_id
+              baseTableName: distribution_key_value
+              constraintName: fk_distribution_key_value_distribution_key
+              onDelete: NO ACTION
+              onUpdate: NO ACTION
+              referencedColumnNames: id
+              referencedTableName: distribution_key
+    - changeSet:
+            id: 1690405258222-14
+            author: M93335 (generated)
+            objectQuotingStrategy: QUOTE_ONLY_RESERVED_WORDS
+            changes:
+              - createSequence:
+                  cacheSize: 1
+                  cycle: false
+                  dataType: bigint
+                  incrementBy: 1
+                  maxValue: 9223372036854775807
+                  minValue: 1
+                  sequenceName: distribution_key_id_seq
+                  startValue: 1
+    - changeSet:
+        id: 1690405258222-15
+        author: M93335 (generated)
+        objectQuotingStrategy: QUOTE_ONLY_RESERVED_WORDS
+        changes:
+          - createSequence:
+              cacheSize: 1
+              cycle: false
+              dataType: bigint
+              incrementBy: 1
+              maxValue: 9223372036854775807
+              minValue: 1
+              sequenceName: distribution_key_value_id_seq
+              startValue: 1
+
+    - changeSet:
+        id: 1690405258222-17
+        author: M93335 (generated)
+        objectQuotingStrategy: QUOTE_ONLY_RESERVED_WORDS
+        changes:
+          - modifyDataType:
+              columnName: value
+              newDataType: NUMERIC
+              tableName: distribution_key_value
+

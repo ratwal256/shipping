@@ -1,0 +1,9 @@
+databaseChangeLog:
+
+  - changeSet:
+      id: rename-shipment-item-table
+      author: me
+      changes:
+        - renameTable:
+            oldTableName: shipment_item
+            newTableName: customer_shipment_item

@@ -1,0 +1,19 @@
+{
+    "trackingId": "63d3a934c693bd2a202641fb5536845a",
+    "result": "SUCCESS",
+    "message": "Returning reservation status",
+    "reservationStatus": {
+        "rootReference": "c0bd339b-385f-448a-ac14-7a5942ce5a12",
+        "items": [
+            {
+                "reservationType": "SOFT",
+                "itemNumber": "601575",
+                "storeId": 1,
+                "reference": "e8725d6a-f8f7-45d2-a72e-b9213a25c456",
+                "expireTime": "2023-01-27T12:05:41.113098"
+            }
+        ],
+        "createdAt": "2023-01-27T11:05:41.134207",
+        "updatedAt": "2023-01-27T11:05:41.134207"
+    }
+}

@@ -1,0 +1,1921 @@
+{
+    "openapi": "3.0.1",
+    "info": {
+        "description": "SMRBO iris service",
+        "title": "iris-service",
+        "version": "1.0.0-20231116082647-82"
+    },
+    "servers": [
+        {
+            "url": "https://iris-service-dev.smrbo.np-nuuazure.dk",
+            "description": "Generated server url"
+        }
+    ],
+    "paths": {
+        "/v1/fake-iris-order-shipment/{shipmentTrackingId}": {
+            "post": {
+                "operationId": "fakeIrisOrderShipment",
+                "parameters": [
+                    {
+                        "description": "The shipmentTrackingId of the shipment",
+                        "example": "f022278b-8f67-4e70-8fe8-b9474898fd90",
+                        "in": "path",
+                        "name": "shipmentTrackingId",
+                        "required": true,
+                        "schema": {
+                            "type": "string"
+                        }
+                    },
+                    {
+                        "description": "Optional ICCID to send in the shipment update",
+                        "example": 8931440400000000000,
+                        "in": "query",
+                        "name": "iccid",
+                        "required": false,
+                        "schema": {
+                            "type": "string"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "content": {
+                            "text/plain": {
+                                "schema": {
+                                    "type": "string"
+                                }
+                            }
+                        },
+                        "description": "OK"
+                    }
+                },
+                "security": [
+                    {
+                        "Azure_AD": [
+
+                        ],
+                        "bearerAuth": [
+
+                        ]
+                    }
+                ],
+                "summary": "Fake Iris OrderShipment",
+                "tags": [
+                    "MessageQueueTest"
+                ]
+            }
+        },
+        "/v1/inject-device-return": {
+            "post": {
+                "operationId": "injectDeviceReturn",
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/InjectDeviceReturnRequest"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "responses": {
+                    "200": {
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "type": "string"
+                                }
+                            }
+                        },
+                        "description": "OK"
+                    }
+                },
+                "security": [
+                    {
+                        "Azure_AD": [
+
+                        ],
+                        "bearerAuth": [
+
+                        ]
+                    }
+                ],
+                "summary": "Inject DeviceReturn",
+                "tags": [
+                    "MessageQueueTest"
+                ]
+            }
+        },
+        "/v1/iris/execute-message-retry": {
+            "post": {
+                "description": "Execute messages from IRIS marked for retry",
+                "operationId": "executeMessageRetry",
+                "responses": {
+                    "200": {
+                        "description": "OK"
+                    }
+                },
+                "security": [
+                    {
+                        "Azure_AD": [
+                        ],
+                        "bearerAuth": [
+                        ]
+                    }
+                ],
+                "tags": [
+                    "IrisJobs"
+                ]
+            }
+        },
+        "/v1/iris/import-item-catalog-from-ftp": {
+            "post": {
+                "description": "Import CSV file from FTP and update database",
+                "operationId": "readItemCatalogFileFromFtpAndSaveToDatabase",
+                "responses": {
+                    "200": {
+                        "description": "OK"
+                    }
+                },
+                "security": [
+                    {
+                        "Azure_AD": [
+
+                        ],
+                        "bearerAuth": [
+
+                        ]
+                    }
+                ],
+                "tags": [
+                    "IrisJobs"
+                ]
+            }
+        },
+        "/v1/iris/import-stock-status-from-ftp": {
+            "post": {
+                "description": "Import CSV file from FTP and update database",
+                "operationId": "readStockFileFromFtpAndSaveToDatabase",
+                "responses": {
+                    "200": {
+                        "description": "OK"
+                    }
+                },
+                "security": [
+                    {
+                        "Azure_AD": [
+
+                        ],
+                        "bearerAuth": [
+
+                        ]
+                    }
+                ],
+                "tags": [
+                    "IrisJobs"
+                ]
+            }
+        },
+        "/v1/iris/messages": {
+            "get": {
+                "operationId": "getMessageLogs",
+                "parameters": [
+                    {
+                        "description": "Page number",
+                        "example": 0,
+                        "in": "query",
+                        "name": "page",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    },
+                    {
+                        "description": "Page size",
+                        "example": 10,
+                        "in": "query",
+                        "name": "size",
+                        "required": true,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    },
+                    {
+                        "description": "Transaction id to search for",
+                        "example": 26,
+                        "in": "query",
+                        "name": "transactionType",
+                        "required": false,
+                        "schema": {
+                            "type": "integer",
+                            "format": "int32"
+                        }
+                    },
+                    {
+                        "description": "String to search for in content",
+                        "example": 30020506,
+                        "in": "query",
+                        "name": "searchFor",
+                        "required": false,
+                        "schema": {
+                            "type": "string"
+                        }
+                    },
+                    {
+                        "description": "From date",
+                        "example": "2024-03-01",
+                        "in": "query",
+                        "name": "fromDate",
+                        "required": false,
+                        "schema": {
+                            "type": "string",
+                            "format": "date"
+                        }
+                    },
+                    {
+                        "description": "To date",
+                        "example": "2024-04-01",
+                        "in": "query",
+                        "name": "toDate",
+                        "required": false,
+                        "schema": {
+                            "type": "string",
+                            "format": "date"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "type": "array",
+                                    "items": {
+                                        "$ref": "#/components/schemas/IrisMessageLog"
+                                    }
+                                }
+                            }
+                        },
+                        "description": "OK"
+                    }
+                },
+                "security": [
+                    {
+                        "Azure_AD": [
+
+                        ],
+                        "bearerAuth": [
+
+                        ]
+                    }
+                ],
+                "summary": "Get IRIS message logs",
+                "tags": [
+                    "IrisMessageLog"
+                ]
+            }
+        },
+        "/v1/iris/upload-stock-report-to-ftp": {
+            "post": {
+                "description": "Upload CSV file to FTP",
+                "operationId": "uploadStockReportToFtp",
+                "responses": {
+                    "200": {
+                        "description": "OK"
+                    }
+                },
+                "security": [
+                    {
+                        "Azure_AD": [
+                        ],
+                        "bearerAuth": [
+                        ]
+                    }
+                ],
+                "tags": [
+                    "IrisJobs"
+                ]
+            }
+        },
+        "/v1/item-catalog-like/{itemNumberOrDescription}": {
+            "get": {
+                "operationId": "findIrisItemByItemNumberOrDescription",
+                "parameters": [
+                    {
+                        "description": "Item Number Or Description for specific item",
+                        "example": "101640R",
+                        "in": "path",
+                        "name": "itemNumberOrDescription",
+                        "required": true,
+                        "schema": {
+                            "type": "string"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/IrisItemCatalogResponse"
+                                }
+                            }
+                        },
+                        "description": "OK"
+                    }
+                },
+                "security": [
+                    {
+                        "Azure_AD": [
+
+                        ],
+                        "bearerAuth": [
+
+                        ]
+                    }
+                ],
+                "summary": "Get item catalog for specific itemNumber or description",
+                "tags": [
+                    "IrisItemCatalog"
+                ]
+            }
+        },
+        "/v1/item-catalog/ean/{ean}": {
+            "get": {
+                "operationId": "findIrisItemByEan",
+                "parameters": [
+                    {
+                        "description": "EAN for specific item",
+                        "example": 194253359708,
+                        "in": "path",
+                        "name": "ean",
+                        "required": true,
+                        "schema": {
+                            "type": "string"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/IrisItemCatalogResponse"
+                                }
+                            }
+                        },
+                        "description": "OK"
+                    }
+                },
+                "security": [
+                    {
+                        "Azure_AD": [
+
+                        ],
+                        "bearerAuth": [
+
+                        ]
+                    }
+                ],
+                "summary": "Get item catalog for specific ean number",
+                "tags": [
+                    "IrisItemCatalog"
+                ]
+            }
+        },
+        "/v1/item-catalog/{itemNumber}": {
+            "get": {
+                "operationId": "findIrisItemByItemNumber",
+                "parameters": [
+                    {
+                        "description": "Item Number for specific item",
+                        "example": "101640R",
+                        "in": "path",
+                        "name": "itemNumber",
+                        "required": true,
+                        "schema": {
+                            "type": "string"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/IrisItemCatalogResponse"
+                                }
+                            }
+                        },
+                        "description": "OK"
+                    }
+                },
+                "security": [
+                    {
+                        "Azure_AD": [
+
+                        ],
+                        "bearerAuth": [
+
+                        ]
+                    }
+                ],
+                "summary": "Get item catalog for specific itemNumber",
+                "tags": [
+                    "IrisItemCatalog"
+                ]
+            }
+        },
+        "/v1/item-group/{itemGroup}": {
+            "get": {
+                "operationId": "findIrisItemsByItemGroup",
+                "parameters": [
+                    {
+                        "description": "Item Group for specific product",
+                        "example": "RA09",
+                        "in": "path",
+                        "name": "itemGroup",
+                        "required": true,
+                        "schema": {
+                            "type": "string"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/IrisItemCatalogResponse"
+                                }
+                            }
+                        },
+                        "description": "OK"
+                    }
+                },
+                "security": [
+                    {
+                        "Azure_AD": [
+
+                        ],
+                        "bearerAuth": [
+
+                        ]
+                    }
+                ],
+                "summary": "Get item catalog for specific item group",
+                "tags": [
+                    "IrisItemCatalog"
+                ]
+            }
+        },
+        "/v1/order": {
+            "post": {
+                "operationId": "createOrder",
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/CreateOrderRequest"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "responses": {
+                    "200": {
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/CreateOrderResponse"
+                                }
+                            }
+                        },
+                        "description": "OK"
+                    }
+                },
+                "security": [
+                    {
+                        "Azure_AD": [
+
+                        ],
+                        "bearerAuth": [
+
+                        ]
+                    }
+                ],
+                "summary": "Create an order of items.",
+                "tags": [
+                    "IrisOrder"
+                ]
+            },
+            "put": {
+                "operationId": "updateOrder",
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/UpdateOrderRequest"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "responses": {
+                    "200": {
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/CancelOrderResponse"
+                                }
+                            }
+                        },
+                        "description": "OK"
+                    }
+                },
+                "security": [
+                    {
+                        "Azure_AD": [
+
+                        ],
+                        "bearerAuth": [
+
+                        ]
+                    }
+                ],
+                "summary": "Update or cancel items in an order. If item quantity is set to 0, the line will get cancelled. In some cases it is not possible to cancel the line depending on the status.",
+                "tags": [
+                    "IrisOrder"
+                ]
+            }
+        },
+        "/v1/order/reference": {
+            "get": {
+                "operationId": "getIrisOrderByReference",
+                "parameters": [
+                    {
+                        "description": "The reference UUID of the order",
+                        "example": "bbefd3d9-7535-43de-b213-ef35bf0e3699",
+                        "in": "query",
+                        "name": "reference",
+                        "required": true,
+                        "schema": {
+                            "type": "string"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/IrisOrderResponse"
+                                }
+                            }
+                        },
+                        "description": "OK"
+                    }
+                },
+                "security": [
+                    {
+                        "Azure_AD": [],
+                        "bearerAuth": []
+                    }
+                ],
+                "summary": "Get Iris order details by reference.",
+                "tags": [
+                    "IrisOrder"
+                ]
+            }
+        },
+        "/v1/order/{reference}": {
+            "delete": {
+                "operationId": "cancelOrder",
+                "parameters": [
+                    {
+                        "in": "path",
+                        "name": "reference",
+                        "required": true,
+                        "schema": {
+                            "type": "string"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/CancelOrderResponse"
+                                }
+                            }
+                        },
+                        "description": "OK"
+                    }
+                },
+                "security": [
+                    {
+                        "Azure_AD": [
+
+                        ],
+                        "bearerAuth": [
+
+                        ]
+                    }
+                ],
+                "summary": "Cancel the whole order based on reference.",
+                "tags": [
+                    "IrisOrder"
+                ]
+            }
+        },
+        "/v1/send-availability-request/{itemNumber}": {
+            "get": {
+                "operationId": "sendAvailabilityRequest",
+                "parameters": [
+                    {
+                        "description": "The item number to request availability for",
+                        "example": 601575,
+                        "in": "path",
+                        "name": "itemNumber",
+                        "required": true,
+                        "schema": {
+                            "type": "string"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "type": "string"
+                                }
+                            }
+                        },
+                        "description": "OK"
+                    }
+                },
+                "security": [
+                    {
+                        "Azure_AD": [
+
+                        ],
+                        "bearerAuth": [
+
+                        ]
+                    }
+                ],
+                "summary": "Send AvailabilityRequest (Transaction id 9)",
+                "tags": [
+                    "MessageQueueTest"
+                ]
+            }
+        },
+        "/v1/send-device-return-status-notification": {
+            "post": {
+                "operationId": "sendDeviceReturnStatusNotification",
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/DeviceReturnStatusNotification"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "responses": {
+                    "200": {
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "type": "string"
+                                }
+                            }
+                        },
+                        "description": "OK"
+                    }
+                },
+                "security": [
+                    {
+                        "Azure_AD": [
+
+                        ],
+                        "bearerAuth": [
+
+                        ]
+                    }
+                ],
+                "tags": [
+                    "MessageQueueTest"
+                ]
+            }
+        },
+        "/v1/stock-item": {
+            "get": {
+                "operationId": "getAllStockItems",
+                "responses": {
+                    "200": {
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/IrisStockResponse"
+                                }
+                            }
+                        },
+                        "description": "OK"
+                    }
+                },
+                "security": [
+                    {
+                        "Azure_AD": [
+
+                        ],
+                        "bearerAuth": [
+
+                        ]
+                    }
+                ],
+                "summary": "Get all items in the iris stock database.",
+                "tags": [
+                    "IrisStock"
+                ]
+            },
+            "post": {
+                "operationId": "bulkLookupByItemNumber",
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "maxItems": 2147483647,
+                                "minItems": 1,
+                                "type": "array",
+                                "description": "List of requests containing item ids",
+                                "items": {
+                                    "$ref": "#/components/schemas/IrisBulkRequest"
+                                }
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "responses": {
+                    "200": {
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/IrisBulkResponse"
+                                }
+                            }
+                        },
+                        "description": "OK"
+                    }
+                },
+                "security": [
+                    {
+                        "Azure_AD": [
+
+                        ],
+                        "bearerAuth": [
+
+                        ]
+                    }
+                ],
+                "summary": "Get bulk iris stock status by a list of item ids",
+                "tags": [
+                    "IrisStock"
+                ]
+            }
+        },
+        "/v1/stock-item/{itemNumber}": {
+            "get": {
+                "operationId": "findStockItemByItemNumber",
+                "parameters": [
+                    {
+                        "description": "Item number for specific Item",
+                        "example": 601575,
+                        "in": "path",
+                        "name": "itemNumber",
+                        "required": true,
+                        "schema": {
+                            "type": "string"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/IrisStockResponse"
+                                }
+                            }
+                        },
+                        "description": "OK"
+                    }
+                },
+                "security": [
+                    {
+                        "Azure_AD": [
+
+                        ],
+                        "bearerAuth": [
+
+                        ]
+                    }
+                ],
+                "summary": "Get stock item for specific item number",
+                "tags": [
+                    "IrisStock"
+                ]
+            }
+        }
+    },
+    "components": {
+        "schemas": {
+            "CancelOrderLine": {
+                "required": [
+                    "quantity",
+                    "reference"
+                ],
+                "type": "object",
+                "properties": {
+                    "quantity": {
+                        "type": "integer",
+                        "description": "Amount of items",
+                        "format": "int32",
+                        "example": 3
+                    },
+                    "reference": {
+                        "maxLength": 36,
+                        "minLength": 0,
+                        "type": "string",
+                        "description": "The order line reference",
+                        "example": "926fd85a-f284-4d41-b2a2-1bfe9cfd7789"
+                    }
+                },
+                "description": "Order lines to cancel or change."
+            },
+            "CancelOrderLineResponse": {
+                "required": [
+                    "cancelOrderLine",
+                    "newQuantity",
+                    "result"
+                ],
+                "type": "object",
+                "properties": {
+                    "cancelOrderLine": {
+                        "$ref": "#/components/schemas/CancelOrderLine"
+                    },
+                    "newQuantity": {
+                        "type": "integer",
+                        "description": "The new quantity for the order line.",
+                        "format": "int32"
+                    },
+                    "result": {
+                        "type": "string",
+                        "description": "Indicates if the line has been changed, cancelled or not able to change.",
+                        "enum": [
+                            "CANCELLED",
+                            "PICKED_FOR_RELEASE",
+                            "CHANGED"
+                        ]
+                    }
+                },
+                "description": "Order lines"
+            },
+            "IrisOrderResponse": {
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "integer",
+                        "format": "int64",
+                        "example": 15
+                    },
+                    "transactionId": {
+                        "type": "integer",
+                        "format": "int64",
+                        "example": 24
+                    },
+                    "transactionType": {
+                        "type": "integer",
+                        "format": "int32",
+                        "example": 4
+                    },
+                    "transactionCreatedAt": {
+                        "type": "string",
+                        "format": "date-time",
+                        "example": "2026-03-04T11:59:02.86652"
+                    },
+                    "reference": {
+                        "type": "string",
+                        "example": "bbefd3d9-7535-43de-b213-ef35bf0e3699"
+                    },
+                    "requisitionNumber": {
+                        "type": "integer",
+                        "format": "int32",
+                        "example": 123456
+                    },
+                    "updatedAt": {
+                        "type": "string",
+                        "format": "date-time",
+                        "example": "2026-03-04T11:59:02.897252"
+                    },
+                    "createdAt": {
+                        "type": "string",
+                        "format": "date-time",
+                        "example": "2026-03-04T11:59:02.897252"
+                    }
+                }
+            },
+            "CancelOrderResponse": {
+                "required": [
+                    "cancelOrderLineResponseList",
+                    "message",
+                    "result"
+                ],
+                "type": "object",
+                "properties": {
+                    "cancelOrderLineResponseList": {
+                        "type": "array",
+                        "description": "Order lines",
+                        "items": {
+                            "$ref": "#/components/schemas/CancelOrderLineResponse"
+                        }
+                    },
+                    "message": {
+                        "type": "string",
+                        "description": "A more detailed error message if result is not SUCCESS"
+                    },
+                    "result": {
+                        "type": "string",
+                        "description": "If result is INPUT_ERROR or INTERNAL_ERROR the message property will contain details about the error.",
+                        "enum": [
+                            "SUCCESS",
+                            "INPUT_ERROR",
+                            "INTERNAL_ERROR"
+                        ]
+                    },
+                    "trackingId": {
+                        "type": "string",
+                        "description": "Internal tracking id that can be used to identify the request in Grafana"
+                    }
+                }
+            },
+            "ChargeAccount": {
+                "required": [
+                    "activity",
+                    "financialCode",
+                    "geographicalCode",
+                    "typeOfWork"
+                ],
+                "type": "object",
+                "properties": {
+                    "activity": {
+                        "type": "integer",
+                        "description": "Different values for new sales, returns and so on.",
+                        "format": "int32",
+                        "example": 921000
+                    },
+                    "financialCode": {
+                        "type": "integer",
+                        "description": "The account AO number. One for each store, one for each online channel.",
+                        "format": "int32",
+                        "example": 8220
+                    },
+                    "geographicalCode": {
+                        "type": "string",
+                        "description": "Will be 0 for store orders, but usually will have a value for typeOfWork 4 orders.",
+                        "example": "000000"
+                    },
+                    "productService": {
+                        "type": "string",
+                        "description": "Categorisation of products in mobile phones, coax modems etc",
+                        "example": "000000"
+                    },
+                    "projectNumber": {
+                        "type": "string",
+                        "description": "Project number for accounting",
+                        "example": "00000"
+                    },
+                    "typeOfWork": {
+                        "type": "integer",
+                        "description": "Specify the type of transaction. 1 for items sold to customers, 4 for items rented out and 0 for items for store local stock.",
+                        "format": "int32",
+                        "example": 1
+                    }
+                },
+                "description": "Financial data that goes to K\u00d8S, internal financial system."
+            },
+            "CreateOrderRequest": {
+                "required": [
+                    "deliveryDetails",
+                    "orderLines",
+                    "orderType",
+                    "reference",
+                    "serviceNumber"
+                ],
+                "type": "object",
+                "properties": {
+                    "crmCustomerNumber": {
+                        "type": "string",
+                        "description": "A segment in the charge account for business customers."
+                    },
+                    "customerDetails": {
+                        "$ref": "#/components/schemas/CustomerDetails"
+                    },
+                    "deliveryDetails": {
+                        "$ref": "#/components/schemas/DeliveryDetails"
+                    },
+                    "orderLines": {
+                        "type": "array",
+                        "description": "All orderlines that should go for this order.",
+                        "items": {
+                            "$ref": "#/components/schemas/OrderLine"
+                        }
+                    },
+                    "orderType": {
+                        "type": "string",
+                        "description": "The order type",
+                        "example": "CUSTOMER_ORDER",
+                        "enum": [
+                            "CUSTOMER_ORDER",
+                            "STORE_ORDER"
+                        ]
+                    },
+                    "reference": {
+                        "maxLength": 36,
+                        "minLength": 0,
+                        "type": "string",
+                        "description": "The reference to the order in the CRM system.",
+                        "example": "b1d33ea5-5971-4452-80c1-0a3b4247cd86"
+                    },
+                    "serviceNumber": {
+                        "type": "integer",
+                        "description": "Used to decide the service level. 0 for default service.",
+                        "format": "int32"
+                    },
+                    "textLines": {
+                        "maxLength": 30,
+                        "maxItems": 29,
+                        "minItems": 0,
+                        "type": "array",
+                        "description": "Text lines for the delivery note for the customer. Maxiumum amount of lines is 29, max length pr. line is 30 characters",
+                        "items": {
+                            "maxLength": 30,
+                            "minLength": 0,
+                            "type": "string",
+                            "description": "Text lines for the delivery note for the customer. Maxiumum amount of lines is 29, max length pr. line is 30 characters"
+                        }
+                    },
+                    "retryFlag": {
+                        "type": "boolean",
+                        "description": "Indicates whether the order should be retried in case of processing failure.",
+                        "example": false
+                    }
+                }
+            },
+            "CreateOrderResponse": {
+                "required": [
+                    "message",
+                    "result"
+                ],
+                "type": "object",
+                "properties": {
+                    "message": {
+                        "type": "string",
+                        "description": "A more detailed error message if result is not SUCCESS"
+                    },
+                    "result": {
+                        "type": "string",
+                        "description": "If result is INPUT_ERROR or INTERNAL_ERROR the message property will contain details about the error.",
+                        "enum": [
+                            "SUCCESS",
+                            "INPUT_ERROR",
+                            "INTERNAL_ERROR"
+                        ]
+                    },
+                    "trackingId": {
+                        "type": "string",
+                        "description": "Internal tracking id that can be used to identify the request in Grafana"
+                    }
+                }
+            },
+            "CustomerDetails": {
+                "required": [
+                    "email",
+                    "mobileNumber",
+                    "name"
+                ],
+                "type": "object",
+                "properties": {
+                    "email": {
+                        "maxLength": 60,
+                        "minLength": 0,
+                        "type": "string",
+                        "description": "The customer e-mail-address for notifications from courier",
+                        "example": "email@invalid.tld"
+                    },
+                    "mobileNumber": {
+                        "maxLength": 2147483647,
+                        "minLength": 8,
+                        "type": "string",
+                        "description": "The customers mobile number for notifications from courier",
+                        "example": "22123456"
+                    },
+                    "name": {
+                        "maxLength": 36,
+                        "minLength": 0,
+                        "type": "string",
+                        "description": "The customers full name or a company name",
+                        "example": "Jens Hansen"
+                    }
+                },
+                "description": "Customer details"
+            },
+            "DeliveryAddress": {
+                "required": [
+                    "addressLine1",
+                    "addressLine2"
+                ],
+                "type": "object",
+                "properties": {
+                    "addressLine1": {
+                        "maxLength": 36,
+                        "minLength": 0,
+                        "type": "string",
+                        "description": "The first address line",
+                        "example": "Teglholmsgade 1"
+                    },
+                    "addressLine2": {
+                        "maxLength": 36,
+                        "minLength": 0,
+                        "type": "string",
+                        "description": "The second address line",
+                        "example": "2450 K\u00f8benhavn"
+                    },
+                    "addressLine3": {
+                        "maxLength": 36,
+                        "minLength": 0,
+                        "type": "string",
+                        "description": "The third address line"
+                    },
+                    "addressLine4": {
+                        "maxLength": 36,
+                        "minLength": 0,
+                        "type": "string",
+                        "description": "The forth address line"
+                    },
+                    "addressLine5": {
+                        "maxLength": 36,
+                        "minLength": 0,
+                        "type": "string",
+                        "description": "The fifth address line"
+                    }
+                },
+                "description": "The address to ship to"
+            },
+            "DeliveryDetails": {
+                "type": "object",
+                "properties": {
+                    "courier": {
+                        "type": "string",
+                        "description": "Which courier to use for shipment. Will default to POSTNORD",
+                        "example": "POSTNORD",
+                        "enum": [
+                            "POSTNORD"
+                        ]
+                    },
+                    "deliveryAddress": {
+                        "$ref": "#/components/schemas/DeliveryAddress"
+                    },
+                    "deliveryInstructions": {
+                        "maxLength": 50,
+                        "minLength": 0,
+                        "type": "string",
+                        "description": "Special instructions to the courier",
+                        "example": "Leave in bikeshed"
+                    },
+                    "deliveryMethod": {
+                        "type": "string",
+                        "description": "The delivery method",
+                        "example": "HOME_DELIVERY",
+                        "enum": [
+                            "BUSINESS_PARCEL",
+                            "HOME_DELIVERY",
+                            "HOME_DELIVERY_FLEX",
+                            "SPECIFIC_DROP_POINT",
+                            "NEAREST_DROP_POINT"
+                        ]
+                    },
+                    "dropPointId": {
+                        "type": "integer",
+                        "description": "In case of SPECIFIC_DROP_POINT delivery this field must contain the drop point id",
+                        "format": "int32"
+                    },
+                    "locationNumber": {
+                        "type": "integer",
+                        "description": "Optional field used to ship to a specific IRIS location (e.g a store) instead of an address",
+                        "format": "int32"
+                    },
+                    "partialDeliveryAllowed": {
+                        "type": "boolean",
+                        "description": "Set to true if shipment has multiple items and they are allowed to be split up",
+                        "example": false
+                    },
+                    "validRequest": {
+                        "type": "boolean"
+                    }
+                },
+                "description": "Details about the delivery type and method"
+            },
+            "DeviceReturnStatusNotification": {
+                "type": "object",
+                "properties": {
+                    "items": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/ReturnItem"
+                        }
+                    },
+                    "reference": {
+                        "type": "string"
+                    },
+                    "returnStatus": {
+                        "type": "string",
+                        "enum": [
+                            "ACCEPTED_IN_STOCK",
+                            "REJECTED"
+                        ]
+                    },
+                    "statusReason": {
+                        "type": "string"
+                    }
+                }
+            },
+            "InjectDeviceReturnRequest": {
+                "type": "object",
+                "properties": {
+                    "receivedItems": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/ReturnItemReceivedResponse"
+                        }
+                    },
+                    "response": {
+                        "$ref": "#/components/schemas/ReturnReceivedResponse"
+                    }
+                },
+                "description": "Information about device return"
+            },
+            "IrisBulkRequest": {
+                "required": [
+                    "itemNumber"
+                ],
+                "type": "object",
+                "properties": {
+                    "itemNumber": {
+                        "maxLength": 10,
+                        "minLength": 0,
+                        "type": "string",
+                        "description": "The item number identifying iris stock items",
+                        "example": "601575"
+                    }
+                }
+            },
+            "IrisBulkResponse": {
+                "required": [
+                    "availableInStock",
+                    "message",
+                    "result"
+                ],
+                "type": "object",
+                "properties": {
+                    "availableInStock": {
+                        "type": "array",
+                        "description": "List of stock availability from Iris",
+                        "items": {
+                            "$ref": "#/components/schemas/IrisItemAvailability"
+                        }
+                    },
+                    "message": {
+                        "type": "string",
+                        "description": "A more detailed error message if result is not SUCCESS"
+                    },
+                    "result": {
+                        "type": "string",
+                        "description": "If result is INPUT_ERROR or INTERNAL_ERROR the message property will contain details about the error.",
+                        "enum": [
+                            "SUCCESS",
+                            "INPUT_ERROR",
+                            "INTERNAL_ERROR"
+                        ]
+                    },
+                    "trackingId": {
+                        "type": "string",
+                        "description": "Internal tracking id that can be used to identify the request in Grafana"
+                    }
+                }
+            },
+            "IrisItem": {
+                "required": [
+                    "description",
+                    "inventoryItemStatusCode",
+                    "itemGroup",
+                    "itemNumber"
+                ],
+                "type": "object",
+                "properties": {
+                    "accountingPart": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "activity": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "companyName": {
+                        "type": "string",
+                        "description": "Company Name of the Product"
+                    },
+                    "companyNumber": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "createdAt": {
+                        "type": "string",
+                        "format": "date-time"
+                    },
+                    "creationDate": {
+                        "type": "string",
+                        "description": "Creation Date of the Product",
+                        "format": "date"
+                    },
+                    "description": {
+                        "type": "string",
+                        "description": "Description of the stock item",
+                        "example": "iPhone 12 mini 64GB Red"
+                    },
+                    "division": {
+                        "type": "string",
+                        "description": "Division of the Product"
+                    },
+                    "eanKode": {
+                        "type": "string",
+                        "description": "Ean Kode of the Product"
+                    },
+                    "eanKode2": {
+                        "type": "string",
+                        "description": "Ean Kode 2 of the Product"
+                    },
+                    "financialCode": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "geographicalCode": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "inventoryItemStatusCode": {
+                        "type": "string",
+                        "description": "InventoryItemStatusCode of the Product",
+                        "example": "Assortment"
+                    },
+                    "itemCost": {
+                        "type": "number",
+                        "description": "Current cost in DKK for the item"
+                    },
+                    "itemGroup": {
+                        "type": "string",
+                        "description": "Item Group of the Product",
+                        "example": "RJ01"
+                    },
+                    "itemNumber": {
+                        "type": "string",
+                        "description": "The SKU (item id)",
+                        "example": "600631"
+                    },
+                    "lastUpdateDate": {
+                        "type": "string",
+                        "description": "Last Update Date of the Product",
+                        "format": "date-time"
+                    },
+                    "mobilItemType": {
+                        "type": "string",
+                        "description": "Mobil Item Type of the Product"
+                    },
+                    "overAccountText": {
+                        "type": "string",
+                        "description": "Over Account Text of the Product"
+                    },
+                    "primaryUomCode": {
+                        "type": "string",
+                        "description": "Primary Uom Code of the Product"
+                    },
+                    "productGroup": {
+                        "type": "string",
+                        "description": "product Group of the Product"
+                    },
+                    "productGroupCard": {
+                        "type": "string",
+                        "description": "product Group Card of the Product"
+                    },
+                    "productGroupDescription": {
+                        "type": "string",
+                        "description": "product Group Description of the Product"
+                    },
+                    "productService": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "productType": {
+                        "type": "string",
+                        "description": "Product Type of the Product"
+                    },
+                    "projectNumber": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "reportGroup1": {
+                        "type": "string",
+                        "description": "Report Group 1 of the Product"
+                    },
+                    "reportGroup2": {
+                        "type": "string",
+                        "description": "Report Group 2 of the Product"
+                    },
+                    "reportTypePrae": {
+                        "type": "string",
+                        "description": "ReportTypePrae of the Product"
+                    },
+                    "serialNumber": {
+                        "type": "string",
+                        "description": "Serial Number of the Product"
+                    },
+                    "serialNumberCatagory": {
+                        "type": "string",
+                        "description": "Serial Number Catagory of the Product"
+                    },
+                    "statisticalCode": {
+                        "type": "string",
+                        "description": "Statistical Code of the Product"
+                    },
+                    "teknology": {
+                        "type": "string",
+                        "description": "Teknology of the Product"
+                    },
+                    "typeOfAccount": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "typeOfAccountCode": {
+                        "type": "string"
+                    },
+                    "typeOfWork": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "udgArt": {
+                        "type": "string",
+                        "description": "UdgArt of the Product"
+                    },
+                    "unNumberDescription": {
+                        "type": "string",
+                        "description": "un Number Description of the Product"
+                    },
+                    "unitHeight": {
+                        "type": "number",
+                        "description": "Unit Height of the Product",
+                        "format": "double"
+                    },
+                    "unitLength": {
+                        "type": "number",
+                        "description": "Unit Length of the Product",
+                        "format": "double"
+                    },
+                    "unitVolumeM3": {
+                        "type": "number",
+                        "description": "unit_volume_m3 of the Product",
+                        "format": "double"
+                    },
+                    "unitWeight": {
+                        "type": "number",
+                        "description": "Unit Weight of the Product",
+                        "format": "double"
+                    },
+                    "unitWidth": {
+                        "type": "number",
+                        "description": "Unit Width of the Product",
+                        "format": "double"
+                    },
+                    "unnumber": {
+                        "type": "string"
+                    },
+                    "updatedAt": {
+                        "type": "string",
+                        "format": "date-time"
+                    },
+                    "vatCode": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "vendorProductNum": {
+                        "type": "string",
+                        "description": "Vendor Product Number of the Product"
+                    },
+                    "writeDownAO": {
+                        "type": "string",
+                        "description": "Write Down AO of the Product"
+                    }
+                },
+                "description": "List of IRIS items"
+            },
+            "IrisItemAvailability": {
+                "required": [
+                    "availableStockCount",
+                    "itemNumber"
+                ],
+                "type": "object",
+                "properties": {
+                    "availableStockCount": {
+                        "type": "integer",
+                        "description": "The available count for this item",
+                        "format": "int32"
+                    },
+                    "itemNumber": {
+                        "type": "string",
+                        "description": "The IRIS item number"
+                    }
+                },
+                "description": "List of stock availability from Iris"
+            },
+            "IrisItemCatalogResponse": {
+                "required": [
+                    "irisItems",
+                    "message",
+                    "result"
+                ],
+                "type": "object",
+                "properties": {
+                    "irisItems": {
+                        "type": "array",
+                        "description": "List of IRIS items",
+                        "items": {
+                            "$ref": "#/components/schemas/IrisItem"
+                        }
+                    },
+                    "message": {
+                        "type": "string",
+                        "description": "A more detailed error message if result is not SUCCESS"
+                    },
+                    "result": {
+                        "type": "string",
+                        "description": "If result is INPUT_ERROR or INTERNAL_ERROR the message property will contain details about the error.",
+                        "enum": [
+                            "SUCCESS",
+                            "INPUT_ERROR",
+                            "INTERNAL_ERROR"
+                        ]
+                    }
+                }
+            },
+            "IrisMessageLog": {
+                "type": "object",
+                "properties": {
+                    "content": {
+                        "type": "string"
+                    },
+                    "createdAt": {
+                        "type": "string",
+                        "format": "date-time"
+                    },
+                    "errorMessage": {
+                        "type": "string"
+                    },
+                    "id": {
+                        "type": "integer",
+                        "format": "int64"
+                    },
+                    "orderType": {
+                        "type": "string",
+                        "enum": [
+                            "CUSTOMER_ORDER",
+                            "STORE_ORDER"
+                        ]
+                    },
+                    "parsedContent": {
+                        "type": "string"
+                    },
+                    "queueName": {
+                        "type": "string"
+                    },
+                    "retry": {
+                        "type": "boolean"
+                    },
+                    "sentAt": {
+                        "type": "string",
+                        "format": "date-time"
+                    },
+                    "transactionType": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "type": {
+                        "type": "string",
+                        "enum": [
+                            "TO_IRIS",
+                            "FROM_IRIS",
+                            "ERROR"
+                        ]
+                    }
+                }
+            },
+            "IrisStock": {
+                "required": [
+                    "availableStockCount",
+                    "description",
+                    "itemNumber"
+                ],
+                "type": "object",
+                "properties": {
+                    "availabilityDate": {
+                        "type": "string",
+                        "description": "The next availability date for this item",
+                        "format": "date"
+                    },
+                    "availableStockCount": {
+                        "type": "integer",
+                        "description": "Number of items available to this channel for selling",
+                        "format": "int32",
+                        "example": 5
+                    },
+                    "createdAt": {
+                        "type": "string",
+                        "format": "date-time"
+                    },
+                    "description": {
+                        "type": "string",
+                        "description": "Description of the stock item",
+                        "example": "iPhone 12 mini 64GB Red"
+                    },
+                    "ean": {
+                        "type": "string",
+                        "description": "The items ean (barcode)",
+                        "example": "194252097588"
+                    },
+                    "hasAllocation": {
+                        "type": "boolean",
+                        "description": "True if available count is an allocation and not actual stock count"
+                    },
+                    "hasSerialNumber": {
+                        "type": "boolean",
+                        "description": "True if this item is has a serial number or imei id."
+                    },
+                    "itemCost": {
+                        "type": "number",
+                        "description": "Current cost in DKK for the item"
+                    },
+                    "itemNumber": {
+                        "type": "string",
+                        "description": "The IRIS item number",
+                        "example": "600631"
+                    },
+                    "manufacturer": {
+                        "type": "string",
+                        "description": "Name of the manufacturer",
+                        "example": "APPLE DISTRIBUTION I"
+                    },
+                    "manufacturerItemNumber": {
+                        "type": "string",
+                        "description": "The SKU from the manufacturer",
+                        "example": "MHJE3ZM/A"
+                    },
+                    "nextOrderDate": {
+                        "type": "string",
+                        "description": "Next time the warehouse will receive new shipment",
+                        "format": "date"
+                    },
+                    "nextOrderQuantity": {
+                        "type": "integer",
+                        "description": "Amount in next shipment",
+                        "format": "int32"
+                    },
+                    "updatedAt": {
+                        "type": "string",
+                        "format": "date-time"
+                    }
+                },
+                "description": "List of Stock Availabilies by outlet"
+            },
+            "IrisStockResponse": {
+                "required": [
+                    "irisStock",
+                    "message",
+                    "result"
+                ],
+                "type": "object",
+                "properties": {
+                    "irisStock": {
+                        "type": "array",
+                        "description": "List of Stock Availabilies by outlet",
+                        "items": {
+                            "$ref": "#/components/schemas/IrisStock"
+                        }
+                    },
+                    "message": {
+                        "type": "string",
+                        "description": "A more detailed error message if result is not SUCCESS"
+                    },
+                    "result": {
+                        "type": "string",
+                        "description": "If result is INPUT_ERROR or INTERNAL_ERROR the message property will contain details about the error.",
+                        "enum": [
+                            "SUCCESS",
+                            "INPUT_ERROR",
+                            "INTERNAL_ERROR"
+                        ]
+                    },
+                    "trackingId": {
+                        "type": "string",
+                        "description": "Internal tracking id that can be used to identify the request in Grafana"
+                    }
+                }
+            },
+            "OrderLine": {
+                "required": [
+                    "chargeAccount",
+                    "deliveryDate",
+                    "itemNumber",
+                    "quantity",
+                    "reference"
+                ],
+                "type": "object",
+                "properties": {
+                    "additionalLineText": {
+                        "maxLength": 240,
+                        "minLength": 0,
+                        "type": "string",
+                        "description": "Additional line text printed below the item description on the packing slip 4 lines of 60 characters",
+                        "example": "Datadelings kort til 88888888"
+                    },
+                    "chargeAccount": {
+                        "$ref": "#/components/schemas/ChargeAccount"
+                    },
+                    "deliveryDate": {
+                        "type": "string",
+                        "description": "Wished delivery date",
+                        "format": "date",
+                        "example": "2022-10-22"
+                    },
+                    "itemNumber": {
+                        "maxLength": 7,
+                        "minLength": 0,
+                        "type": "string",
+                        "description": "Item number",
+                        "example": "601575"
+                    },
+                    "quantity": {
+                        "minimum": 1,
+                        "type": "integer",
+                        "description": "Amount of items",
+                        "format": "int32",
+                        "example": 1
+                    },
+                    "reference": {
+                        "maxLength": 36,
+                        "minLength": 0,
+                        "type": "string",
+                        "description": "Reference from the calling system",
+                        "example": "b1d33ea5-5971-4452-80c1-0a3b4247cd86"
+                    }
+                },
+                "description": "All orderlines that should go for this order."
+            },
+            "ReturnItem": {
+                "type": "object",
+                "properties": {
+                    "itemNumber": {
+                        "type": "string"
+                    },
+                    "serialDetails": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/SerialDetail"
+                        }
+                    }
+                }
+            },
+            "ReturnItemReceivedResponse": {
+                "type": "object",
+                "properties": {
+                    "comments": {
+                        "type": "string"
+                    },
+                    "dummyComments": {
+                        "type": "string"
+                    },
+                    "item": {
+                        "type": "string"
+                    },
+                    "lineNumber": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "macAddress": {
+                        "type": "string"
+                    },
+                    "productNumber": {
+                        "type": "string"
+                    },
+                    "quantity": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "serialNumber": {
+                        "type": "string"
+                    }
+                }
+            },
+            "ReturnReceivedResponse": {
+                "type": "object",
+                "properties": {
+                    "date": {
+                        "type": "string",
+                        "format": "date"
+                    },
+                    "isProcessed": {
+                        "type": "boolean"
+                    },
+                    "messageLength": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "messageNumber": {
+                        "type": "integer",
+                        "format": "int32"
+                    },
+                    "referenceNumber": {
+                        "type": "string"
+                    },
+                    "sourceSystem": {
+                        "type": "string"
+                    },
+                    "timestamp": {
+                        "type": "string"
+                    },
+                    "transactionId": {
+                        "type": "string"
+                    },
+                    "transactionType": {
+                        "type": "integer",
+                        "format": "int32"
+                    }
+                }
+            },
+            "SerialDetail": {
+                "type": "object",
+                "properties": {
+                    "type": {
+                        "type": "string"
+                    },
+                    "value": {
+                        "type": "string"
+                    }
+                }
+            },
+            "UpdateOrderRequest": {
+                "type": "object",
+                "properties": {
+                    "orderLines": {
+                        "type": "array",
+                        "description": "Order lines to cancel or change.",
+                        "items": {
+                            "$ref": "#/components/schemas/CancelOrderLine"
+                        }
+                    }
+                }
+            }
+        },
+        "securitySchemes": {
+            "Azure_AD": {
+                "flows": {
+                    "implicit": {
+                        "authorizationUrl": "https://login.microsoftonline.com/e8dcf6e6-3acc-4af9-9cb2-77f688cb688b/oauth2/v2.0/authorize/",
+                        "scopes": {
+
+                        }
+                    }
+                },
+                "type": "oauth2"
+            },
+            "bearerAuth": {
+                "bearerFormat": "JWT",
+                "scheme": "bearer",
+                "type": "http"
+            }
+        }
+    }
+}

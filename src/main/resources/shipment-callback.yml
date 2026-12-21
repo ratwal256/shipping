@@ -1,0 +1,43 @@
+databaseChangeLog:
+  - changeSet:
+      id: create-shipment-callback
+      author: mileg
+      changes:
+        - createTable:
+            columns:
+              - column:
+                  constraints:
+                    nullable: false
+                    primaryKey: true
+                    primaryKeyName: pk_shipment_callback
+                  name: id
+                  type: BIGINT
+              - column:
+                  name: callback_url
+                  type: VARCHAR(255)
+              - column:
+                  name: created_at
+                  type: TIMESTAMP WITHOUT TIME ZONE
+              - column:
+                  name: last_modified_at
+                  type: TIMESTAMP WITHOUT TIME ZONE
+              - column:
+                  name: payload
+                  type: text
+              - column:
+                  constraints:
+                    nullable: false
+                  name: retry_count
+                  type: INTEGER
+            tableName: shipment_callback
+
+  - changeSet:
+      id: create-shipment-callback-sequence
+      author: mileg
+      changes:
+        - createSequence:
+            cacheSize: 1
+            dataType: bigint
+            incrementBy: 1
+            sequenceName: shipment_callback_id_seq
+            startValue: 1

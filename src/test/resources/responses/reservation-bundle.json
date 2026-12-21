@@ -1,0 +1,24 @@
+{
+    "trackingId": "63d3a934c693bd2a202641fb5536845a",
+    "result": "SUCCESS",
+    "message": "Returning reservation status",
+    "reservationStatus": {
+        "rootReference": "6973a27b-4962-4c16-a994-e5cd64b92a25",
+        "items": [
+            {
+                "reservationType": "HARD",
+                "itemNumber": "601575",
+                "warehouseId": 1,
+                "reference": "c0d4efbb-5109-424f-bd01-d9d89ad5420f"
+            },
+            {
+                "reservationType": "HARD",
+                "itemNumber": "348357",
+                "warehouseId": 1,
+                "reference": "1dfa4c07-6e71-4c50-be6c-2acd670d352c"
+            }
+        ],
+        "createdAt": "2023-01-27T11:05:41.134207",
+        "updatedAt": "2023-01-27T11:05:41.134207"
+    }
+}

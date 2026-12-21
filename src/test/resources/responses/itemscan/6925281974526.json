@@ -1,0 +1,22 @@
+{
+    "trackingId": "653fdc40f30ab9f45b53f0b491ea52e4",
+    "result": "SUCCESS",
+    "message": "EAN scanned but serial number required to get unit details",
+    "scanResult": "ITEM_FOUND",
+    "itemDetails": {
+        "itemNumber": "602772",
+        "description": "JBL Tune 770NC, Over-ear ANC BT headphone, Black",
+        "manufacturer": "AURDEL DENMARK A/S",
+        "productType": "Accessories",
+        "itemGroup": "AJ24",
+        "itemGroupDescription": "Mobiltilbehør - Bluetooth headsets",
+        "assortmentStatus": "ASSORTMENT",
+        "itemSerialType": "NONE",
+        "ean": "6925281974526",
+        "automaticReplenishment": false,
+        "manualReplenishmentAllowed": false,
+        "costPrice": 0,
+        "currentValue": 0,
+        "availabilityDate": "2023-11-19"
+    }
+}

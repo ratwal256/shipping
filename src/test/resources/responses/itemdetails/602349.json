@@ -1,0 +1,17 @@
+{
+    "trackingId": "6437a143d002ba7e5be29ac382b4f201",
+    "result": "SUCCESS",
+    "message": "Item found",
+    "itemDetails": {
+        "itemNumber": "602349",
+        "description": "Apple AirPods (3rd generation) with Lightning Charging Case",
+        "manufacturer": "APPLE DISTRIBUTION I",
+        "productType": "Accessories",
+        "itemGroup": "AJ24",
+        "itemGroupDescription": "Mobiltilbehør - Bluetooth headsets",
+        "assortmentStatus": "ASSORTMENT",
+        "itemSerialType": "SERIALNO",
+        "ean": "194253324065",
+        "costPrice": 1197.67
+    }
+}

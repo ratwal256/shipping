@@ -1,0 +1,189 @@
+spring:
+  application:
+    name: "shipping-service"
+
+  main:
+    allow-bean-definition-overriding: true
+
+  security:
+    issuers: https://login.microsoftonline.com/e8dcf6e6-3acc-4af9-9cb2-77f688cb688b/v2.0,
+      https://login.microsoftonline.com/85ee6553-7e86-411e-ac41-09c9374b3253/v2.0,
+      https://sts.windows.net/85ee6553-7e86-411e-ac41-09c9374b3253/,
+      https://sts.windows.net/c95a25de-f20a-4216-bc84-99694442c1b5/
+
+  profiles:
+    active: local
+
+  liquibase:
+    change-log: db-changelog.yml
+
+  cloud:
+    azure:
+      compatibility-verifier:
+        enabled: false
+
+swagger:
+  application:
+    description: SMRBO Shipping Service
+
+---
+
+spring:
+
+  config:
+    activate:
+      on-profile: local
+    import: optional:configserver:http://localhost:8888
+
+  cache:
+    type: hazelcast
+
+  datasource:
+    username: postgres
+    url: jdbc:postgresql://10.196.41.4:6432/shipping
+    password: ${db-smrbo-shared-dev-password}
+    hikari:
+      maximum-pool-size: 1
+
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: none
+
+  kafka:
+    bootstrap-servers: eventhub-nuuday-smrbo-service-dev.servicebus.windows.net:9093
+    client-id: shipping-service
+    properties:
+      security.protocol: SASL_SSL
+      sasl.mechanism: PLAIN
+      sasl.jaas.config: org.apache.kafka.common.security.plain.PlainLoginModule required username="$ConnectionString" password="${eventhub-nuuday-smrbo-service-dev-primary-connection-string}";
+    consumer:
+      key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      value-deserializer: org.springframework.kafka.support.serializer.JsonDeserializer
+      properties:
+        spring.json.trusted.packages: dk.nuuday.smrbo.*
+
+  cloud:
+    azure:
+      profile:
+        tenant-id: c95a25de-f20a-4216-bc84-99694442c1b5
+      keyvault:
+        secret:
+          property-sources:
+            - name: keyvault
+              endpoint: https://kv-smrbo-dev.vault.azure.net
+
+iris:
+  endpoint: https://iris-service-dev.smrbo.np-nuuazure.dk/
+
+store:
+  endpoint: https://store-service-dev.smrbo.np-nuuazure.dk/
+
+stock:
+  endpoint: https://stock-service-dev.smrbo.np-nuuazure.dk/
+
+frontend-notifier-service:
+  endpoint: https://nuustock-dev.smrbo.np.nuuazure.dk/socket-service
+
+postnord:
+  endpoint: https://postnord-service-dev.smrbo.np-nuuazure.dk
+
+management:
+  tracing:
+    sampling:
+      probability: 0.0
+
+springdoc:
+  swagger-ui:
+    oauth:
+      client-id: a4e6fb2e-8169-482f-8053-3856602f8f05
+      scopes: api://smrbo-api-gateway-dev/default
+
+authorization-url: https://login.microsoftonline.com/e8dcf6e6-3acc-4af9-9cb2-77f688cb688b/oauth2/v2.0/authorize/
+
+callback:
+  authentication:
+    "[public-gateway-sit01-bss.non-prod01.ncp.nuuday.nu]":
+      url: ${netcracker-shipping-update-token-endpoint}
+      parameters: ${netcracker-shipping-update-token-parameters}
+
+---
+
+spring:
+
+  config:
+    activate:
+      on-profile: localtest
+    import: optional:configserver:http://localhost:8888
+
+  cache:
+    type: hazelcast
+
+  datasource:
+    url: jdbc:postgresql://10.196.39.148/shipping
+    username: postgres
+    password: ${db-oneshop-backoffice-shared-test-password}
+    hikari:
+      maximum-pool-size: 1
+
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: none
+
+  kafka:
+    bootstrap-servers: evh-nuuday-smrbo-service-test.servicebus.windows.net:9093
+    client-id: shipping-service
+    properties:
+      security.protocol: SASL_SSL
+      sasl.mechanism: PLAIN
+      sasl.jaas.config: org.apache.kafka.common.security.plain.PlainLoginModule required username="$ConnectionString" password="${evh-nuuday-smrbo-service-test-primary-connection-string}";
+    consumer:
+      key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      value-deserializer: org.springframework.kafka.support.serializer.JsonDeserializer
+      properties:
+        spring.json.trusted.packages: dk.nuuday.smrbo.*
+
+  cloud:
+    azure:
+      profile:
+        tenant-id: c95a25de-f20a-4216-bc84-99694442c1b5
+      keyvault:
+        secret:
+          property-sources:
+            - name: keyvault
+              endpoint: https://kv-oneshop-test.vault.azure.net
+
+iris:
+  endpoint: https://smrbo-iris-service-test.one-shop-backoffice.np-nuuazure.dk/
+
+store:
+  endpoint: https://smrbo-store-service-test.one-shop-backoffice.np-nuuazure.dk/
+
+stock:
+  endpoint: https://smrbo-stock-service-test.one-shop-backoffice.np-nuuazure.dk/
+
+frontend-notifier-service:
+  endpoint: https://smrbo-socket-service-test.one-shop-backoffice.np-nuuazure.dk
+
+postnord:
+  endpoint: https://smrbo-postnord-service-test.one-shop-backoffice.np-nuuazure.dk
+
+management:
+  tracing:
+    sampling:
+      probability: 0.0
+
+springdoc:
+  swagger-ui:
+    oauth:
+      client-id: a4e6fb2e-8169-482f-8053-3856602f8f05
+      scopes: api://smrbo-api-gateway-dev/default
+
+authorization-url: https://login.microsoftonline.com/e8dcf6e6-3acc-4af9-9cb2-77f688cb688b/oauth2/v2.0/authorize/
+
+callback:
+  authentication:
+    "[public-gateway-sit01-bss.non-prod01.ncp.nuuday.nu]":
+      url: ${netcracker-shipping-update-token-endpoint}
+      parameters: ${netcracker-shipping-update-token-parameters}

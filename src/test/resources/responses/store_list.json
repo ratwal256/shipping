@@ -1,0 +1,2721 @@
+{
+    "result": "SUCCESS",
+    "message": "Record found.",
+    "stores": [
+        {
+            "aoId": 7800,
+            "name": "IRMA Shadow",
+            "description": "Dawn test butik tegl.",
+            "email": "sbjee@nuuday.dk",
+            "phone": "40307801111",
+            "geoblock": "nmb",
+            "latitude": 55.654369,
+            "longitude": 12.543528,
+            "onlineStreetViewLink": "",
+            "address1": "Teglholmsgade 1",
+            "address2": "L-041-39",
+            "city": "Københavs SV",
+            "postal": "245034",
+            "irisServiceId": 11007,
+            "irisLocationId": 2009,
+            "openingHours": {},
+            "nonStandardOpeningHours": []
+        },
+        {
+            "aoId": 7817,
+            "name": "IRMA Showcase",
+            "description": "Dawn test butik tegl.",
+            "email": "sbje@nuuday.dk",
+            "phone": "40307817",
+            "geoblock": "",
+            "latitude": 55.654369,
+            "longitude": 12.543528,
+            "onlineStreetViewLink": "",
+            "address1": "Teglholmsgade 1",
+            "address2": "L-041-396123",
+            "city": "København SV",
+            "postal": "245034",
+            "irisServiceId": 11007,
+            "irisLocationId": 2009,
+            "openingHours": {},
+            "nonStandardOpeningHours": []
+        },
+        {
+            "aoId": 7858,
+            "name": "YouSee Hillerød",
+            "description": "I YouSee Hillerød tilbyder vi de bedste løsninger indenfor tv, bredbånd, mobil, telefoni og mobilt bredbånd. <br /><br />DOg vi hjælper dig naturligvis med at finde den perfekte løsning til netop dit behov.<br /><br />Du finder mobiltelefoner og smartphones i alle prislejer. Og vi har også iPads, tablets og en masse interessant tilbehør.<br /><br />Du har altid mulighed for at komme ned i vores butik og teste varerne live. Vi vil gerne hjælpe dig med dit nye køb - fx kan vi opsætte din nye telefon for dig, så du kan komme i gang med det samme.<br /><br />Vi glæder os til at se dig i butikken. YouSee Hillerød ligger i SlotsArkaderne lige ud til gågaden. I centret ligger butikken på hjørnet over for Kaufmann og i samme ende som Bilka. Parkering er muligt ved Parkeringshus Vest, og det koster 5 kr. pr. påbegyndt halve time. Buslinjerne 301, 302, 303, 324, 337 og 380R holder lige uden for SlotsArkaderne.",
+            "email": "hilleroed@tdc.dkddd",
+            "phone": "70 12 11 77",
+            "geoblock": "Sjælland og øerne",
+            "latitude": 55.9283967,
+            "longitude": 12.2983625,
+            "onlineStreetViewLink": "https://goo.gl/maps/wQomDwT7xonBPbCr7",
+            "address1": "Slotsarkaderne 45",
+            "address2": "mmm",
+            "city": "Hillerød",
+            "postal": "3400",
+            "irisServiceId": 505116,
+            "irisLocationId": 2008,
+            "openingHours": {
+                "SATURDAY": {
+                    "id": 7,
+                    "weekday": "SATURDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:00",
+                    "closed": false
+                },
+                "THURSDAY": {
+                    "id": 5,
+                    "weekday": "THURSDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "FRIDAY": {
+                    "id": 6,
+                    "weekday": "FRIDAY",
+                    "openTime": "14:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "WEDNESDAY": {
+                    "id": 4,
+                    "weekday": "WEDNESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "TUESDAY": {
+                    "id": 3,
+                    "weekday": "TUESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "MONDAY": {
+                    "id": 2,
+                    "weekday": "MONDAY",
+                    "openTime": "10:30",
+                    "closeTime": "19:30",
+                    "closed": false
+                },
+                "SUNDAY": {
+                    "id": 8,
+                    "weekday": "SUNDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:00",
+                    "closed": true
+                }
+            },
+            "nonStandardOpeningHours": [
+                {
+                    "id": 33,
+                    "name": " BlackFriday",
+                    "date": "2023-10-26",
+                    "openTime": "00:00",
+                    "closeTime": "00:00",
+                    "closed": false
+                },
+                {
+                    "id": 34,
+                    "name": "hhhh",
+                    "date": "2023-10-09",
+                    "openTime": "00:00",
+                    "closeTime": "00:00",
+                    "closed": false
+                },
+                {
+                    "id": 35,
+                    "name": "dddd",
+                    "date": "2023-10-20",
+                    "openTime": "00:00",
+                    "closeTime": "00:00",
+                    "closed": false
+                },
+                {
+                    "id": 36,
+                    "name": " BlackFriday",
+                    "date": "2023-10-11",
+                    "openTime": "00:00",
+                    "closeTime": "00:00",
+                    "closed": false
+                },
+                {
+                    "id": 38,
+                    "name": " BlackFriday",
+                    "date": "2023-10-10",
+                    "openTime": "00:00",
+                    "closeTime": "00:00",
+                    "closed": false
+                }
+            ]
+        },
+        {
+            "aoId": 7859,
+            "name": "YouSee Lyngby",
+            "description": "I YouSee Lyngby tilbyder vi tv, bredbånd og telefoni i et univers af underholdning fra YouSee. Vi står klar til at hjælpe dig, så du får den bedste løsning til netop dit behov.<br /><br />Du finder mobiltelefoner og smartphones i alle prisklasser. Og vi har iPads, tablets og en masse spændende tilbehør.<br /><br />Du er altid velkommen i vores butik, så du kan prøve produkterne live. Vi vil gerne hjælpe dig med dit nye køb - fx kan vi opsætte din nye smartphone for dig, så du kan komme i gang i en fart.<br /><br />Vi glæder os til at se dig i butikken. YouSee Lyngby ligger på hovedgaden i Lyngby over for Magasin og tæt ved Lyngby Storcenter. Der er ca. 5 minutters gang fra stationen til butikken. Kommer du i bil, kan du parkere i Lyngby Storcenters p-kælder - der er også  parkeringsmuligheder (få pladser) bag butikken på Gasværksvej. Buslinjerne 182, 183, 190, 300s, 330e og 388 stopper lige uden for butikken.",
+            "email": "lyngby@yousee.dk",
+            "phone": "70 12 10 02",
+            "geoblock": "København",
+            "latitude": 55.7709614,
+            "longitude": 12.504816,
+            "onlineStreetViewLink": "https://goo.gl/maps/9ywB7S5SRJJGJhb7A",
+            "address1": "Klampenborgvej 244",
+            "address2": "",
+            "city": "Kongens Lyngby",
+            "postal": "2800",
+            "irisServiceId": 505113,
+            "irisLocationId": 2009,
+            "openingHours": {
+                "SATURDAY": {
+                    "id": 83,
+                    "weekday": "SATURDAY",
+                    "openTime": "10:00",
+                    "closeTime": "16:00",
+                    "closed": false
+                },
+                "THURSDAY": {
+                    "id": 81,
+                    "weekday": "THURSDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "FRIDAY": {
+                    "id": 82,
+                    "weekday": "FRIDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "WEDNESDAY": {
+                    "id": 80,
+                    "weekday": "WEDNESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "TUESDAY": {
+                    "id": 79,
+                    "weekday": "TUESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "MONDAY": {
+                    "id": 78,
+                    "weekday": "MONDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "SUNDAY": {
+                    "id": 84,
+                    "weekday": "SUNDAY",
+                    "closed": true
+                }
+            },
+            "nonStandardOpeningHours": [
+                {
+                    "id": 27,
+                    "name": "test",
+                    "date": "2023-10-04",
+                    "openTime": "12:00",
+                    "closeTime": "14:00",
+                    "closed": false
+                }
+            ]
+        },
+        {
+            "aoId": 7863,
+            "name": "YouSee Ballerup Centret",
+            "description": "I YouSee Ballerup Centret tilbyder vi de bedste løsninger inden for tv, bredbånd, mobil, telefoni og mobilt bredbånd. Og vi er selvfølgelig klar til at hjælpe dig med at finde den løsning, der passer præcis til dit behov.<br /><br />Vi har et stort udbud af mobiltelefoner og de nyeste smartphones i alle prisklasser. Du kan også købe tablets, iPads og meget lækkert tilbehør.<br /><br />Du kan altid teste vores produkter live i butikken og få hjælp til at komme godt i gang med fx din nye mobil. Vi opsætter den gerne for dig, så du får mest muligt ud af den lige fra start.<br /><br />Vi glæder os til at se dig i butikken. Vi ligger i Ballerup Centret. Vi ligger i stueplan skråt over for Føtex og tæt ved Centertorvet. Centret har parkeringsmuligheder på deres tag, hvor der er tre timers gratis parkering. Der er S-tog og bus terminal lige ved døren til centret.",
+            "email": "ballerup@yousee.dk",
+            "phone": "70 12 01 23",
+            "geoblock": "København",
+            "latitude": 55.7289981,
+            "longitude": 12.3578223,
+            "onlineStreetViewLink": "https://goo.gl/maps/HmFYNEhTPnk5GDzc9",
+            "address1": "Baltorpvej 2",
+            "address2": "",
+            "city": "Ballerup",
+            "postal": "2750",
+            "irisServiceId": 505112,
+            "irisLocationId": 2007,
+            "openingHours": {
+                "SATURDAY": {
+                    "id": 90,
+                    "weekday": "SATURDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:00",
+                    "closed": false
+                },
+                "THURSDAY": {
+                    "id": 88,
+                    "weekday": "THURSDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "FRIDAY": {
+                    "id": 89,
+                    "weekday": "FRIDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "WEDNESDAY": {
+                    "id": 87,
+                    "weekday": "WEDNESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "TUESDAY": {
+                    "id": 86,
+                    "weekday": "TUESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "MONDAY": {
+                    "id": 85,
+                    "weekday": "MONDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "SUNDAY": {
+                    "id": 91,
+                    "weekday": "SUNDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:00",
+                    "closed": false
+                }
+            },
+            "nonStandardOpeningHours": []
+        },
+        {
+            "aoId": 7864,
+            "name": "YouSee Rødovre Centrum",
+            "description": "I YouSee Rødovre Centrum tilbyder vi de bedste løsninger indenfor tv, bredbånd, mobil, telefoni og mobilt bredbånd. Og vi hjælper dig naturligvis med at finde den perfekte løsning - præcis til dit behov.<br /><br />Vi har også et stort udvalg af mobiltelefoner og de nyeste smartphones i alle prisklasser. Du kan desuden købe tablets, iPads og masser af lækkert tilbehør.<br /><br />I alle vores butikker har du mulighed for at prøve produkterne live. Vi hjælper dig med at komme godt i gang med dine nye produkter, og vi opsætter også gerne din nye telefon for dig, så du kan komme fint fra start.<br /><br />Vi glæder os til at se dig i butikken. Vi ligger i byens center, Rødovre Centrum. Vi ligger i stueplan skråt over for Føtex og lige overfor Punkt 1 - og centerindgang F er tættest på butikken. Du kan altid få gratis parkering i parkeringsområdet. Buslinjerne 13, 132, 848 holder lige ved centret, og linjerne 6A, 9A, 161, 200S og 848 holder ved Tårnvej lige foran centret.",
+            "email": "rodovre@yousee.dk",
+            "phone": "70 12 17 83",
+            "geoblock": "København",
+            "latitude": 55.6793725,
+            "longitude": 12.4567762,
+            "onlineStreetViewLink": "https://goo.gl/maps/pfHkigpQE4k3qsRw9",
+            "address1": "Rødovre Centrum 1, G, St.",
+            "address2": "Butik 51",
+            "city": "Rødovre",
+            "postal": "2610",
+            "irisServiceId": 505109,
+            "irisLocationId": 2003,
+            "openingHours": {
+                "SATURDAY": {
+                    "id": 97,
+                    "weekday": "SATURDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:00",
+                    "closed": false
+                },
+                "THURSDAY": {
+                    "id": 95,
+                    "weekday": "THURSDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "FRIDAY": {
+                    "id": 96,
+                    "weekday": "FRIDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "WEDNESDAY": {
+                    "id": 94,
+                    "weekday": "WEDNESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "TUESDAY": {
+                    "id": 93,
+                    "weekday": "TUESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "MONDAY": {
+                    "id": 92,
+                    "weekday": "MONDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "SUNDAY": {
+                    "id": 98,
+                    "weekday": "SUNDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:00",
+                    "closed": false
+                }
+            },
+            "nonStandardOpeningHours": []
+        },
+        {
+            "aoId": 7866,
+            "name": "YouSee Waves",
+            "description": "I YouSee Waves har vi samlet de bedste løsninger inden for tv, bredbånd, mobil, telefoni og mobilt bredbånd. Vi er altid klar til at finde den bedste løsning til dit behov.<br /><br />Vi har mobiltelefoner og smartphones i alle prisklasser - så du kan finde det, der passer til dig. Vi har også iPads, tablets og spændende tilbehør.<br /><br />Du kan altid prøve vores produkter live i butikken og få hjælp til at komme godt i gang med fx din nye mobil. Vi opsætter den gerne for dig, så du får mest muligt ud af den med det samme.<br /><br />Vi glæder os til at se dig i butikken. Vi ligger i Waves Shoppingcenter i Greve med 110 forskellige butikker. Den ligger over for butikken Normal. Den nærmeste entre er indgang H. Du kan parkere gratis i centerets parkeringsområde.",
+            "email": "hundige@yousee.dk",
+            "phone": "70 12 18 01",
+            "geoblock": "Sjælland og øerne",
+            "latitude": 55.598236,
+            "longitude": 12.328433,
+            "onlineStreetViewLink": "https://goo.gl/maps/yYNd3gFMDYj7LThS8",
+            "address1": "Over bølgen 6, st., 10",
+            "address2": "",
+            "city": "Greve",
+            "postal": "2670",
+            "irisServiceId": 505111,
+            "irisLocationId": 2089,
+            "openingHours": {
+                "SATURDAY": {
+                    "id": 14,
+                    "weekday": "SATURDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:00",
+                    "closed": false
+                },
+                "THURSDAY": {
+                    "id": 12,
+                    "weekday": "THURSDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "FRIDAY": {
+                    "id": 13,
+                    "weekday": "FRIDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "WEDNESDAY": {
+                    "id": 11,
+                    "weekday": "WEDNESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "TUESDAY": {
+                    "id": 10,
+                    "weekday": "TUESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "MONDAY": {
+                    "id": 9,
+                    "weekday": "MONDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "SUNDAY": {
+                    "id": 15,
+                    "weekday": "SUNDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:00",
+                    "closed": false
+                }
+            },
+            "nonStandardOpeningHours": []
+        },
+        {
+            "aoId": 7867,
+            "name": "YouSee Frederiksberg",
+            "description": "I YouSee Frederiksberg har vi samlet tv, bredbånd og telefoni i et univers af underholdning fra YouSee. Vi er altid klar til at finde den bedste løsning til dit behov.<br /><br />Vores udvalg af mobiltelefoner og de nyeste smartphones er stort - og vi har produkter i alle prisklasser. Vi tilbyder også tablets, iPads og en masse tilbehør.<br /><br />Du kan komme ned i vores butik og anvende produkterne live. Vi står klar til at hjælpe dig med at komme godt fra start, så du får mest muligt ud af dit nye køb.<br /><br />Vi glæder os til at se dig i butikken. YouSee Frederiksberg befinder sig i starten af Falkoner Alle på Frederiksberg - imellem SAS Hotellet og Frederiksberg Rådhus og over for Lagkage Huset. Du kan parkere på Howitzvej. Der er kort gang fra Frederiksberg Metro, og buslinjerne 18 og 9A kører til Frederiksberg Rådhus - kun 5 minutters gang fra butikken.",
+            "email": "frederiksberg@yousee.dk",
+            "phone": "70 12 03 38",
+            "geoblock": "København",
+            "latitude": 55.678878,
+            "longitude": 12.5331498,
+            "onlineStreetViewLink": "https://goo.gl/maps/AcFaH3tYTmBjHTe8A",
+            "address1": "Falkoner Allé 3",
+            "address2": "",
+            "city": "Frederiksberg",
+            "postal": "2000",
+            "irisServiceId": 505104,
+            "irisLocationId": 2002,
+            "openingHours": {
+                "SATURDAY": {
+                    "id": 104,
+                    "weekday": "SATURDAY",
+                    "openTime": "10:00",
+                    "closeTime": "15:00",
+                    "closed": false
+                },
+                "THURSDAY": {
+                    "id": 102,
+                    "weekday": "THURSDAY",
+                    "openTime": "10:00",
+                    "closeTime": "18:00",
+                    "closed": false
+                },
+                "FRIDAY": {
+                    "id": 103,
+                    "weekday": "FRIDAY",
+                    "openTime": "10:00",
+                    "closeTime": "18:00",
+                    "closed": false
+                },
+                "WEDNESDAY": {
+                    "id": 101,
+                    "weekday": "WEDNESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "18:00",
+                    "closed": false
+                },
+                "TUESDAY": {
+                    "id": 100,
+                    "weekday": "TUESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "18:00",
+                    "closed": false
+                },
+                "MONDAY": {
+                    "id": 99,
+                    "weekday": "MONDAY",
+                    "openTime": "10:00",
+                    "closeTime": "18:00",
+                    "closed": false
+                },
+                "SUNDAY": {
+                    "id": 105,
+                    "weekday": "SUNDAY",
+                    "closed": true
+                }
+            },
+            "nonStandardOpeningHours": []
+        },
+        {
+            "aoId": 7868,
+            "name": "YouSee Fisketorvet",
+            "description": "I YouSee Fisketorvet har vi samlet de bedste løsninger inden for tv, bredbånd, mobil, telefoni og mobilt bredbånd. Vi er altid klar til at finde den bedste løsning til dit behov.<br /><br />Vi har et stort udbud af mobiltelefoner og de nyeste smartphones i alle prisklasser. Desuden har vi tablets, iPads og en masse spændende tilbehør.<br /><br />I alle vores butikker har du mulighed for at teste vores produkter live. Vi hjælper dig med at komme i gang med dine nye produkter - fx opsætter vi gerne din mobil for dig, så du kan komme fint fra start.<br /><br />Vi glæder os til at se dig i butikken. YouSee Fisketorvet ligger i Fisketorvet Copenhagen Mall på Plan 1 - lige ved siden af Humac. Du kan komme til Fisketorvet med bil og offentlig transport. Kommer du i bil, er der tre timers gratis parkering i kælderen og på taget af centret. S-togs linje A, E, Bx, B, C og H standser på Dybbølsbro Station, som kun ligger et stop fra Københavns Hovedbanegård. Fra Dybbølsbro Station er der 5 minutters gang til Fisketorvet. Desuden kører buslinje 1A, 30 og 65E lige til døren. Alle cyklister og gående, som kommer fra Islands Brygge og Amager, kan tage smutvejen over havnen via Bryggebroen til Fisketorvet. I sommerhalvåret kan du også sejle med båd fra Nyhavn til Fisketorvet. Vi glæder os til at se dig i butikken.",
+            "email": "fisketorvet@yousee.dk",
+            "phone": "70 12 77 27",
+            "geoblock": "København",
+            "latitude": 55.6624503,
+            "longitude": 12.5629347,
+            "onlineStreetViewLink": "https://goo.gl/maps/1djWMM6mjAe4N84q9",
+            "address1": "Fisketorvet Shoppingcenter 108",
+            "address2": "Kalvebod Brygge 59",
+            "city": "København V",
+            "postal": "1560",
+            "irisServiceId": 505103,
+            "irisLocationId": 2092,
+            "openingHours": {
+                "SATURDAY": {
+                    "id": 111,
+                    "weekday": "SATURDAY",
+                    "openTime": "10:00",
+                    "closeTime": "20:00",
+                    "closed": false
+                },
+                "THURSDAY": {
+                    "id": 109,
+                    "weekday": "THURSDAY",
+                    "openTime": "10:00",
+                    "closeTime": "20:00",
+                    "closed": false
+                },
+                "FRIDAY": {
+                    "id": 110,
+                    "weekday": "FRIDAY",
+                    "openTime": "10:00",
+                    "closeTime": "20:00",
+                    "closed": false
+                },
+                "WEDNESDAY": {
+                    "id": 108,
+                    "weekday": "WEDNESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "20:00",
+                    "closed": false
+                },
+                "TUESDAY": {
+                    "id": 107,
+                    "weekday": "TUESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "20:00",
+                    "closed": false
+                },
+                "MONDAY": {
+                    "id": 106,
+                    "weekday": "MONDAY",
+                    "openTime": "10:00",
+                    "closeTime": "20:00",
+                    "closed": false
+                },
+                "SUNDAY": {
+                    "id": 112,
+                    "weekday": "SUNDAY",
+                    "openTime": "10:00",
+                    "closeTime": "20:00",
+                    "closed": false
+                }
+            },
+            "nonStandardOpeningHours": []
+        },
+        {
+            "aoId": 7869,
+            "name": "YouSee Amager Centret",
+            "description": "I YouSee Amager Centret tilbyder vi de bedste løsninger inden for tv, bredbånd, mobil, telefoni og mobilt bredbånd. Og vi hjælper dig naturligvis med at finde den perfekte løsning - præcis til dit behov.<br /><br />Vi har et stort sortiment af mobiltelefoner og de nyeste smartphones i alle prisklasser. I butikken kan du også købe tablets, iPads og masser af lækkert tilbehør.<br /><br />Du kan altid prøve at bruge vores produkter live i butikken og få hjælp til at komme godt i gang med fx din nye mobil. Vi opsætter den gerne for dig, så du kommer fint fra start.<br /><br />Vi glæder os til at se dig i butikken. Vi ligger i Amager Centret - i stueplan over for Føtex og lige ved indgangen til centret, som går ud til Reberbanegade. Parker bilen sikkert i centrets p-hus, og hold gratis den første time. Metro og bus går begge direkte til centret - metrostationen hedder Amagerbro.",
+            "email": "amager201@yousee.dk",
+            "phone": "70 12 20 01",
+            "geoblock": "København",
+            "latitude": 55.6631081,
+            "longitude": 12.6047435,
+            "onlineStreetViewLink": "https://www.google.dk/maps/place/YouSee/@55.6630701,12.6050641,3a,75y,287h,90t/data=!3m8!1e1!3m6!1sTs9mTGuJtV0AAAQ1mLgyPA!2e0!3e2!6s%2F%2Fgeo3.ggpht.com%2Fcbk%3Fpanoid%3DTs9mTGuJtV0AAAQ1mLgyPA%26output%3Dthumbnail%26cb_client%3Dsearch.TACTILE.gps%26thumb%3D2%26w%3D129%26h%3D106%26yaw%3D287.99817%26pitch%3D0%26thumbfov%3D100!7i13312!8i6656!4m5!3m4!1s0x465253495ba3b363:0xd688f8c0a042e850!8m2!3d55.662922!4d12.603633!6m1!1e1",
+            "address1": "Reberbanegade 3",
+            "address2": "",
+            "city": "København S",
+            "postal": "2300",
+            "irisServiceId": 505107,
+            "irisLocationId": 2001,
+            "openingHours": {
+                "SATURDAY": {
+                    "id": 118,
+                    "weekday": "SATURDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:00",
+                    "closed": false
+                },
+                "THURSDAY": {
+                    "id": 116,
+                    "weekday": "THURSDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "FRIDAY": {
+                    "id": 117,
+                    "weekday": "FRIDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "WEDNESDAY": {
+                    "id": 115,
+                    "weekday": "WEDNESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "TUESDAY": {
+                    "id": 114,
+                    "weekday": "TUESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "MONDAY": {
+                    "id": 113,
+                    "weekday": "MONDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "SUNDAY": {
+                    "id": 119,
+                    "weekday": "SUNDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:00",
+                    "closed": false
+                }
+            },
+            "nonStandardOpeningHours": [
+                {
+                    "id": 11,
+                    "name": " BlackFriday",
+                    "date": "2022-04-12",
+                    "openTime": "10:36",
+                    "closeTime": "11:00",
+                    "closed": false
+                }
+            ]
+        },
+        {
+            "aoId": 7873,
+            "name": "YouSee Rønne",
+            "description": "I YouSee Rønne har vi samlet tv, bredbånd og telefoni i et univers af underholdning fra YouSee. Vi er altid klar til at finde den bedste løsning til dit behov.<br /><br />Vi har også et stort udbud af mobiltelefoner og de nyeste smartphones i alle prisklasser. I butikken kan du også købe tablets, iPads og masser af lækkert tilbehør.<br /><br />Du er altid velkommen i vores butik, så du kan prøve produkterne live. Vi vil gerne hjælpe dig med dit nye køb - fx kan vi opsætte din smartphone, så du kan komme i gang i en fart.<br /><br />Vi glæder os til at se dig i butikken. YouSee Rønne ligger i Rønne centrum ved Store Torv og Bornholmercentret. Her holder Eurospar, Synoptik og Ur- og Guldhuset også til. Indgangen til butikken er ved siden af indgangen til Eurospar. Butikken ligger ud til Store Torv, hvor der er en stor 2 timers parkeringsplads. Er du med bus, holder de i Snellemark mindre end 200 meter fra butikken.",
+            "email": "ronne239@yousee.dk",
+            "phone": "70 12 18 10",
+            "geoblock": "Sjælland og øerne",
+            "latitude": 55.101654,
+            "longitude": 14.6993888,
+            "onlineStreetViewLink": "https://goo.gl/maps/phM9ZnkvYBhcBuZP9",
+            "address1": "Bornholmercentret",
+            "address2": "Store Torv 11",
+            "city": "Rønne",
+            "postal": "3700",
+            "irisServiceId": 505119,
+            "irisLocationId": 2090,
+            "openingHours": {
+                "SATURDAY": {
+                    "id": 28,
+                    "weekday": "SATURDAY",
+                    "openTime": "09:30",
+                    "closeTime": "13:00",
+                    "closed": false
+                },
+                "THURSDAY": {
+                    "id": 26,
+                    "weekday": "THURSDAY",
+                    "openTime": "09:30",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "FRIDAY": {
+                    "id": 27,
+                    "weekday": "FRIDAY",
+                    "openTime": "09:30",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "WEDNESDAY": {
+                    "id": 25,
+                    "weekday": "WEDNESDAY",
+                    "openTime": "09:30",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "TUESDAY": {
+                    "id": 24,
+                    "weekday": "TUESDAY",
+                    "openTime": "09:30",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "MONDAY": {
+                    "id": 23,
+                    "weekday": "MONDAY",
+                    "openTime": "09:30",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "SUNDAY": {
+                    "id": 29,
+                    "weekday": "SUNDAY",
+                    "closed": true
+                }
+            },
+            "nonStandardOpeningHours": []
+        },
+        {
+            "aoId": 7875,
+            "name": "YouSee Helsingør",
+            "description": "I YouSee Helsingør tilbyder vi de bedste løsninger inden for tv, bredbånd, mobil, telefoni og mobilt bredbånd. Og vi hjælper dig naturligvis med at finde den perfekte løsning præcis til dit behov.<br /><br />Vi har mobiltelefoner og smartphones i alle prisklasser, så du kan finde netop den, der passer til dig. Vi har også iPads, tablets og en masse tilbehør.<br /><br />Du kan altid prøve vores produkter live i butikken og få hjælp til at komme godt i gang med fx din nye mobil. Vi opsætter den gerne for dig, så du får mest muligt ud af den lige fra start.<br /><br />Vi glæder os til at se dig i butikken. YouSee Helsingør ligger i gågaden i byens centrum ved siden af Oste Butikken og over for Maler- og Tapethuset. Du kan parkere i p-huset ved Helsingør Bycenter. Og fra Helsingør Station til butikken tager det ca. 5 minutter at gå.",
+            "email": "helsingoer@yousee.dk",
+            "phone": "70 12 80 01",
+            "geoblock": "Sjælland og øerne",
+            "latitude": 56.0332315,
+            "longitude": 12.6094159,
+            "onlineStreetViewLink": "https://goo.gl/maps/6ajhw741g811VFXh9",
+            "address1": "Stengade 21",
+            "address2": "",
+            "city": "Helsingør",
+            "postal": "3000",
+            "irisServiceId": 505115,
+            "irisLocationId": 2097,
+            "openingHours": {
+                "SATURDAY": {
+                    "id": 35,
+                    "weekday": "SATURDAY",
+                    "openTime": "10:00",
+                    "closeTime": "15:00",
+                    "closed": false
+                },
+                "THURSDAY": {
+                    "id": 33,
+                    "weekday": "THURSDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "FRIDAY": {
+                    "id": 34,
+                    "weekday": "FRIDAY",
+                    "openTime": "10:00",
+                    "closeTime": "18:00",
+                    "closed": false
+                },
+                "WEDNESDAY": {
+                    "id": 32,
+                    "weekday": "WEDNESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "TUESDAY": {
+                    "id": 31,
+                    "weekday": "TUESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "MONDAY": {
+                    "id": 30,
+                    "weekday": "MONDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "SUNDAY": {
+                    "id": 36,
+                    "weekday": "SUNDAY",
+                    "closed": true
+                }
+            },
+            "nonStandardOpeningHours": []
+        },
+        {
+            "aoId": 7876,
+            "name": "YouSee Frederiksborggade",
+            "description": "I YouSee Frederiksborggade har vi samlet tv, bredbånd og telefoni i et univers af underholdning fra YouSee. Vi er altid klar til at finde den bedste løsning til dit behov.<br /><br />Vores udvalg af mobiltelefoner og de nyeste smartphones er stort - og vi har produkter i alle prisklasser. Vi tilbyder også tablets, iPads og en masse tilbehør.<br /><br />Du kan komme ned i vores butik og anvende produkterne live. Vi står klar til at hjælpe dig med at komme godt fra start, så du får mest muligt ud af dit nye køb.<br /><br />Vi glæder os til at se dig. YouSee butikken befinder sig i starten af Frederiksborggade i indre by i København - ved siden af Espresso House og næsten lige overfor Burger King. Der er ca. et minuts gå gang fra Nørreport station.",
+            "email": "frederiksborggade@yousee.dk",
+            "phone": "70 12 00 50",
+            "geoblock": "København",
+            "latitude": 55.6829765,
+            "longitude": 12.5729213,
+            "onlineStreetViewLink": "https://goo.gl/maps/TN4aF2QWrC2Gpn2C8",
+            "address1": "Frederiksborggade 5",
+            "address2": "",
+            "city": "København K",
+            "postal": "1360",
+            "irisServiceId": 11007,
+            "irisLocationId": 2009,
+            "openingHours": {},
+            "nonStandardOpeningHours": []
+        },
+        {
+            "aoId": 7877,
+            "name": "YouSee Køge",
+            "description": "I YouSee Køge har vi samlet de bedste løsninger inden for tv, bredbånd, mobil, telefoni og mobilt bredbånd - og vi er altid klar til at hjælpe dig.<br /><br />Vores udbud af mobiltelefoner og de nyeste smartphones er stort - og vi har produkter i alle prisklasser. Vi tilbyder også tablets, iPads og en masse tilbehør.<br /><br />I alle vores butikker har du mulighed for at prøve vores produkter live. Vi hjælper dig med at komme godt i gang med dine nye køb - fx opsætter vi gerne din mobil for dig, så du kan komme godt fra start.<br /><br />Vi glæder os til at se dig i butikken. YouSee Køge ligger i gågaden lige ud til Store Torv og ved siden af Eurospar. På Store Torv er der en stor 1 times parkeringsplads. Og butikken ligger ca. 5 minutters gang fra Køge Station.",
+            "email": "koge226@yousee.dk",
+            "phone": "70 12 63 90",
+            "geoblock": "Sjælland og øerne",
+            "latitude": 55.4569444,
+            "longitude": 12.1827914,
+            "onlineStreetViewLink": "https://goo.gl/maps/FMc9W2SLiFZUB25h9",
+            "address1": "Nørregade 1 B",
+            "address2": "",
+            "city": "Køge",
+            "postal": "4600",
+            "irisServiceId": 505124,
+            "irisLocationId": 2018,
+            "openingHours": {
+                "SATURDAY": {
+                    "id": 42,
+                    "weekday": "SATURDAY",
+                    "openTime": "10:00",
+                    "closeTime": "15:00",
+                    "closed": false
+                },
+                "THURSDAY": {
+                    "id": 40,
+                    "weekday": "THURSDAY",
+                    "openTime": "10:00",
+                    "closeTime": "18:00",
+                    "closed": false
+                },
+                "FRIDAY": {
+                    "id": 41,
+                    "weekday": "FRIDAY",
+                    "openTime": "10:00",
+                    "closeTime": "18:00",
+                    "closed": false
+                },
+                "WEDNESDAY": {
+                    "id": 39,
+                    "weekday": "WEDNESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "18:00",
+                    "closed": false
+                },
+                "TUESDAY": {
+                    "id": 38,
+                    "weekday": "TUESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "18:00",
+                    "closed": false
+                },
+                "MONDAY": {
+                    "id": 37,
+                    "weekday": "MONDAY",
+                    "openTime": "10:00",
+                    "closeTime": "18:00",
+                    "closed": false
+                },
+                "SUNDAY": {
+                    "id": 43,
+                    "weekday": "SUNDAY",
+                    "closed": true
+                }
+            },
+            "nonStandardOpeningHours": []
+        },
+        {
+            "aoId": 7878,
+            "name": "IRMA Shadow",
+            "description": "Dawn test butik tegl.",
+            "email": "sbje@nuuday.dk",
+            "phone": "40307320",
+            "startDate": "2022-10-27",
+            "endDate": "2029-10-27",
+            "geoblock": "",
+            "latitude": 55.654369,
+            "longitude": 12.543528,
+            "onlineStreetViewLink": "",
+            "address1": "Teglholmsgade 1",
+            "address2": "L-041-39",
+            "city": "Københavs SVV",
+            "postal": "2450",
+            "irisServiceId": 11007,
+            "irisLocationId": 2009,
+            "openingHours": {
+                "SATURDAY": {
+                    "id": 48,
+                    "weekday": "SATURDAY",
+                    "openTime": "10:00",
+                    "closeTime": "15:00",
+                    "closed": false
+                },
+                "THURSDAY": {
+                    "id": 46,
+                    "weekday": "THURSDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "FRIDAY": {
+                    "id": 47,
+                    "weekday": "FRIDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "WEDNESDAY": {
+                    "id": 45,
+                    "weekday": "WEDNESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "TUESDAY": {
+                    "id": 44,
+                    "weekday": "TUESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "MONDAY": {
+                    "id": 1,
+                    "weekday": "MONDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "SUNDAY": {
+                    "id": 49,
+                    "weekday": "SUNDAY",
+                    "closed": true
+                }
+            },
+            "nonStandardOpeningHours": []
+        },
+        {
+            "aoId": 7879,
+            "name": "YouSee Holbæk",
+            "description": "I YouSee Holbæk har vi samlet de bedste løsninger inden for tv, bredbånd, mobil, telefoni og mobilt bredbånd - og vi er altid klar til at hjælpe dig.<br /><br />Du finder mobiltelefoner og smartphones i alle prisklasser. Og vi har også iPads, tablets og ekstraudstyr.<br /><br />I alle vores butikker har du mulighed for at prøve vores produkter live. Vi hjælper dig med at komme godt i gang med dine nye produkter, og fx opsætter vi gerne din nye smartphone, så du kan komme godt i gang.<br /><br />Vi glæder os til at se dig i butikken. YouSee Holbæk ligger på hovedgaden midt i byens centrum lige over for Elefant Apoteket. Du kan parkere bag det gamle Kvickly og på havnen - begge steder på Havnevej - hvor der er 2 og 4 timers gratisparkering. Kommer du med tog eller bus, så er busterminalen og banegården ca. 10 minutters gang fra butikken.",
+            "email": "holbaek@yousee.dk",
+            "phone": "70 12 09 66",
+            "geoblock": "Sjælland og øerne",
+            "latitude": 55.7180079,
+            "longitude": 11.7110163,
+            "onlineStreetViewLink": "https://goo.gl/maps/vrXDEoKnMhBN5cyj8",
+            "address1": "Ahlgade 25",
+            "address2": "",
+            "city": "Holbæk",
+            "postal": "4300",
+            "irisServiceId": 505122,
+            "irisLocationId": 2011,
+            "openingHours": {
+                "SATURDAY": {
+                    "id": 55,
+                    "weekday": "SATURDAY",
+                    "openTime": "10:00",
+                    "closeTime": "15:00",
+                    "closed": false
+                },
+                "THURSDAY": {
+                    "id": 53,
+                    "weekday": "THURSDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "FRIDAY": {
+                    "id": 54,
+                    "weekday": "FRIDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "WEDNESDAY": {
+                    "id": 52,
+                    "weekday": "WEDNESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "TUESDAY": {
+                    "id": 51,
+                    "weekday": "TUESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "MONDAY": {
+                    "id": 50,
+                    "weekday": "MONDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "SUNDAY": {
+                    "id": 56,
+                    "weekday": "SUNDAY",
+                    "closed": true
+                }
+            },
+            "nonStandardOpeningHours": []
+        },
+        {
+            "aoId": 7882,
+            "name": "YouSee Slagelse",
+            "description": "I YouSee Slagelse har vi samlet tv, bredbånd og telefoni i et univers af underholdning fra YouSee. Vi er altid klar til at finde den bedste løsning til dit behov.<br /><br />Vi har et stort sortiment af mobiltelefoner og de nyeste smartphones i alle prisklasser. Du kan også købe tablets, iPads og masser af lækkert tilbehør.<br /><br />Du har altid mulighed for at komme ned i vores butik og prøve varerne live. Vi vil gerne hjælpe dig med dit nye køb - fx kan vi opsætte din telefon for dig, så du kan komme i gang i en fart.<br /><br />Vi glæder os til at se dig i butikken. YouSee Slagelse ligger i Vestsjællandscentret - ved siden af Thiele - benyt indgangen ved Casinotorvet. Centret har parkering - hvor de fleste pladser er med 3 timers parkering.",
+            "email": "slagelse@yousee.dk",
+            "phone": "70 12 21 30",
+            "geoblock": "Sjælland og øerne",
+            "latitude": 55.4043284,
+            "longitude": 11.3565937,
+            "onlineStreetViewLink": "https://goo.gl/maps/1mvgqefTRNQQ1eBz6",
+            "address1": "Vestsjællandscentret 10A, 1. sal",
+            "address2": "Butik 114",
+            "city": "Slagelse",
+            "postal": "4200",
+            "irisServiceId": 505121,
+            "irisLocationId": 4260,
+            "openingHours": {
+                "SATURDAY": {
+                    "id": 62,
+                    "weekday": "SATURDAY",
+                    "openTime": "10:00",
+                    "closeTime": "16:00",
+                    "closed": false
+                },
+                "THURSDAY": {
+                    "id": 60,
+                    "weekday": "THURSDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "FRIDAY": {
+                    "id": 61,
+                    "weekday": "FRIDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "WEDNESDAY": {
+                    "id": 59,
+                    "weekday": "WEDNESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "TUESDAY": {
+                    "id": 58,
+                    "weekday": "TUESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "MONDAY": {
+                    "id": 57,
+                    "weekday": "MONDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "SUNDAY": {
+                    "id": 63,
+                    "weekday": "SUNDAY",
+                    "openTime": "11:00",
+                    "closeTime": "15:00",
+                    "closed": false
+                }
+            },
+            "nonStandardOpeningHours": []
+        },
+        {
+            "aoId": 7883,
+            "name": "YouSee Fields",
+            "description": "I YouSee Fields har vi de bedste løsninger indenfor tv, bredbånd, mobil, telefoni og mobilt bredbånd. Vi er altid klar til at finde den bedste løsning til dit behov.<br /><br />Vi har et bredt udvalg af mobiltelefoner og de nyeste smartphones i alle prisklasser. Desuden har vi tablets, iPads og uendeligt meget tilbehør.<br /><br />I alle vores butikker har du mulighed for at prøve vores produkter live. Vi hjælper dig med at komme i gang med dine nye produkter, og vi opsætter også gerne for dig, så du kan komme fint fra start.<br /><br />Vi glæder os til at se dig i butikken. YouSee Fields ligger i Skandinaviens største shoppingcenter, Fields. Butikken ligger på plan 0 (stueplan), lige over for Matas og i samme ende som Bilka. Der er masser af gode parkeringsmuligheder i centrets parkeringshus, og første time er gratis. Du kommer nemt til Fields med både bus, tog og metro - de stopper alle lige ved centret.",
+            "email": "fieldscph@yousee.dk",
+            "phone": "70 12 87 88",
+            "geoblock": "København",
+            "latitude": 55.6300534,
+            "longitude": 12.578095,
+            "onlineStreetViewLink": "https://goo.gl/maps/s3vfx6AJfC3bdjzSA",
+            "address1": "Arne Jacobsens Allé 12",
+            "address2": "Butik 144",
+            "city": "København S",
+            "postal": "2300",
+            "irisServiceId": 505106,
+            "irisLocationId": 4098,
+            "openingHours": {
+                "SATURDAY": {
+                    "id": 125,
+                    "weekday": "SATURDAY",
+                    "openTime": "10:00",
+                    "closeTime": "20:00",
+                    "closed": false
+                },
+                "THURSDAY": {
+                    "id": 123,
+                    "weekday": "THURSDAY",
+                    "openTime": "10:00",
+                    "closeTime": "20:00",
+                    "closed": false
+                },
+                "FRIDAY": {
+                    "id": 124,
+                    "weekday": "FRIDAY",
+                    "openTime": "10:00",
+                    "closeTime": "20:00",
+                    "closed": false
+                },
+                "WEDNESDAY": {
+                    "id": 122,
+                    "weekday": "WEDNESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "20:00",
+                    "closed": false
+                },
+                "TUESDAY": {
+                    "id": 121,
+                    "weekday": "TUESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "20:00",
+                    "closed": false
+                },
+                "MONDAY": {
+                    "id": 120,
+                    "weekday": "MONDAY",
+                    "openTime": "10:00",
+                    "closeTime": "20:00",
+                    "closed": false
+                },
+                "SUNDAY": {
+                    "id": 126,
+                    "weekday": "SUNDAY",
+                    "openTime": "10:00",
+                    "closeTime": "20:00",
+                    "closed": false
+                }
+            },
+            "nonStandardOpeningHours": []
+        },
+        {
+            "aoId": 7887,
+            "name": "YouSee Næstved Storcenter",
+            "description": "I YouSee Næstved Storcenter har vi samlet de bedste løsninger inden for tv, bredbånd, mobil, telefoni og mobilt bredbånd. Vi er altid klar til at finde den bedste løsning til netop dit behov.<br /><br />Vi har et bredt sortiment af mobiltelefoner og de nyeste smartphones i alle prislejer. Desuden har vi tablets, iPads og uendeligt meget tilbehør.<br /><br />Du har altid mulighed for at komme ned i vores butik og prøve varerne live. Vi vil altid gerne hjælpe dig med dit nye køb - fx kan vi opsætte din smartphone for dig, så du kan komme i gang i en fart.<br /><br />Vi glæder os til at se dig i butikken. Vi ligger i Næstved Storcenter, som er Region Sjællands største shoppingcenter. Vi ligger i stueplan på det såkaldte YouSee torv og ved siden af Pieces og Solo. Der er 2000 gratis parkeringspladser ved centret. Parkeringsområde 9-10-11-12 er tættest på butikken, og indgangene ved Bilka og hovedindgangen er begge nær butikken. Buslinjerne 601A og 607 kører direkte til centres hovedindgang.  ",
+            "email": "naestved@yousee.dk",
+            "phone": "70 12 94 50",
+            "geoblock": "Sjælland og øerne",
+            "latitude": 55.2530522,
+            "longitude": 11.7815193,
+            "onlineStreetViewLink": "https://goo.gl/maps/V5ReTfrVDZoytrHy9",
+            "address1": "Næstved Storcenter",
+            "address2": "Butik 17",
+            "city": "Næstved",
+            "postal": "4700",
+            "irisServiceId": 505125,
+            "irisLocationId": 2017,
+            "openingHours": {
+                "SATURDAY": {
+                    "id": 69,
+                    "weekday": "SATURDAY",
+                    "openTime": "10:00",
+                    "closeTime": "16:00",
+                    "closed": false
+                },
+                "THURSDAY": {
+                    "id": 67,
+                    "weekday": "THURSDAY",
+                    "openTime": "10:00",
+                    "closeTime": "20:00",
+                    "closed": false
+                },
+                "FRIDAY": {
+                    "id": 68,
+                    "weekday": "FRIDAY",
+                    "openTime": "10:00",
+                    "closeTime": "20:00",
+                    "closed": false
+                },
+                "WEDNESDAY": {
+                    "id": 66,
+                    "weekday": "WEDNESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "20:00",
+                    "closed": false
+                },
+                "TUESDAY": {
+                    "id": 65,
+                    "weekday": "TUESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "20:00",
+                    "closed": false
+                },
+                "MONDAY": {
+                    "id": 64,
+                    "weekday": "MONDAY",
+                    "openTime": "10:00",
+                    "closeTime": "20:00",
+                    "closed": false
+                },
+                "SUNDAY": {
+                    "id": 70,
+                    "weekday": "SUNDAY",
+                    "openTime": "10:00",
+                    "closeTime": "16:00",
+                    "closed": false
+                }
+            },
+            "nonStandardOpeningHours": []
+        },
+        {
+            "aoId": 7892,
+            "name": "YouSee Nykøbing Falster",
+            "description": "I YouSee Nykøbing Falster har vi samlet de bedste løsninger inden for tv, bredbånd, mobil, telefoni og mobilt bredbånd. Vi er altid klar til at finde den bedste løsning til dit behov.<br /><br />Vi har et stort udvalg af mobiltelefoner og de nyeste smartphones i alle prisklasser. Desuden har vi tablets, iPads og meget forskelligt tilbehør.<br /><br />Du kan komme ned i vores butik og teste produkterne live. Vi står klar til at hjælpe dig med at komme godt fra start, så du får mest ud af dit nye køb.<br /><br />Vi glæder os til at se dig i butikken. YouSee Nykøbing Falster ligger i gågaden i byens centrum ved siden af H&M og over for Imerco. Der er parkeringspladser bag H&M med 3 timers gratis parkering. Tog- og busstationen ligger ca. 5 minutters gang fra butikken.",
+            "email": "nykobingfalster@yousee.dk",
+            "phone": "70 12 80 05",
+            "geoblock": "Sjælland og øerne",
+            "latitude": 54.7664536,
+            "longitude": 11.8707515,
+            "onlineStreetViewLink": "https://goo.gl/maps/ByikDRB33mtiGA9y6",
+            "address1": "Jernbanegade 15 A",
+            "address2": "",
+            "city": "Nykøbing F",
+            "postal": "4800",
+            "irisServiceId": 505127,
+            "irisLocationId": 4154,
+            "openingHours": {
+                "SATURDAY": {
+                    "id": 76,
+                    "weekday": "SATURDAY",
+                    "openTime": "09:30",
+                    "closeTime": "15:00",
+                    "closed": false
+                },
+                "THURSDAY": {
+                    "id": 74,
+                    "weekday": "THURSDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "FRIDAY": {
+                    "id": 75,
+                    "weekday": "FRIDAY",
+                    "openTime": "10:00",
+                    "closeTime": "18:00",
+                    "closed": false
+                },
+                "WEDNESDAY": {
+                    "id": 73,
+                    "weekday": "WEDNESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "TUESDAY": {
+                    "id": 72,
+                    "weekday": "TUESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "MONDAY": {
+                    "id": 71,
+                    "weekday": "MONDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "SUNDAY": {
+                    "id": 77,
+                    "weekday": "SUNDAY",
+                    "closed": true
+                }
+            },
+            "nonStandardOpeningHours": []
+        },
+        {
+            "aoId": 7935,
+            "name": "YouSee Odense City",
+            "description": "I YouSee Odense City tilbyder vi de bedste løsninger inden for tv, bredbånd, mobil, telefoni og mobilt bredbånd. Sammen kan vi finde den perfekte løsning - præcis til dit behov.<br /><br />Vi har et stort udvalg af mobiltelefoner og de nyeste smartphones i alle prisklasser. Desuden har vi tablets, iPads og en masse spændende ekstraudstyr.<br /><br />Du kan komme ned i vores butik og prøve produkterne live. Vi står klar til at hjælpe dig med at komme godt fra start, så du får mest muligt ud af dit nye køb.<br /><br />Vi glæder os til at se dig i butikken. YouSee Odense City ligger i gågaden i byens centrum, hvor Kongensgade og Vestergade møder hinanden. Butikken ligger ved siden af Mr. Isaksen og Froggy's Café. Du kan parkere bag Super Brugsen eller i p-huset i Brandts Passage få minutters gang fra butikken. Fra Banegården er der ca. 1 km.",
+            "email": "odensecity@yousee.dk",
+            "phone": "70 12 11 06",
+            "geoblock": "Fyn",
+            "latitude": 55.3945385,
+            "longitude": 10.3833028,
+            "onlineStreetViewLink": "https://goo.gl/maps/EzXXYF4cPeSDr9qY6",
+            "address1": "Vestergade 70",
+            "address2": "",
+            "city": "Odense C",
+            "postal": "5000",
+            "irisServiceId": 505129,
+            "irisLocationId": 4145,
+            "openingHours": {
+                "SATURDAY": {
+                    "id": 132,
+                    "weekday": "SATURDAY",
+                    "openTime": "10:00",
+                    "closeTime": "15:00",
+                    "closed": false
+                },
+                "THURSDAY": {
+                    "id": 130,
+                    "weekday": "THURSDAY",
+                    "openTime": "10:00",
+                    "closeTime": "18:00",
+                    "closed": false
+                },
+                "FRIDAY": {
+                    "id": 131,
+                    "weekday": "FRIDAY",
+                    "openTime": "10:00",
+                    "closeTime": "18:00",
+                    "closed": false
+                },
+                "WEDNESDAY": {
+                    "id": 129,
+                    "weekday": "WEDNESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "TUESDAY": {
+                    "id": 128,
+                    "weekday": "TUESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "MONDAY": {
+                    "id": 127,
+                    "weekday": "MONDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "SUNDAY": {
+                    "id": 133,
+                    "weekday": "SUNDAY",
+                    "closed": true
+                }
+            },
+            "nonStandardOpeningHours": []
+        },
+        {
+            "aoId": 7936,
+            "name": "YouSee Aarhus City",
+            "description": "I YouSee Aarhus City tilbyder vi tv, bredbånd og telefoni i et univers af underholdning fra YouSee. Og vi hjælper dig selvfølgelig med at finde den perfekte løsning til netop dit behov.<br /><br />Vi har et stort udvalg af mobiltelefoner og de nyeste smartphones i alle prisklasser. Du kan også købe tablets, iPads og masser af lækkert tilbehør.<br /><br />I alle vores butikker har du mulighed for at prøve vores produkter live. Vi hjælper dig med at komme godt i gang med dine nye produkter, og vi opsætter også gerne din mobil for dig, så du kan komme fint fra start.<br /><br />Vi glæder os til at se dig i butikken. YouSee Aarhus City ligger i gågaden midt i hjertet af Aarhus - lige over for Salling Stormagasin. Der er parkeringsmuligheder i Sallings p-hus, og banegården samt rutebilstationen ligger ca. 10 minutters gang fra butikken.",
+            "email": "aarhus126@yousee.dk",
+            "phone": "70 12 70 88",
+            "geoblock": "Østjylland",
+            "latitude": 56.1544424,
+            "longitude": 10.206419,
+            "onlineStreetViewLink": "https://goo.gl/maps/DxtdbrTVLtrfwgjA9",
+            "address1": "Søndergade 40",
+            "address2": "",
+            "city": "Århus C",
+            "postal": "8000",
+            "irisServiceId": 505150,
+            "irisLocationId": 1030,
+            "openingHours": {
+                "SATURDAY": {
+                    "id": 153,
+                    "weekday": "SATURDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:00",
+                    "closed": false
+                },
+                "THURSDAY": {
+                    "id": 151,
+                    "weekday": "THURSDAY",
+                    "openTime": "10:00",
+                    "closeTime": "18:00",
+                    "closed": false
+                },
+                "FRIDAY": {
+                    "id": 152,
+                    "weekday": "FRIDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "WEDNESDAY": {
+                    "id": 150,
+                    "weekday": "WEDNESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "18:00",
+                    "closed": false
+                },
+                "TUESDAY": {
+                    "id": 149,
+                    "weekday": "TUESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "18:00",
+                    "closed": false
+                },
+                "MONDAY": {
+                    "id": 148,
+                    "weekday": "MONDAY",
+                    "openTime": "10:00",
+                    "closeTime": "18:00",
+                    "closed": false
+                },
+                "SUNDAY": {
+                    "id": 154,
+                    "weekday": "SUNDAY",
+                    "closed": true
+                }
+            },
+            "nonStandardOpeningHours": []
+        },
+        {
+            "aoId": 7938,
+            "name": "YouSee Svendborg",
+            "description": "I YouSee Svendborg tilbyder vi de bedste løsninger inden for tv, bredbånd, mobil, telefoni og mobilt bredbånd. Og vi hjælper dig naturligvis med at finde den perfekte løsning til netop dit behov.<br /><br />Vores sortiment af mobiltelefoner og de nyeste smartphones er stort - og vi har produkter i alle prislag. Vi tilbyder også tablets, iPads og en masse tilbehør.<br /><br />Du er altid velkommen i vores butik, så du kan teste produkterne live. Vi vil gerne hjælpe dig med dit nye køb - fx kan vi opsætte for dig, så du kommer i gang i en fart.<br /><br />Vi glæder os til at se dig i butikken. YouSee Svendborg ligger i gågaden ved byens torv - ca. 2 min gang fra busstationen og banegården. Du kan parkere ved torvet, banegården og centrumspladsen - alle inden for 5 min. Butikken har indgang ud til Møllergade, og derfra kan du se Lille scenen på torvet og Torve cafeen.",
+            "email": "svendborg@yousee.dk",
+            "phone": "70 12 20 24",
+            "geoblock": "Fyn",
+            "latitude": 55.0595267,
+            "longitude": 10.6112863,
+            "onlineStreetViewLink": "https://goo.gl/maps/WNfCZfNgAYAsbdK3A",
+            "address1": "Møllergade 18",
+            "address2": "",
+            "city": "Svendborg",
+            "postal": "5700",
+            "irisServiceId": 505131,
+            "irisLocationId": 53,
+            "openingHours": {
+                "SATURDAY": {
+                    "id": 139,
+                    "weekday": "SATURDAY",
+                    "openTime": "10:00",
+                    "closeTime": "14:00",
+                    "closed": false
+                },
+                "THURSDAY": {
+                    "id": 137,
+                    "weekday": "THURSDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "FRIDAY": {
+                    "id": 138,
+                    "weekday": "FRIDAY",
+                    "openTime": "10:00",
+                    "closeTime": "18:00",
+                    "closed": false
+                },
+                "WEDNESDAY": {
+                    "id": 136,
+                    "weekday": "WEDNESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "TUESDAY": {
+                    "id": 135,
+                    "weekday": "TUESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "MONDAY": {
+                    "id": 134,
+                    "weekday": "MONDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "SUNDAY": {
+                    "id": 140,
+                    "weekday": "SUNDAY",
+                    "closed": true
+                }
+            },
+            "nonStandardOpeningHours": []
+        },
+        {
+            "aoId": 7939,
+            "name": "YouSee Esbjerg",
+            "description": "I YouSee Esbjerg har vi samlet den bedste kundeservice og de bedste produkter på det bedste netværk - det er YouSee's tre løfter.<br /><br />Kom endelig forbi butikken - vi har eksemplarer af mange modeller, som du kan prøve, før du køber dem. På den måde er du sikker på et rigtigt valg blandt vores store udvalg af mobiltelefoner og de nyeste smartphones i alle prisklasser. Du kan også købe tablets, iPads og masser af lækkert tilbehør.<br /><br />Vi glæder os til at se dig i butikken. YouSee Esbjerg ligger i Broen Shopping. Der er parkeringsmuligheder på taget af Broen. Esbjerg Busstation og Banegården ligger ved siden af centret.",
+            "email": "esbjerg@yousee.dk",
+            "phone": "70 12 24 11",
+            "geoblock": "Syd- og Vestjylland",
+            "latitude": 55.4644767,
+            "longitude": 8.4581826,
+            "onlineStreetViewLink": "https://goo.gl/maps/5EVrQt8jfH4asAip8",
+            "address1": "Exnersgade 18, 1. sal, 51",
+            "address2": "Broen Shopping",
+            "city": "Esbjerg",
+            "postal": "6700",
+            "irisServiceId": 505137,
+            "irisLocationId": 4252,
+            "openingHours": {
+                "SATURDAY": {
+                    "id": 202,
+                    "weekday": "SATURDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:00",
+                    "closed": false
+                },
+                "THURSDAY": {
+                    "id": 200,
+                    "weekday": "THURSDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "FRIDAY": {
+                    "id": 201,
+                    "weekday": "FRIDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "WEDNESDAY": {
+                    "id": 199,
+                    "weekday": "WEDNESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "TUESDAY": {
+                    "id": 198,
+                    "weekday": "TUESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "MONDAY": {
+                    "id": 197,
+                    "weekday": "MONDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "SUNDAY": {
+                    "id": 203,
+                    "weekday": "SUNDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:00",
+                    "closed": false
+                }
+            },
+            "nonStandardOpeningHours": []
+        },
+        {
+            "aoId": 7940,
+            "name": "YouSee Randers",
+            "description": "I YouSee Randers har vi samlet den bedste kundeservice og de bedste produkter på det bedste netværk - det er YouSee's tre løfter.<br /><br />Vi har et stort udvalg af mobiltelefoner og de nyeste smartphones i alle prisklasser. Du kan også købe tablets, iPads og masser af lækkert tilbehør.<br /><br />I alle vores butikker har du mulighed for at prøve vores produkter live. Vi hjælper dig med at komme godt i gang med dine nye produkter, og vi opsætter også gerne for dig, så du kan komme fint fra start.<br /><br />Vi glæder os til at se dig i butikken. YouSee Randers ligger i gågaden i byens centrum med indgang i Brødregade 11 og ud mod Burschesgade. Fra indgangen kan du se butikkerne Marcus og Body Shop. Butikken ligger 2 min. gang fra busstation og 15 min. gang fra banegården. Kommer du i bil, er der mulighed for parkering i byens p-hus (Fischersgade 20). Derudover ligger butikken 10 min. gang fra en af Randers' store seværdigheder, Randers Regnskov.",
+            "email": "randers@yousee.dk",
+            "phone": "70 12 91 13",
+            "geoblock": "Østjylland",
+            "latitude": 56.4598161,
+            "longitude": 10.0377936,
+            "onlineStreetViewLink": "https://goo.gl/maps/NQknWgUfqmcWqGFQ9",
+            "address1": "Brødregade 11",
+            "address2": "",
+            "city": "Randers C",
+            "postal": "8900",
+            "irisServiceId": 505157,
+            "irisLocationId": 1018,
+            "openingHours": {
+                "SATURDAY": {
+                    "id": 160,
+                    "weekday": "SATURDAY",
+                    "openTime": "10:00",
+                    "closeTime": "15:00",
+                    "closed": false
+                },
+                "THURSDAY": {
+                    "id": 158,
+                    "weekday": "THURSDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "FRIDAY": {
+                    "id": 159,
+                    "weekday": "FRIDAY",
+                    "openTime": "10:00",
+                    "closeTime": "18:00",
+                    "closed": false
+                },
+                "WEDNESDAY": {
+                    "id": 157,
+                    "weekday": "WEDNESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "TUESDAY": {
+                    "id": 156,
+                    "weekday": "TUESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "MONDAY": {
+                    "id": 155,
+                    "weekday": "MONDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "SUNDAY": {
+                    "id": 161,
+                    "weekday": "SUNDAY",
+                    "closed": true
+                }
+            },
+            "nonStandardOpeningHours": []
+        },
+        {
+            "aoId": 7942,
+            "name": "YouSee Aalborg Storcenter",
+            "description": "I YouSee Aalborg Storcenter har vi samlet den bedste kundeservice og de bedste produkter på det bedste netværk - det er YouSee's tre løfter.<br /><br />Vi står alle klar, så vi kan yde den bedste support inden for tv, bredbånd, mobil, telefoni og mobilt bredbånd. <br /><br />Vores udvalg af mobiltelefoner og de nyeste smartphones er stort - og vi har produkter i alle prisklasser. Vi tilbyder også tablets, iPads og en masse tilbehør.",
+            "email": "Aalborgstorcenter@yousee.dk",
+            "phone": "70 12 78 77",
+            "geoblock": "Nordjylland",
+            "latitude": 57.0048972,
+            "longitude": 9.8751107,
+            "onlineStreetViewLink": "https://goo.gl/maps/yrbBKWhsVE3wJ1eRA",
+            "address1": "Hobrovej 452",
+            "address2": "Dør 5",
+            "city": "Aalborg SV",
+            "postal": "9200",
+            "irisServiceId": 505159,
+            "irisLocationId": 5795,
+            "openingHours": {
+                "SATURDAY": {
+                    "id": 223,
+                    "weekday": "SATURDAY",
+                    "openTime": "10:00",
+                    "closeTime": "16:00",
+                    "closed": false
+                },
+                "THURSDAY": {
+                    "id": 221,
+                    "weekday": "THURSDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "FRIDAY": {
+                    "id": 222,
+                    "weekday": "FRIDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "WEDNESDAY": {
+                    "id": 220,
+                    "weekday": "WEDNESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "TUESDAY": {
+                    "id": 219,
+                    "weekday": "TUESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "MONDAY": {
+                    "id": 218,
+                    "weekday": "MONDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "SUNDAY": {
+                    "id": 224,
+                    "weekday": "SUNDAY",
+                    "openTime": "10:00",
+                    "closeTime": "16:00",
+                    "closed": false
+                }
+            },
+            "nonStandardOpeningHours": []
+        },
+        {
+            "aoId": 7943,
+            "name": "YouSee Holstebro",
+            "description": "I YouSee Holstebro har vi samlet den bedste kundeservice og de bedste produkter på det bedste netværk - det er YouSee's tre løfter.<br /><br />Kom endelig forbi butikken - vi har eksemplarer af mange modeller, som du kan prøve, før du køber dem. På den måde er du sikker på et rigtigt valg blandt vores store udvalg af mobiltelefoner og de nyeste smartphones i alle prisklasser. Du kan også købe tablets, iPads og masser af lækkert tilbehør.<br /><br />Vi glæder os til at se dig i butikken. YouSee Holstebro ligger i Danmarks smukkeste gågade - kåret 4 år i træk. Butikken har Frellsen Chokolade til venstre og Havana Shoes og Slagter Bertelsen til højre. Der er få parkeringsmuligheder lige bag butikken ved kirken på Kirkepladsen. Større parkeringsplads finder du i Enghaven kun 200 meter fra butikken. Fra Holstebro Banegård og Rutebilstationen er der ca. 1 km. til butikken. Gå imod Politi Stationen og derfra videre over fodgængerfeltet til Nørreport Centret. Følg derefter Nørregade (gågaden) ca. 800 meter og derefter ligger butikken på højre hånd.",
+            "email": "holstebro@yousee.dk",
+            "phone": "70 12 55 01",
+            "geoblock": "Syd- og Vestjylland",
+            "latitude": 56.3591161,
+            "longitude": 8.6169811,
+            "onlineStreetViewLink": "https://goo.gl/maps/5VYuFaMtY2D9NX4m7",
+            "address1": "Nørregade 7",
+            "address2": "",
+            "city": "Holstebro",
+            "postal": "7500",
+            "irisServiceId": 505146,
+            "irisLocationId": 1011,
+            "openingHours": {
+                "SATURDAY": {
+                    "id": 209,
+                    "weekday": "SATURDAY",
+                    "openTime": "10:00",
+                    "closeTime": "15:00",
+                    "closed": false
+                },
+                "THURSDAY": {
+                    "id": 207,
+                    "weekday": "THURSDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "FRIDAY": {
+                    "id": 208,
+                    "weekday": "FRIDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "WEDNESDAY": {
+                    "id": 206,
+                    "weekday": "WEDNESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "TUESDAY": {
+                    "id": 205,
+                    "weekday": "TUESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "MONDAY": {
+                    "id": 204,
+                    "weekday": "MONDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "SUNDAY": {
+                    "id": 210,
+                    "weekday": "SUNDAY",
+                    "closed": true
+                }
+            },
+            "nonStandardOpeningHours": []
+        },
+        {
+            "aoId": 7944,
+            "name": "YouSee Thisted",
+            "description": "I YouSee Thisted har vi samlet den bedste kundeservice og de bedste produkter på det bedste netværk - det er YouSee's tre løfter.<br /><br />Vi har et bredt udvalg af mobiltelefoner og de nyeste smartphones i alle prisklasser. Desuden har vi tablets, iPads og uendeligt meget tilbehør.<br /><br />I alle vores butikker har du mulighed for at teste vores produkter live. Vi hjælper dig med at komme godt i gang med dine nye produkter - fx opsætter vi gerne for dig, så du kan komme fint fra start.<br /><br />Vi glæder os til at se dig i butikken. YouSee Thisted ligger i gågaden i byens centrum nær Thisted Kirke. Butikken er lige over for Super Brugsen og ved siden af Kop & Kande. Du kan parkere ved Frederiks Torv 5 minutter fra butikken. Tog- og busstationen er placeret ca. 15 minutter gang fra butikken.",
+            "email": "thisted@yousee.dk",
+            "phone": "70 12 11 01",
+            "geoblock": "Nordjylland",
+            "latitude": 56.954836,
+            "longitude": 8.687346,
+            "onlineStreetViewLink": "https://goo.gl/maps/ZSM6j6zWcLSx7UfG8",
+            "address1": "Vestergade 22 C",
+            "address2": "",
+            "city": "Thisted",
+            "postal": "7700",
+            "irisServiceId": 505147,
+            "irisLocationId": 1024,
+            "openingHours": {
+                "SATURDAY": {
+                    "id": 230,
+                    "weekday": "SATURDAY",
+                    "openTime": "09:30",
+                    "closeTime": "13:00",
+                    "closed": false
+                },
+                "THURSDAY": {
+                    "id": 228,
+                    "weekday": "THURSDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:00",
+                    "closed": false
+                },
+                "FRIDAY": {
+                    "id": 229,
+                    "weekday": "FRIDAY",
+                    "openTime": "10:00",
+                    "closeTime": "18:00",
+                    "closed": false
+                },
+                "WEDNESDAY": {
+                    "id": 227,
+                    "weekday": "WEDNESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:00",
+                    "closed": false
+                },
+                "TUESDAY": {
+                    "id": 226,
+                    "weekday": "TUESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:00",
+                    "closed": false
+                },
+                "MONDAY": {
+                    "id": 225,
+                    "weekday": "MONDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:00",
+                    "closed": false
+                },
+                "SUNDAY": {
+                    "id": 231,
+                    "weekday": "SUNDAY",
+                    "closed": true
+                }
+            },
+            "nonStandardOpeningHours": []
+        },
+        {
+            "aoId": 7945,
+            "name": "YouSee Viborg",
+            "description": "I YouSee Viborg har vi samlet den bedste kundeservice og de bedste produkter på det bedste netværk - det er YouSee's tre løfter.<br /><br />Vores udvalg af mobiltelefoner og de nyeste smartphones er stort - og vi har produkter i alle prisklasser. Vi tilbyder også tablets, iPads og en masse tilbehør.<br /><br />Du kan komme ned i vores butik og anvende produkterne live. Vi står klar til at hjælpe dig med at komme godt fra start, så du får mest muligt ud af dit nye køb.<br /><br />Vi glæder os til at se dig i butikken. YouSee Viborg ligger på gågaden midt i Viborg Centrum. Butikken ligger mellem The Body Shop og Alm. Brand Bank. Du finder parkeringsmuligheder på Preislers Plads, både på pladsen og i p-huset nedenunder. Banegården ligger ca. 1 km fra butikken, og buslinje 1, 2, 3 og 4 går til Trappetorvet tæt på butikken.",
+            "email": "viborgbutik@yousee.dk",
+            "phone": "70 12 20 14",
+            "geoblock": "Nordjylland",
+            "latitude": 56.449246,
+            "longitude": 9.406211,
+            "onlineStreetViewLink": "https://goo.gl/maps/MdU3AYuMSYG6T5G39",
+            "address1": "Sct. Mathiasgade 27",
+            "address2": "",
+            "city": "Viborg",
+            "postal": "8800",
+            "irisServiceId": 505156,
+            "irisLocationId": 1028,
+            "openingHours": {
+                "SATURDAY": {
+                    "id": 237,
+                    "weekday": "SATURDAY",
+                    "openTime": "10:00",
+                    "closeTime": "14:00",
+                    "closed": false
+                },
+                "THURSDAY": {
+                    "id": 235,
+                    "weekday": "THURSDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "FRIDAY": {
+                    "id": 236,
+                    "weekday": "FRIDAY",
+                    "openTime": "10:00",
+                    "closeTime": "18:00",
+                    "closed": false
+                },
+                "WEDNESDAY": {
+                    "id": 234,
+                    "weekday": "WEDNESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "TUESDAY": {
+                    "id": 233,
+                    "weekday": "TUESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "MONDAY": {
+                    "id": 232,
+                    "weekday": "MONDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "SUNDAY": {
+                    "id": 238,
+                    "weekday": "SUNDAY",
+                    "closed": true
+                }
+            },
+            "nonStandardOpeningHours": []
+        },
+        {
+            "aoId": 7946,
+            "name": "YouSee Skive",
+            "description": "I YouSee Skive har vi samlet den bedste kundeservice og de bedste produkter på det bedste netværk - det er YouSee's tre løfter.<br /><br />Vi har et stort udbud af mobiltelefoner og de nyeste smartphones i alle prisklasser. Du kan også købe tablets, iPads og masser af lækkert tilbehør.<br /><br />I alle vores butikker har du mulighed for at prøve vores produkter live. Vi hjælper dig med at komme godt i gang med dine nye produkter, og vi opsætter også gerne for dig, så du kan komme fint fra start.<br /><br />Vi glæder os til at se dig i butikken. YouSee Skive ligger i gågaden i byens centrum ved siden af Spar Nord og skråt over for det gamle Rådhus. Der er mulighed for parkering ved Fakta, som ligger bag ved butikken (Asylgade). Banegården ligger ca. 500 meter væk, og bybusser fra Banegården stopper ved det gamle Posthustorv små 5 minutters gang fra butikken.",
+            "email": "skive135@yousee.dk",
+            "phone": "70 12 43 35",
+            "geoblock": "Nordjylland",
+            "latitude": 56.566618,
+            "longitude": 9.0264673,
+            "onlineStreetViewLink": "https://goo.gl/maps/JLeqyFE3WUdksurS6",
+            "address1": "Adelgade 10",
+            "address2": "",
+            "city": "Skive",
+            "postal": "7800",
+            "irisServiceId": 505148,
+            "irisLocationId": 4205,
+            "openingHours": {
+                "SATURDAY": {
+                    "id": 244,
+                    "weekday": "SATURDAY",
+                    "openTime": "09:30",
+                    "closeTime": "14:00",
+                    "closed": false
+                },
+                "THURSDAY": {
+                    "id": 242,
+                    "weekday": "THURSDAY",
+                    "openTime": "09:30",
+                    "closeTime": "17:00",
+                    "closed": false
+                },
+                "FRIDAY": {
+                    "id": 243,
+                    "weekday": "FRIDAY",
+                    "openTime": "09:30",
+                    "closeTime": "17:00",
+                    "closed": false
+                },
+                "WEDNESDAY": {
+                    "id": 241,
+                    "weekday": "WEDNESDAY",
+                    "openTime": "09:30",
+                    "closeTime": "17:00",
+                    "closed": false
+                },
+                "TUESDAY": {
+                    "id": 240,
+                    "weekday": "TUESDAY",
+                    "openTime": "09:30",
+                    "closeTime": "17:00",
+                    "closed": false
+                },
+                "MONDAY": {
+                    "id": 239,
+                    "weekday": "MONDAY",
+                    "openTime": "09:30",
+                    "closeTime": "17:00",
+                    "closed": false
+                },
+                "SUNDAY": {
+                    "id": 245,
+                    "weekday": "SUNDAY",
+                    "closed": true
+                }
+            },
+            "nonStandardOpeningHours": []
+        },
+        {
+            "aoId": 7947,
+            "name": "YouSee herningCentret",
+            "description": "I YouSee herningCentret tilbyder vi de bedste løsninger inden for tv, bredbånd, mobil, telefoni og mobilt bredbånd. Og vi hjælper dig naturligvis med at finde den perfekte løsning præcis til dit behov.<br /><br />Kom endelig forbi butikken - vi har eksemplarer af mange modeller, som du kan prøve, før du køber dem. På den måde er du sikker på et rigtigt valg blandt vores store udbud af mobiltelefoner og de nyeste smartphones i alle prisklasser. Du kan også købe tablets, iPads og masser af lækkert tilbehør.<br /><br />Vi glæder os til at se dig i butikken. Vi ligger i herningCentret mellem indgang B og C. Du kan parkere på en af de 1250 gratis parkeringspladser uden tidsbegrænsning samt handicap-parkering ved alle indgange. For at komme til herningCentret med bus skal du tage linje 2 eller 5 mod Hammerum eller servicebussen S5 mod Holtbjerg. Afgange fra Herning Bybusterminal 4 gange pr. time på hverdage.",
+            "email": "herningcentret@yousee.dk",
+            "phone": "70 12 20 95",
+            "geoblock": "Syd- og Vestjylland",
+            "latitude": 56.1356607,
+            "longitude": 8.9995791,
+            "onlineStreetViewLink": "https://goo.gl/maps/73GL7codaAHZ4Mg4A",
+            "address1": "Merkurvej 1C",
+            "address2": "st. 70",
+            "city": "Herning",
+            "postal": "7400",
+            "irisServiceId": 505145,
+            "irisLocationId": 4129,
+            "openingHours": {
+                "SATURDAY": {
+                    "id": 216,
+                    "weekday": "SATURDAY",
+                    "openTime": "10:00",
+                    "closeTime": "16:00",
+                    "closed": false
+                },
+                "THURSDAY": {
+                    "id": 214,
+                    "weekday": "THURSDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "FRIDAY": {
+                    "id": 215,
+                    "weekday": "FRIDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "WEDNESDAY": {
+                    "id": 213,
+                    "weekday": "WEDNESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "TUESDAY": {
+                    "id": 212,
+                    "weekday": "TUESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "MONDAY": {
+                    "id": 211,
+                    "weekday": "MONDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "SUNDAY": {
+                    "id": 217,
+                    "weekday": "SUNDAY",
+                    "openTime": "11:00",
+                    "closeTime": "16:00",
+                    "closed": false
+                }
+            },
+            "nonStandardOpeningHours": []
+        },
+        {
+            "aoId": 7949,
+            "name": "YouSee Horsens",
+            "description": "I YouSee Horsens tilbyder vi tv, bredbånd og telefoni i et univers af underholdning fra YouSee. Og vi hjælper dig selvfølgelig med at finde den perfekte løsning til netop dit behov.<br /><br />Vores udvalg af mobiltelefoner og de nyeste smartphones er stort - og vi har produkter i alle prisklasser. Vi tilbyder også tablets, iPads og en masse tilbehør.<br /><br />Du er altid velkommen i vores butik, så du kan prøve produkterne live. Vi vil gerne hjælpe dig med dit nye køb - fx kan vi opsætte din nye mobil, så du kan komme i gang i en fart.<br /><br />Vi glæder os til at se dig i butikken. YouSee Horsens ligger midt på Søndergade i byens centrum over for det gamle Rådhus og ved siden af Guldsmed Gram. Er du i bil, kan du parkere 1 time gratis på Levysgade 8. Bus- og togstationen ligger ca. 500 meter fra butikken.",
+            "email": "horsens@yousee.dk",
+            "phone": "70 12 00 22",
+            "geoblock": "Østjylland",
+            "latitude": 55.862049,
+            "longitude": 9.848354,
+            "onlineStreetViewLink": "https://goo.gl/maps/ys6Zsmu8YYff9twT8",
+            "address1": "Søndergade 25",
+            "address2": "",
+            "city": "Horsens",
+            "postal": "8700",
+            "irisServiceId": 505155,
+            "irisLocationId": 1012,
+            "openingHours": {
+                "SATURDAY": {
+                    "id": 167,
+                    "weekday": "SATURDAY",
+                    "openTime": "10:00",
+                    "closeTime": "14:00",
+                    "closed": false
+                },
+                "THURSDAY": {
+                    "id": 165,
+                    "weekday": "THURSDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "FRIDAY": {
+                    "id": 166,
+                    "weekday": "FRIDAY",
+                    "openTime": "10:00",
+                    "closeTime": "18:00",
+                    "closed": false
+                },
+                "WEDNESDAY": {
+                    "id": 164,
+                    "weekday": "WEDNESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "TUESDAY": {
+                    "id": 163,
+                    "weekday": "TUESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "MONDAY": {
+                    "id": 162,
+                    "weekday": "MONDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "SUNDAY": {
+                    "id": 168,
+                    "weekday": "SUNDAY",
+                    "closed": true
+                }
+            },
+            "nonStandardOpeningHours": []
+        },
+        {
+            "aoId": 7950,
+            "name": "YouSee Fredericia",
+            "description": "I YouSee Fredericia tilbyder vi tv, bredbånd og telefoni i et univers af underholdning fra YouSee. Og vi hjælper dig selvfølgelig med at finde den perfekte løsning til netop dit behov.<br /><br />Vi har et bredt sortiment af mobiltelefoner og de nyeste smartphones i alle prislejer. Desuden har vi tablets, iPads og uendeligt meget tilbehør.<br /><br />I alle vores butikker har du mulighed for at prøve vores produkter live. Vi hjælper dig med at komme godt i gang med dine nye køb -<br /> f.eks. opsætter vi gerne for dig, så du kan komme fint fra start.<br /><br />Vi glæder os til at se dig i butikken. YouSee Fredericia ligger i gågaden i byens centrum ved siden af Skoringen. Du kan parkere ved Midtpunktet og ved Fakta - begge steder er der 2 timers gratis parkering. Ved Midtpunktet holder bybussen også, som du kan tage fra Fredericia Banegård. Fra Banegården er der ca. 10 minutters gang til butikken.",
+            "email": "fredericia@yousee.dk",
+            "phone": "70 12 08 12",
+            "geoblock": "Østjylland",
+            "latitude": 55.5672592,
+            "longitude": 9.757114,
+            "onlineStreetViewLink": "https://goo.gl/maps/muC9oXCiVYrNPaR6A",
+            "address1": "Danmarksgade 17 B",
+            "address2": "",
+            "city": "Fredericia",
+            "postal": "7000",
+            "irisServiceId": 11007,
+            "irisLocationId": 2009,
+            "openingHours": {},
+            "nonStandardOpeningHours": []
+        },
+        {
+            "aoId": 7951,
+            "name": "YouSee Haderslev",
+            "description": "I YouSee Haderslev har vi samlet tv, bredbånd og telefoni i et univers af underholdning fra YouSee. Vi er altid klar til at finde den bedste løsning til dit behov.<br /><br />Vi har et stort udvalg af mobiltelefoner og de nyeste smartphones i alle prisklasser. Desuden har vi tablets, iPads og meget spændende ekstraudstyr.<br /><br />I alle vores butikker har du mulighed for at prøve vores produkter live. Vi hjælper dig med at komme godt i gang, og vi opsætter også gerne din nye telefon for dig, så du kan komme fint fra start.<br /><br />Vi glæder os til at se dig i butikken. YouSee Haderslev ligger midt i gågaden i byens centrum. Ankommer du med bus, er der ca. 5 min gang fra stationen ned til hjertet af gågaden, hvor butikken ligger. Kører du i bil, er der mulighed for parkering ved Dammen bag Biblioteket (Bispebroen 3) - herfra er der 200 meter til butikken.",
+            "email": "haderslev@yousee.dk",
+            "phone": "70 12 00 29",
+            "geoblock": "Sønderjylland",
+            "latitude": 55.2501783,
+            "longitude": 9.486192,
+            "onlineStreetViewLink": "https://goo.gl/maps/kT8bLpxFMWK2V6CEA",
+            "address1": "Bispegade 7",
+            "address2": "",
+            "city": "Haderslev",
+            "postal": "6100",
+            "irisServiceId": 505133,
+            "irisLocationId": 17,
+            "openingHours": {
+                "SATURDAY": {
+                    "id": 258,
+                    "weekday": "SATURDAY",
+                    "openTime": "10:00",
+                    "closeTime": "14:00",
+                    "closed": false
+                },
+                "THURSDAY": {
+                    "id": 256,
+                    "weekday": "THURSDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "FRIDAY": {
+                    "id": 257,
+                    "weekday": "FRIDAY",
+                    "openTime": "10:00",
+                    "closeTime": "18:00",
+                    "closed": false
+                },
+                "WEDNESDAY": {
+                    "id": 255,
+                    "weekday": "WEDNESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "TUESDAY": {
+                    "id": 254,
+                    "weekday": "TUESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "MONDAY": {
+                    "id": 253,
+                    "weekday": "MONDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "SUNDAY": {
+                    "id": 259,
+                    "weekday": "SUNDAY",
+                    "closed": true
+                }
+            },
+            "nonStandardOpeningHours": []
+        },
+        {
+            "aoId": 7952,
+            "name": "YouSee Frederikshavn",
+            "description": "I YouSee Frederikshavn har vi samlet tv, bredbånd og telefoni i et univers af underholdning fra YouSee. Vi er altid klar til at finde den bedste løsning til dit behov.<br /><br />Vores udvalg af mobiltelefoner og de nyeste smartphones er stort - og vi har produkter i alle prisklasser. Vi tilbyder også tablets, iPads og en masse tilbehør.<br /><br />Du kan komme ned i vores butik og anvende produkterne live. Vi står klar til at hjælpe dig med at komme godt fra start, så du får mest muligt ud af dit nye køb.<br /><br />Vi glæder os til at se dig i butikken.",
+            "email": "frederikshavn@yousee.dk",
+            "phone": "70 12 25 25",
+            "geoblock": "Nordjylland",
+            "latitude": 57.438603,
+            "longitude": 10.5350625,
+            "onlineStreetViewLink": "https://goo.gl/maps/sHUqiijA3WaEnwPQA",
+            "address1": "Danmarksgade 78",
+            "address2": "",
+            "city": "Frederikshavn",
+            "postal": "9900",
+            "irisServiceId": 505164,
+            "irisLocationId": 1005,
+            "openingHours": {
+                "SATURDAY": {
+                    "id": 251,
+                    "weekday": "SATURDAY",
+                    "openTime": "10:00",
+                    "closeTime": "13:00",
+                    "closed": false
+                },
+                "THURSDAY": {
+                    "id": 249,
+                    "weekday": "THURSDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "FRIDAY": {
+                    "id": 250,
+                    "weekday": "FRIDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "WEDNESDAY": {
+                    "id": 248,
+                    "weekday": "WEDNESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "TUESDAY": {
+                    "id": 247,
+                    "weekday": "TUESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "MONDAY": {
+                    "id": 246,
+                    "weekday": "MONDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "SUNDAY": {
+                    "id": 252,
+                    "weekday": "SUNDAY",
+                    "closed": true
+                }
+            },
+            "nonStandardOpeningHours": []
+        },
+        {
+            "aoId": 7954,
+            "name": "YouSee Vejle",
+            "description": "I YouSee Vejle har vi samlet den bedste kundeservice og de bedste produkter på det bedste netværk - det er YouSee's tre løfter.<br /><br />Du finder mobiltelefoner og smartphones i alle prisklasser. Og vi har også iPads, tablets og tilbehør.<br /><br />Du kan komme ned i vores butik og prøve produkterne live. Vi står klar til at hjælpe dig med at komme godt fra start, så du får mest muligt ud af dit nye køb.<br /><br />Vi glæder os til at se dig i butikken. YouSee Vejle ligger i gågaden Søndergade mellem Change og Asian Wok House og skråt over for Tøj Eksperten. Butikken ligger ca. 5 minutters gang fra banegården og busstationen. Kommer du i bil, kan du parkere på Enghavevej ved OK Tanken.",
+            "email": "vejle117@yousee.dk",
+            "phone": "70 12 01 02",
+            "geoblock": "Østjylland",
+            "latitude": 55.7074089,
+            "longitude": 9.5327384,
+            "onlineStreetViewLink": "https://goo.gl/maps/q59DzJzWT5DEhtjH9",
+            "address1": "Søndergade 8",
+            "address2": "",
+            "city": "Vejle",
+            "postal": "7100",
+            "irisServiceId": 505142,
+            "irisLocationId": 48,
+            "openingHours": {
+                "SATURDAY": {
+                    "id": 174,
+                    "weekday": "SATURDAY",
+                    "openTime": "10:00",
+                    "closeTime": "15:00",
+                    "closed": false
+                },
+                "THURSDAY": {
+                    "id": 172,
+                    "weekday": "THURSDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "FRIDAY": {
+                    "id": 173,
+                    "weekday": "FRIDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "WEDNESDAY": {
+                    "id": 171,
+                    "weekday": "WEDNESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "TUESDAY": {
+                    "id": 170,
+                    "weekday": "TUESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "MONDAY": {
+                    "id": 169,
+                    "weekday": "MONDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "SUNDAY": {
+                    "id": 175,
+                    "weekday": "SUNDAY",
+                    "closed": true
+                }
+            },
+            "nonStandardOpeningHours": []
+        },
+        {
+            "aoId": 7955,
+            "name": "YouSee Silkeborg",
+            "description": "I YouSee Silkeborg tilbyder vi de bedste løsninger inden for tv, bredbånd, mobil, telefoni og mobilt bredbånd. Og vi hjælper dig naturligvis med at finde den perfekte løsning præcis til dit behov.<br /><br />Kom ind og prøv alle vores produkter - vi har markedets nyeste mobiltelefoner og smartphones, tablets, iPads og en masse tilbehør.<br /><br />Vi glæder os til at se dig i butikken. YouSee Silkeborg ligger midt i byen på strøget i Søndergade. Butikken ligger lige ved siden af Kælderslagteren. Der er fine parkeringsforhold på Føtex' parkeringsplads ved Frederiksgade. Der kan også parkeres i Mejerigården over for butikken. Fra togstationen er der 5 minutters gang op igennem strøget til butikken.",
+            "email": "silkeborg@yousee.dk",
+            "phone": "70 12 73 01",
+            "geoblock": "Østjylland",
+            "latitude": 56.1684545,
+            "longitude": 9.5498956,
+            "onlineStreetViewLink": "https://goo.gl/maps/JzDygmuCf1o5jTb5A",
+            "address1": "Søndergade 7A",
+            "address2": "",
+            "city": "Silkeborg",
+            "postal": "8600",
+            "irisServiceId": 505153,
+            "irisLocationId": 1021,
+            "openingHours": {
+                "SATURDAY": {
+                    "id": 181,
+                    "weekday": "SATURDAY",
+                    "openTime": "10:00",
+                    "closeTime": "15:00",
+                    "closed": false
+                },
+                "THURSDAY": {
+                    "id": 179,
+                    "weekday": "THURSDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "FRIDAY": {
+                    "id": 180,
+                    "weekday": "FRIDAY",
+                    "openTime": "10:00",
+                    "closeTime": "18:00",
+                    "closed": false
+                },
+                "WEDNESDAY": {
+                    "id": 178,
+                    "weekday": "WEDNESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "TUESDAY": {
+                    "id": 177,
+                    "weekday": "TUESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "MONDAY": {
+                    "id": 176,
+                    "weekday": "MONDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "SUNDAY": {
+                    "id": 182,
+                    "weekday": "SUNDAY",
+                    "closed": true
+                }
+            },
+            "nonStandardOpeningHours": []
+        },
+        {
+            "aoId": 7959,
+            "name": "YouSee Aabenraa",
+            "description": "I YouSee Aabenraa har vi samlet tv, bredbånd og telefoni i et univers af underholdning fra YouSee. Vi er altid klar til at finde den bedste løsning til dit behov.<br /><br />Vi har et bredt udvalg af mobiltelefoner og de nyeste smartphones i alle prisklasser. Desuden har vi tablets, iPads og uendeligt meget tilbehør.<br /><br />I alle vores butikker har du mulighed for at prøve vores produkter live. Vi hjælper dig med at komme godt i gang med dine nye køb -<br /> f.eks. opsætter vi gerne din telefon, så du kan komme fint fra start.<br /><br />Vi glæder os til at se dig i butikken. YouSee Aabenraa er placeret i gågaden ved siden af H&M og Inspiration i byens centrum. Butikken ligger 5 min. gang fra busstationen. Er du i bil, er der mulighed for at parkere ved Føtex kun 2 min. gang fra butikken.",
+            "email": "aabenraa@yousee.dk",
+            "phone": "70 12 00 11",
+            "geoblock": "Sønderjylland",
+            "latitude": 55.0458292,
+            "longitude": 9.4187213,
+            "onlineStreetViewLink": "https://goo.gl/maps/1sZqEy86QfpDKMjeA",
+            "address1": "Ramsherred 37 A",
+            "address2": "",
+            "city": "Aabenraa",
+            "postal": "6200",
+            "irisServiceId": 505134,
+            "irisLocationId": 20,
+            "openingHours": {
+                "SATURDAY": {
+                    "id": 265,
+                    "weekday": "SATURDAY",
+                    "openTime": "10:00",
+                    "closeTime": "13:00",
+                    "closed": false
+                },
+                "THURSDAY": {
+                    "id": 263,
+                    "weekday": "THURSDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "FRIDAY": {
+                    "id": 264,
+                    "weekday": "FRIDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "WEDNESDAY": {
+                    "id": 262,
+                    "weekday": "WEDNESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "TUESDAY": {
+                    "id": 261,
+                    "weekday": "TUESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "MONDAY": {
+                    "id": 260,
+                    "weekday": "MONDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "SUNDAY": {
+                    "id": 266,
+                    "weekday": "SUNDAY",
+                    "closed": true
+                }
+            },
+            "nonStandardOpeningHours": []
+        },
+        {
+            "aoId": 7962,
+            "name": "YouSee Sønderborg",
+            "description": "I YouSee Sønderborg har vi samlet tv, bredbånd og telefoni i et univers af underholdning fra YouSee. Vi er altid klar til at finde den bedste løsning til dit behov.<br /><br />Vi har mobiltelefoner og smartphones i alle prisniveauer - så du kan finde det, der passer bedst til dig. Vi har også iPads, tablets og masser af tilbehør.<br /><br />Du kan altid prøve vores produkter live i butikken og få hjælp til at komme godt i gang med fx din nye mobil. Vi opsætter den gerne for dig, så du får mest muligt ud af den fra start.<br /><br />Vi glæder os til at se dig i butikken. YouSee Sønderborg ligger i Borgen Shopping, som er Sønderborgs bycenter i hjertet af byen. Vi ligger i stueplan skråt over for Super Best og ved siden af Matas - og centerindgangen fra Kastanie Alle er tættest på butikken. Du kan parkere gratis i 2 timer i centerets parkeringskælder, og rutebilstationen ligger kun 150 meter fra Borgen Shopping. Fra rutebilstationen går du ind på Jernbanegade, som ligger over for stationsbygningen. Du finder indgangen til Borgen på venstre side 50 meter nede af Jernbanegade.",
+            "email": "soenderborg@yousee.dk",
+            "phone": "70 12 00 19",
+            "geoblock": "Sønderjylland",
+            "latitude": 54.90929,
+            "longitude": 9.791544,
+            "onlineStreetViewLink": "https://goo.gl/maps/Y9cojMuobmxhUpYz6",
+            "address1": "Kastanie Alle 3",
+            "address2": "Borgen Shopping",
+            "city": "Sønderborg",
+            "postal": "6400",
+            "irisServiceId": 505136,
+            "irisLocationId": 18,
+            "openingHours": {
+                "SATURDAY": {
+                    "id": 272,
+                    "weekday": "SATURDAY",
+                    "openTime": "10:00",
+                    "closeTime": "16:00",
+                    "closed": false
+                },
+                "THURSDAY": {
+                    "id": 270,
+                    "weekday": "THURSDAY",
+                    "openTime": "10:00",
+                    "closeTime": "18:00",
+                    "closed": false
+                },
+                "FRIDAY": {
+                    "id": 271,
+                    "weekday": "FRIDAY",
+                    "openTime": "10:00",
+                    "closeTime": "18:00",
+                    "closed": false
+                },
+                "WEDNESDAY": {
+                    "id": 269,
+                    "weekday": "WEDNESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "18:00",
+                    "closed": false
+                },
+                "TUESDAY": {
+                    "id": 268,
+                    "weekday": "TUESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "18:00",
+                    "closed": false
+                },
+                "MONDAY": {
+                    "id": 267,
+                    "weekday": "MONDAY",
+                    "openTime": "10:00",
+                    "closeTime": "18:00",
+                    "closed": false
+                },
+                "SUNDAY": {
+                    "id": 273,
+                    "weekday": "SUNDAY",
+                    "openTime": "10:00",
+                    "closeTime": "16:00",
+                    "closed": false
+                }
+            },
+            "nonStandardOpeningHours": []
+        },
+        {
+            "aoId": 7968,
+            "name": "YouSee Rosengårdcentret",
+            "description": "I YouSee Rosengårdcentret tilbyder vi de bedste løsninger indenfor tv, bredbånd, mobil, telefoni og mobilt bredbånd. Og vi hjælper dig selvfølgelig med at finde den perfekte løsning - præcis til dit behov.<br /><br />Vi har et bredt udvalg af mobiltelefoner og de nyeste smartphones i alle prisklasser. Desuden har vi tablets, iPads og uendeligt meget tilbehør.<br /><br />Du har mulighed for at prøve vores produkter live. Vi hjælper dig med at komme godt i gang med dine nye køb - fx opsætter vi gerne din mobiltelefon for dig, så du kan bruge den med det samme.<br /><br />Vi glæder os til at se dig i butikken. YouSee Rosengårdcentret ligger i Danmarks næststørste butikscenter i Odense Syd få minutter fra motorvejen. Der er er over 3000 gratis parkeringspladser ved centret.",
+            "email": "rosengaardscentret@yousee.dk",
+            "phone": "70 12 06 22",
+            "geoblock": "Fyn",
+            "latitude": 55.3837406,
+            "longitude": 10.4264438,
+            "onlineStreetViewLink": "https://goo.gl/maps/yGsa43iv64VZCb4h6",
+            "address1": "Ørbækvej 75",
+            "address2": "Gul Gade - Butik 76",
+            "city": "Odense SØ",
+            "postal": "5220",
+            "irisServiceId": 505130,
+            "irisLocationId": 9228,
+            "openingHours": {
+                "SATURDAY": {
+                    "id": 146,
+                    "weekday": "SATURDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:00",
+                    "closed": false
+                },
+                "THURSDAY": {
+                    "id": 144,
+                    "weekday": "THURSDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "FRIDAY": {
+                    "id": 145,
+                    "weekday": "FRIDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "WEDNESDAY": {
+                    "id": 143,
+                    "weekday": "WEDNESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "TUESDAY": {
+                    "id": 142,
+                    "weekday": "TUESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "MONDAY": {
+                    "id": 141,
+                    "weekday": "MONDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "SUNDAY": {
+                    "id": 147,
+                    "weekday": "SUNDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:00",
+                    "closed": false
+                }
+            },
+            "nonStandardOpeningHours": []
+        },
+        {
+            "aoId": 7969,
+            "name": "YouSee Storcenter Nord",
+            "description": "I YouSee Storcenter Nord tilbyder vi tv, bredbånd og telefoni i et univers af underholdning fra YouSee. Og vi hjælper dig selvfølgelig med at finde den perfekte løsning til netop dit behov.<br /><br />Vi har også et stort udbud af mobiltelefoner og de nyeste smartphones i alle prisklasser. I butikken kan du også købe tablets, iPads og masser af lækkert tilbehør.<br /><br />Du kan altid prøve vores produkter live i butikken og få hjælp til at komme godt i gang med fx din nye smartphone. Vi opsætter den gerne for dig, så du får mest muligt ud af den lige fra start.<br /><br />Vi glæder os til at se dig i butikken. Vi ligger i Storcenter Nord, og butikken er midt i centret lige oven for rulletrapperne og det store legeland samt Ecco.  Kommer du i bil, er der 1000 gratis p-pladser ved centret. Buslinje 2A kører næsten lige til døren - og ikke langt fra hovedindgangen stopper buslinje 5A og 13.",
+            "email": "storcenternord@yousee.dk",
+            "phone": "70 12 62 55",
+            "geoblock": "Østjylland",
+            "latitude": 56.1704616,
+            "longitude": 10.1885809,
+            "onlineStreetViewLink": "https://goo.gl/maps/ZkuhurxH8otdfb1Z8",
+            "address1": "Finlandsgade 17, ST, 177",
+            "address2": " ",
+            "city": "Århus N",
+            "postal": "8200",
+            "irisServiceId": 505151,
+            "irisLocationId": 9625,
+            "openingHours": {
+                "SATURDAY": {
+                    "id": 188,
+                    "weekday": "SATURDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:00",
+                    "closed": false
+                },
+                "THURSDAY": {
+                    "id": 186,
+                    "weekday": "THURSDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "FRIDAY": {
+                    "id": 187,
+                    "weekday": "FRIDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "WEDNESDAY": {
+                    "id": 185,
+                    "weekday": "WEDNESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "TUESDAY": {
+                    "id": 184,
+                    "weekday": "TUESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "MONDAY": {
+                    "id": 183,
+                    "weekday": "MONDAY",
+                    "openTime": "10:00",
+                    "closeTime": "19:00",
+                    "closed": false
+                },
+                "SUNDAY": {
+                    "id": 189,
+                    "weekday": "SUNDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:00",
+                    "closed": false
+                }
+            },
+            "nonStandardOpeningHours": []
+        },
+        {
+            "aoId": 7971,
+            "name": "YouSee Kolding Storcenter",
+            "description": "I YouSee Kolding Storcenter tilbyder vi tv, bredbånd og telefoni i et univers af underholdning fra YouSee. Og vi hjælper dig selvfølgelig med at finde den perfekte løsning til netop dit behov.<br /><br />Du finder mobiltelefoner og smartphones i alle prisklasser. Og vi har også iPads, tablets og tilbehør.<br /><br />Du kan komme ned i vores butik og prøve produkterne live. Vi står klar til at hjælpe dig med at komme godt fra start, så du får mest muligt ud af dit nye køb.<br /><br />Vi glæder os til at se dig i butikken. YouSee Kolding Storcenter ligger i Jyllands største center. Kolding Storcenter har over 120 forskellige butikker og restauranter. Butikken ligger i Blå Strøggaden ved Bilkas indgang. Der er 2800 gratis parkeringspladser og gratis WiFi. Buslinjerne 3, 5 og 7 holder lige foran centret.",
+            "email": "koldingstorcenter@yousee.dk",
+            "phone": "70 12 19 88",
+            "geoblock": "Østjylland",
+            "latitude": 55.5139043,
+            "longitude": 9.4600214,
+            "onlineStreetViewLink": "https://goo.gl/maps/F5TZ2HJZRN7ES4B78",
+            "address1": "Skovvangen 42 A",
+            "address2": "(blå indgang)",
+            "city": "Kolding",
+            "postal": "6000",
+            "irisServiceId": 505132,
+            "irisLocationId": 63,
+            "openingHours": {
+                "SATURDAY": {
+                    "id": 195,
+                    "weekday": "SATURDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:00",
+                    "closed": false
+                },
+                "THURSDAY": {
+                    "id": 193,
+                    "weekday": "THURSDAY",
+                    "openTime": "10:00",
+                    "closeTime": "20:00",
+                    "closed": false
+                },
+                "FRIDAY": {
+                    "id": 194,
+                    "weekday": "FRIDAY",
+                    "openTime": "10:00",
+                    "closeTime": "20:00",
+                    "closed": false
+                },
+                "WEDNESDAY": {
+                    "id": 192,
+                    "weekday": "WEDNESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "20:00",
+                    "closed": false
+                },
+                "TUESDAY": {
+                    "id": 191,
+                    "weekday": "TUESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "20:00",
+                    "closed": false
+                },
+                "MONDAY": {
+                    "id": 190,
+                    "weekday": "MONDAY",
+                    "openTime": "10:00",
+                    "closeTime": "20:00",
+                    "closed": false
+                },
+                "SUNDAY": {
+                    "id": 196,
+                    "weekday": "SUNDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:00",
+                    "closed": false
+                }
+            },
+            "nonStandardOpeningHours": []
+        }
+    ]
+}

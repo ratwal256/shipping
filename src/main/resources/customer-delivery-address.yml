@@ -1,0 +1,68 @@
+databaseChangeLog:
+  - changeSet:
+      id: customer-delivery-address-table-initial
+      author: mohsin
+      preConditions:
+        onFail: MARK_RAN
+        onError: HALT
+        not:
+          tableExists:
+            tableName: customer_delivery_address
+
+      changes:
+        - createTable:
+            tableName: customer_delivery_address
+            columns:
+              - column:
+                  name: shipment_reference
+                  type: varchar(255)
+                  constraints:
+                    nullable: false
+                    primaryKey: true
+                    primaryKeyName: pk_customer_delivery_address
+
+              - column:
+                  name: root_reference
+                  type: varchar(255)
+
+              - column:
+                  name: quote_number
+                  type: varchar(255)
+
+              - column:
+                  name: address_line1
+                  type: varchar(255)
+
+              - column:
+                  name: address_line2
+                  type: varchar(255)
+
+              - column:
+                  name: address_line3
+                  type: varchar(255)
+
+              - column:
+                  name: address_line4
+                  type: varchar(255)
+
+              - column:
+                  name: address_line5
+                  type: varchar(255)
+
+        - addForeignKeyConstraint:
+            baseTableName: customer_delivery_address
+            baseColumnNames: shipment_reference
+            referencedTableName: customer_shipment
+            referencedColumnNames: shipment_reference
+            constraintName: fk_cda_customer_shipment
+            onDelete: CASCADE
+            onUpdate: CASCADE
+
+      rollback:
+        - dropForeignKeyConstraint:
+            baseTableName: customer_delivery_address
+            constraintName: fk_cda_customer_shipment
+
+        - dropTable:
+            tableName: customer_delivery_address
+            cascadeConstraints: true

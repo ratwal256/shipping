@@ -1,0 +1,51 @@
+{
+    "trackingId": "6503108693a6bf97831fd2d91b1c3cf6",
+    "result": "SUCCESS",
+    "message": "Item found",
+    "unitDetails": {
+        "itemNumber": "600282",
+        "itemGroup": "RA09",
+        "itemGroupDescription": "Terminaler Apple",
+        "description": "Demo iPhone SE 64GB Black",
+        "ean": "190199502635",
+        "location": "IN_STORE",
+        "assortmentStatus": "END_OF_SALES",
+        "statusType": "PENDING_SHIPMENT",
+        "serialDetail": {
+            "type": "IMEI",
+            "value": "357218607552335"
+        },
+        "stockItemEvents": [
+            {
+                "id": 18177,
+                "storeId": 7878,
+                "event": "ITEM_RECEIVED_FROM_SUPPLIER",
+                "key": "COMMENT",
+                "value": "test",
+                "createdBy": "margr@nuuday.dk",
+                "createdAt": "2023-07-31T15:02:26.973729",
+                "updatedAt": "2023-07-31T15:02:26.973729"
+            },
+            {
+                "id": 18178,
+                "storeId": 7878,
+                "event": "ITEM_MOVED_TO_VISITATION",
+                "key": "COMMENT",
+                "value": "test",
+                "createdBy": "margr@nuuday.dk",
+                "createdAt": "2023-07-31T15:02:26.977434",
+                "updatedAt": "2023-07-31T15:02:26.977434"
+            },
+            {
+                "id": 18179,
+                "storeId": 7878,
+                "event": "OTHER_EVENTS",
+                "key": "COMMENT",
+                "value": "",
+                "createdBy": "margr@nuuday.dk",
+                "createdAt": "2023-07-31T15:12:28.993211",
+                "updatedAt": "2023-07-31T15:12:28.993211"
+            }
+        ]
+    }
+}

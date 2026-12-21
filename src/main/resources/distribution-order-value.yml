@@ -1,0 +1,57 @@
+databaseChangeLog:
+  - changeSet:
+      id: create-distribution-order-value
+      author: mileg
+      changes:
+        - createTable:
+            columns:
+              - column:
+                  autoIncrement: true
+                  constraints:
+                    nullable: false
+                    primaryKey: true
+                    primaryKeyName: distribution_order_value_pkey
+                  name: id
+                  type: BIGINT
+              - column:
+                  constraints:
+                    nullable: false
+                  name: distribution_order_id
+                  type: BIGINT
+              - column:
+                  constraints:
+                    nullable: false
+                  name: store_id
+                  type: integer
+              - column:
+                  constraints:
+                    nullable: false
+                  defaultValueNumeric: '0'
+                  name: quantity
+                  type: BIGINT
+            tableName: distribution_order_value
+
+  - changeSet:
+      id: create-foreign-key
+      author: mileg
+      changes:
+        - addForeignKeyConstraint:
+            baseColumnNames: distribution_order_id
+            baseTableName: distribution_order_value
+            constraintName: fk_distribution_order_value
+            referencedColumnNames: id
+            referencedTableName: distribution_order
+
+  - changeSet:
+      id: create-sequence
+      author: mileg
+      changes:
+        - createSequence:
+            cacheSize: 1
+            cycle: false
+            dataType: bigint
+            incrementBy: 1
+            maxValue: 9223372036854775807
+            minValue: 1
+            sequenceName: distribution_order_value_id_seq
+            startValue: 1

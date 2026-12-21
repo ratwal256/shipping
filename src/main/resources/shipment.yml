@@ -1,0 +1,31 @@
+databaseChangeLog:
+  - changeSet:
+      id: 1665052951284-1
+      author: mileg
+      changes:
+        - createTable:
+            columns:
+              - column:
+                  constraints:
+                    nullable: false
+                    primaryKey: true
+                    primaryKeyName: pk_shipment
+                  name: shipment_reference
+                  type: VARCHAR(36)
+              - column:
+                  name: created_at
+                  type: TIMESTAMP WITHOUT TIME ZONE
+              - column:
+                  name: updated_at
+                  type: TIMESTAMP WITHOUT TIME ZONE
+              - column:
+                  constraints:
+                    nullable: false
+                  name: reference
+                  type: VARCHAR(36)
+              - column:
+                  constraints:
+                    nullable: true
+                  name: callback_url
+                  type: VARCHAR(255)
+            tableName: shipment

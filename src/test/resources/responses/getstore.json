@@ -1,0 +1,82 @@
+{
+    "result": "SUCCESS",
+    "message": "Record found.",
+    "stores": [
+        {
+            "aoId": 7859,
+            "name": "YouSee Lyngby",
+            "description": "I YouSee Lyngby tilbyder vi tv, bredbånd og telefoni i et univers af underholdning fra YouSee. Vi står klar til at hjælpe dig, så du får den bedste løsning til netop dit behov.<br /><br />Du finder mobiltelefoner og smartphones i alle prisklasser. Og vi har iPads, tablets og en masse spændende tilbehør.<br /><br />Du er altid velkommen i vores butik, så du kan prøve produkterne live. Vi vil gerne hjælpe dig med dit nye køb - fx kan vi opsætte din nye smartphone for dig, så du kan komme i gang i en fart.<br /><br />Vi glæder os til at se dig i butikken. YouSee Lyngby ligger på hovedgaden i Lyngby over for Magasin og tæt ved Lyngby Storcenter. Der er ca. 5 minutters gang fra stationen til butikken. Kommer du i bil, kan du parkere i Lyngby Storcenters p-kælder - der er også  parkeringsmuligheder (få pladser) bag butikken på Gasværksvej. Buslinjerne 182, 183, 190, 300s, 330e og 388 stopper lige uden for butikken.",
+            "email": "lyngby@yousee.dk",
+            "phone": "70 12 10 02",
+            "geoblock": "København",
+            "latitude": 55.7709614,
+            "longitude": 12.504816,
+            "onlineStreetViewLink": "https://goo.gl/maps/9ywB7S5SRJJGJhb7A",
+            "address1": "Klampenborgvej 244",
+            "address2": "",
+            "city": "Kongens Lyngby",
+            "postal": "2800",
+            "irisServiceId": 505113,
+            "irisLocationId": 2009,
+            "openingHours": {
+                "SATURDAY": {
+                    "id": 83,
+                    "weekday": "SATURDAY",
+                    "openTime": "10:00",
+                    "closeTime": "16:00",
+                    "closed": false
+                },
+                "THURSDAY": {
+                    "id": 81,
+                    "weekday": "THURSDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "FRIDAY": {
+                    "id": 82,
+                    "weekday": "FRIDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "WEDNESDAY": {
+                    "id": 80,
+                    "weekday": "WEDNESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "TUESDAY": {
+                    "id": 79,
+                    "weekday": "TUESDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "MONDAY": {
+                    "id": 78,
+                    "weekday": "MONDAY",
+                    "openTime": "10:00",
+                    "closeTime": "17:30",
+                    "closed": false
+                },
+                "SUNDAY": {
+                    "id": 84,
+                    "weekday": "SUNDAY",
+                    "closed": true
+                }
+            },
+            "nonStandardOpeningHours": [
+                {
+                    "id": 27,
+                    "name": "test",
+                    "date": "2023-10-04",
+                    "openTime": "12:00",
+                    "closeTime": "14:00",
+                    "closed": false
+                }
+            ]
+        }
+    ]
+}

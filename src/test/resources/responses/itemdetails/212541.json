@@ -1,0 +1,47 @@
+{
+    "trackingId": "65087201383fa3e1bb2015a60fe136f5",
+    "result": "SUCCESS",
+    "message": "Item found",
+    "unitDetails": {
+        "itemNumber": "349439",
+        "itemGroup": "AM35",
+        "itemGroupDescription": "Modem  og tilbehør",
+        "description": "Airties YouSee WiFi Extender Dual 4930D",
+        "ean": "570724102009",
+        "location": "IN_STORE",
+        "assortmentStatus": "ASSORTMENT",
+        "statusType": "PENDING_SHIPMENT",
+        "stockItemEvents": [
+            {
+                "id": 18153,
+                "storeId": 7878,
+                "event": "MANUAL_CHANGE_EVENT",
+                "key": "COMMENT",
+                "value": "SCOOP",
+                "createdBy": "margr@nuuday.dk",
+                "createdAt": "2023-07-26T23:40:12.060544",
+                "updatedAt": "2023-07-26T23:40:12.060544"
+            },
+            {
+                "id": 18154,
+                "storeId": 7878,
+                "event": "ITEM_MOVED_TO_VISITATION",
+                "key": "COMMENT",
+                "value": "SCOOP",
+                "createdBy": "margr@nuuday.dk",
+                "createdAt": "2023-07-26T23:40:12.064255",
+                "updatedAt": "2023-07-26T23:40:12.064255"
+            },
+            {
+                "id": 18187,
+                "storeId": 7878,
+                "event": "OTHER_EVENTS",
+                "key": "COMMENT",
+                "value": "",
+                "createdBy": "margr@nuuday.dk",
+                "createdAt": "2023-08-01T10:30:08.932465",
+                "updatedAt": "2023-08-01T10:30:08.932465"
+            }
+        ]
+    }
+}

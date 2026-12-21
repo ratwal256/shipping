@@ -1,0 +1,171 @@
+{
+    "trackingId": "652d1d9b940ac5f9b1df300c96dc4a88",
+    "result": "SUCCESS",
+    "message": "Local store items found",
+    "storeItems": {
+        "SELLABLE": [
+            {
+                "stockItemId": 189779,
+                "storeId": 7859,
+                "itemNumber": "600631",
+                "location": "IN_STORE",
+                "status": "SELLABLE",
+                "items": [
+                    {
+                        "type": "IMEI",
+                        "value": "353005116350952"
+                    }
+                ]
+            },
+            {
+                "stockItemId": 189782,
+                "storeId": 7859,
+                "itemNumber": "600631",
+                "location": "IN_STORE",
+                "status": "SELLABLE",
+                "items": [
+                    {
+                        "type": "IMEI",
+                        "value": "350404163114226"
+                    }
+                ]
+            },
+            {
+                "stockItemId": 189803,
+                "storeId": 7952,
+                "itemNumber": "600631",
+                "location": "IN_STORE",
+                "status": "SELLABLE",
+                "items": [
+                    {
+                        "type": "IMEI",
+                        "value": "445816138758877"
+                    }
+                ]
+            },
+            {
+                "stockItemId": 194881,
+                "storeId": 7878,
+                "itemNumber": "600631",
+                "location": "IN_STORE",
+                "status": "SELLABLE",
+                "items": [
+                    {
+                        "type": "IMEI",
+                        "value": "352986116115619"
+                    }
+                ]
+            },
+            {
+                "stockItemId": 194882,
+                "storeId": 7878,
+                "itemNumber": "600631",
+                "location": "IN_STORE",
+                "status": "SELLABLE",
+                "items": [
+                    {
+                        "type": "IMEI",
+                        "value": "352986116116619"
+                    }
+                ]
+            },
+            {
+                "stockItemId": 194887,
+                "storeId": 7878,
+                "itemNumber": "600631",
+                "location": "IN_STORE",
+                "status": "SELLABLE",
+                "items": [
+                    {
+                        "type": "IMEI",
+                        "value": "445571818023567"
+                    }
+                ]
+            },
+            {
+                "stockItemId": 212427,
+                "storeId": 7878,
+                "itemNumber": "600631",
+                "location": "IN_STORE",
+                "status": "SELLABLE",
+                "items": [
+                    {
+                        "type": "IMEI",
+                        "value": "352986116114098"
+                    }
+                ]
+            },
+            {
+                "stockItemId": 212467,
+                "storeId": 7878,
+                "itemNumber": "600631",
+                "location": "IN_STORE",
+                "status": "SELLABLE",
+                "items": [
+                    {
+                        "type": "IMEI",
+                        "value": "352986116100002"
+                    }
+                ]
+            },
+            {
+                "stockItemId": 212468,
+                "storeId": 7878,
+                "itemNumber": "600631",
+                "location": "BACK_ROOM",
+                "status": "SELLABLE",
+                "items": [
+                    {
+                        "type": "IMEI",
+                        "value": "352986116100003"
+                    }
+                ]
+            }
+        ],
+        "VISITATION": [
+            {
+                "stockItemId": 194880,
+                "storeId": 7878,
+                "itemNumber": "600631",
+                "location": "BACK_ROOM",
+                "status": "VISITATION",
+                "items": [
+                    {
+                        "type": "IMEI",
+                        "value": "352986116114619"
+                    }
+                ]
+            }
+        ],
+        "PENDING_SHIPMENT": [
+            {
+                "stockItemId": 194879,
+                "storeId": 7878,
+                "itemNumber": "600631",
+                "location": "BACK_ROOM",
+                "status": "PENDING_SHIPMENT",
+                "items": [
+                    {
+                        "type": "SERIALNO",
+                        "value": "352986116114619"
+                    }
+                ]
+            }
+        ],
+        "BROKEN": [
+            {
+                "stockItemId": 212514,
+                "storeId": 7878,
+                "itemNumber": "600631",
+                "location": "BACK_ROOM",
+                "status": "BROKEN",
+                "items": [
+                    {
+                        "type": "IMEI",
+                        "value": "352986116115600"
+                    }
+                ]
+            }
+        ]
+    }
+}

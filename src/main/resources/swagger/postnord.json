@@ -1,0 +1,464 @@
+{
+    "openapi": "3.0.1",
+    "info": {
+        "description": "SMRBO PostNord Service",
+        "title": "postnord-service",
+        "version": "1.0.0-20231022145909-14"
+    },
+    "servers": [
+        {
+            "url": "https://postnord-service-dev.smrbo.np-nuuazure.dk",
+            "description": "Generated server url"
+        }
+    ],
+    "paths": {
+        "/v1/postnord/shipment/book": {
+            "post": {
+                "operationId": "bookShipment",
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/BookShipmentRequest"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "responses": {
+                    "200": {
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/BookShipmentResponse"
+                                }
+                            }
+                        },
+                        "description": "OK"
+                    }
+                },
+                "security": [
+                    {
+                        "Azure_AD": [
+                            
+                        ],
+                        "bearerAuth": [
+                            
+                        ]
+                    }
+                ],
+                "tags": [
+                    "PostNord"
+                ]
+            }
+        },
+        "/v1/postnord/shipment/{itemId}/cancel": {
+            "delete": {
+                "operationId": "cancelShipment",
+                "parameters": [
+                    {
+                        "in": "path",
+                        "name": "itemId",
+                        "required": true,
+                        "schema": {
+                            "type": "string"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "content": {
+                            "*/*": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/CancelShipmentResponse"
+                                }
+                            }
+                        },
+                        "description": "OK"
+                    }
+                },
+                "security": [
+                    {
+                        "Azure_AD": [
+                            
+                        ],
+                        "bearerAuth": [
+                            
+                        ]
+                    }
+                ],
+                "tags": [
+                    "PostNord"
+                ]
+            }
+        }
+    },
+    "components": {
+        "schemas": {
+            "Address": {
+                "type": "object",
+                "properties": {
+                    "city": {
+                        "type": "string"
+                    },
+                    "countryCode": {
+                        "type": "string"
+                    },
+                    "postalCode": {
+                        "type": "string"
+                    },
+                    "streets": {
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        }
+                    }
+                }
+            },
+            "BookShipmentRequest": {
+                "type": "object",
+                "properties": {
+                    "bookingType": {
+                        "type": "string",
+                        "enum": [
+                            "PICKUP_POINT",
+                            "HOME_DELIVERY",
+                            "RETURN_DROP_OFF",
+                            "ADHOC_PICKUP"
+                        ]
+                    },
+                    "packageItems": {
+                        "$ref": "#/components/schemas/PackageItem"
+                    },
+                    "pickupPoint": {
+                        "$ref": "#/components/schemas/PickupPoint"
+                    },
+                    "receiver": {
+                        "$ref": "#/components/schemas/Receiver"
+                    },
+                    "sender": {
+                        "$ref": "#/components/schemas/Sender"
+                    }
+                }
+            },
+            "BookShipmentResponse": {
+                "required": [
+                    "message",
+                    "postNordBookingResponse",
+                    "result",
+                    "trackingId"
+                ],
+                "type": "object",
+                "properties": {
+                    "message": {
+                        "type": "string",
+                        "description": "A more detailed error message if result is not SUCCESS"
+                    },
+                    "postNordBookingResponse": {
+                        "$ref": "#/components/schemas/PostNordBookingResponse"
+                    },
+                    "result": {
+                        "type": "string",
+                        "description": "If result is INPUT_ERROR or INTERNAL_ERROR the message property will contain details about the error.",
+                        "enum": [
+                            "SUCCESS",
+                            "INPUT_ERROR",
+                            "INTERNAL_ERROR"
+                        ]
+                    },
+                    "trackingId": {
+                        "type": "string",
+                        "description": "Internal tracking id that can be used to identify the request in Grafana"
+                    }
+                }
+            },
+            "BookingResponse": {
+                "type": "object",
+                "properties": {
+                    "bookingId": {
+                        "type": "string"
+                    },
+                    "idInformation": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/IdInformationItem"
+                        }
+                    }
+                }
+            },
+            "CancelShipmentResponse": {
+                "required": [
+                    "message",
+                    "postNordCancelBookingResponse",
+                    "result",
+                    "trackingId"
+                ],
+                "type": "object",
+                "properties": {
+                    "message": {
+                        "type": "string",
+                        "description": "A more detailed error message if result is not SUCCESS"
+                    },
+                    "postNordCancelBookingResponse": {
+                        "$ref": "#/components/schemas/PostNordCancelBookingResponse"
+                    },
+                    "result": {
+                        "type": "string",
+                        "description": "If result is INPUT_ERROR or INTERNAL_ERROR the message property will contain details about the error.",
+                        "enum": [
+                            "SUCCESS",
+                            "INPUT_ERROR",
+                            "INTERNAL_ERROR"
+                        ]
+                    },
+                    "trackingId": {
+                        "type": "string",
+                        "description": "Internal tracking id that can be used to identify the request in Grafana"
+                    }
+                }
+            },
+            "Contact": {
+                "type": "object",
+                "properties": {
+                    "email": {
+                        "type": "string"
+                    },
+                    "name": {
+                        "type": "string"
+                    },
+                    "phoneNumber": {
+                        "type": "string"
+                    }
+                }
+            },
+            "IdInformationItem": {
+                "type": "object",
+                "properties": {
+                    "ids": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/IdsItem"
+                        }
+                    },
+                    "references": {
+                        "$ref": "#/components/schemas/References"
+                    },
+                    "status": {
+                        "type": "string"
+                    },
+                    "urls": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/UrlsItem"
+                        }
+                    }
+                }
+            },
+            "IdsItem": {
+                "type": "object",
+                "properties": {
+                    "idType": {
+                        "type": "string"
+                    },
+                    "value": {
+                        "type": "string"
+                    }
+                }
+            },
+            "Item": {
+                "type": "object",
+                "properties": {
+                    "grossWeight": {
+                        "type": "number",
+                        "format": "float"
+                    },
+                    "itemId": {
+                        "type": "string"
+                    }
+                }
+            },
+            "ItemIdsItem": {
+                "type": "object",
+                "properties": {
+                    "itemIds": {
+                        "type": "string"
+                    },
+                    "status": {
+                        "type": "string"
+                    }
+                }
+            },
+            "LabelPrintoutItem": {
+                "type": "object",
+                "properties": {
+                    "itemIds": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/ItemIdsItem"
+                        }
+                    },
+                    "printout": {
+                        "$ref": "#/components/schemas/Printout"
+                    }
+                }
+            },
+            "PackageItem": {
+                "type": "object",
+                "properties": {
+                    "items": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/Item"
+                        }
+                    }
+                }
+            },
+            "PickupPoint": {
+                "type": "object",
+                "properties": {
+                    "address": {
+                        "$ref": "#/components/schemas/Address"
+                    },
+                    "pickupPointId": {
+                        "type": "string"
+                    },
+                    "pickupPointIdType": {
+                        "type": "string"
+                    },
+                    "pickupPointName": {
+                        "type": "string"
+                    }
+                }
+            },
+            "PostNordBookingResponse": {
+                "type": "object",
+                "properties": {
+                    "bookingResponse": {
+                        "$ref": "#/components/schemas/BookingResponse"
+                    },
+                    "labelPrintout": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/LabelPrintoutItem"
+                        }
+                    }
+                },
+                "description": "The raw response from postNord"
+            },
+            "PostNordCancelBookingResponse": {
+                "type": "object",
+                "properties": {
+                    "bookingId": {
+                        "type": "string"
+                    },
+                    "idInformation": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/IdInformationItem"
+                        }
+                    }
+                },
+                "description": "The raw response from postNord"
+            },
+            "Printout": {
+                "type": "object",
+                "properties": {
+                    "data": {
+                        "type": "string"
+                    },
+                    "dataValue": {
+                        "type": "string"
+                    },
+                    "encoding": {
+                        "type": "string"
+                    },
+                    "labelFormat": {
+                        "type": "string"
+                    },
+                    "type": {
+                        "type": "string"
+                    }
+                }
+            },
+            "Receiver": {
+                "type": "object",
+                "properties": {
+                    "address": {
+                        "$ref": "#/components/schemas/Address"
+                    },
+                    "contact": {
+                        "$ref": "#/components/schemas/Contact"
+                    }
+                }
+            },
+            "References": {
+                "type": "object",
+                "properties": {
+                    "item": {
+                        "type": "array",
+                        "items": {
+                            "type": "object"
+                        }
+                    },
+                    "shipment": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "#/components/schemas/ShipmentItem"
+                        }
+                    }
+                }
+            },
+            "Sender": {
+                "type": "object",
+                "properties": {
+                    "address": {
+                        "$ref": "#/components/schemas/Address"
+                    },
+                    "contact": {
+                        "$ref": "#/components/schemas/Contact"
+                    }
+                }
+            },
+            "ShipmentItem": {
+                "type": "object",
+                "properties": {
+                    "referenceNo": {
+                        "type": "string"
+                    },
+                    "referenceType": {
+                        "type": "string"
+                    }
+                }
+            },
+            "UrlsItem": {
+                "type": "object",
+                "properties": {
+                    "type": {
+                        "type": "string"
+                    },
+                    "url": {
+                        "type": "string"
+                    }
+                }
+            }
+        },
+        "securitySchemes": {
+            "Azure_AD": {
+                "flows": {
+                    "implicit": {
+                        "authorizationUrl": "https://login.microsoftonline.com/e8dcf6e6-3acc-4af9-9cb2-77f688cb688b/oauth2/v2.0/authorize/",
+                        "scopes": {
+                            
+                        }
+                    }
+                },
+                "type": "oauth2"
+            },
+            "bearerAuth": {
+                "bearerFormat": "JWT",
+                "scheme": "bearer",
+                "type": "http"
+            }
+        }
+    }
+}

@@ -1,0 +1,71 @@
+{
+    "trackingId": "65030fd4bac7b43c66f8a4e551d1da59",
+    "result": "SUCCESS",
+    "message": "Item found",
+    "unitDetails": {
+        "itemNumber": "600282",
+        "itemGroup": "RA09",
+        "itemGroupDescription": "Terminaler Apple",
+        "description": "Demo iPhone SE 64GB Black",
+        "ean": "190199502635",
+        "location": "IN_STORE",
+        "assortmentStatus": "END_OF_SALES",
+        "statusType": "PENDING_SHIPMENT",
+        "serialDetail": {
+            "type": "IMEI",
+            "value": "356482100542414"
+        },
+        "stockItemEvents": [
+            {
+                "id": 18197,
+                "storeId": 7878,
+                "event": "OTHER_EVENTS",
+                "key": "COMMENT",
+                "value": "",
+                "createdBy": "margr@nuuday.dk",
+                "createdAt": "2023-08-01T13:46:10.831389",
+                "updatedAt": "2023-08-01T13:46:10.831389"
+            },
+            {
+                "id": 18198,
+                "storeId": 7878,
+                "event": "OTHER_EVENTS",
+                "key": "COMMENT",
+                "value": "sdfsdfsdf",
+                "createdBy": "margr@nuuday.dk",
+                "createdAt": "2023-08-01T13:49:43.995589",
+                "updatedAt": "2023-08-01T13:49:43.995589"
+            },
+            {
+                "id": 18257,
+                "storeId": 7878,
+                "event": "OTHER_EVENTS",
+                "key": "COMMENT",
+                "value": "Test2",
+                "createdBy": "rakb@nuuday.dk",
+                "createdAt": "2023-08-04T14:44:34.244443",
+                "updatedAt": "2023-08-04T14:44:34.244443"
+            },
+            {
+                "id": 18258,
+                "storeId": 7878,
+                "event": "ITEM_MOVED_TO_VISITATION",
+                "key": "COMMENT",
+                "value": "Test2",
+                "createdBy": "rakb@nuuday.dk",
+                "createdAt": "2023-08-04T14:44:34.25204",
+                "updatedAt": "2023-08-04T14:44:34.25204"
+            },
+            {
+                "id": 18259,
+                "storeId": 7878,
+                "event": "OTHER_EVENTS",
+                "key": "COMMENT",
+                "value": "",
+                "createdBy": "margr@nuuday.dk",
+                "createdAt": "2023-08-07T13:40:58.631029",
+                "updatedAt": "2023-08-07T13:40:58.631029"
+            }
+        ]
+    }
+}

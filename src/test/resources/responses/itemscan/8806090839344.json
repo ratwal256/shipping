@@ -1,0 +1,23 @@
+{
+    "trackingId": "6570a417d8300943433334264a40676b",
+    "result": "SUCCESS",
+    "message": "EAN scanned but serial number required to get unit details",
+    "scanResult": "ITEM_FOUND",
+    "itemDetails": {
+        "itemNumber": "600948",
+        "description": "Samsung Galaxy S21 Ultra Smart Clear View Cover, black",
+        "manufacturer": "SAMSUNG ELECTRONICS",
+        "productType": "Accessories",
+        "itemGroup": "AJ26",
+        "itemGroupDescription": "Mobiltilbehør - Tasker",
+        "assortmentStatus": "END_OF_SALES",
+        "itemSerialType": "NONE",
+        "ean": "8806090839344",
+        "ean2": "",
+        "eanOverrides": [],
+        "automaticReplenishment": false,
+        "manualReplenishmentAllowed": false,
+        "costPrice": 0,
+        "currentValue": 0
+    }
+}

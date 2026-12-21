@@ -1,0 +1,47 @@
+databaseChangeLog:
+
+  - changeSet:
+      id: create_store_order_item_shipment_serials_table
+      author: mileg
+      changes:
+        - createTable:
+            tableName: store_order_item_shipment_serials
+            columns:
+              - column:
+                  constraints:
+                    nullable: false
+                  name: store_order_item_shipment_id
+                  type: BIGINT
+              - column:
+                  name: serial_number
+                  type: VARCHAR(40)
+                  constraints:
+                    nullable: false
+            foreignKeys:
+              - foreignKey:
+                  constraintName: fk_store_order_item_shipment_serials_shipment_id
+                  referencedTableName: store_order_item_shipment
+                  referencedColumnNames: id
+                  baseColumnNames: store_order_item_shipment_id
+
+  - changeSet:
+      id: add_index_to_store_order_item_shipment_id
+      author: mileg
+      changes:
+        - createIndex:
+            indexName: idx_store_order_item_shipment_id
+            tableName: store_order_item_shipment_serials
+            columns:
+              - column:
+                  name: store_order_item_shipment_id
+
+  - changeSet:
+      id: add_index_to_store_order_item_serial_number
+      author: mileg
+      changes:
+        - createIndex:
+            indexName: idx_store_order_item_serial_number
+            tableName: store_order_item_shipment_serials
+            columns:
+              - column:
+                  name: serial_number

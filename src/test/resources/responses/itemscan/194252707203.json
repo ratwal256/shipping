@@ -1,0 +1,24 @@
+{
+    "trackingId": "6570a30a9d5482575ffa13c962e5e2ab",
+    "result": "SUCCESS",
+    "message": "EAN scanned but IMEI required to get unit details",
+    "scanResult": "SCAN_IMEI_NO",
+    "itemDetails": {
+        "itemNumber": "601575",
+        "description": "iPhone 13 128GB Midnat",
+        "manufacturer": "APPLE DISTRIBUTION I",
+        "productType": "Terminals",
+        "itemGroup": "RA09",
+        "itemGroupDescription": "Terminaler Apple",
+        "assortmentStatus": "ASSORTMENT",
+        "itemSerialType": "IMEI",
+        "ean": "194252707203",
+        "ean2": "",
+        "eanOverrides": [],
+        "automaticReplenishment": false,
+        "manualReplenishmentAllowed": true,
+        "costPrice": 4177,
+        "currentValue": 1044.25,
+        "availabilityDate": "2024-02-01"
+    }
+}

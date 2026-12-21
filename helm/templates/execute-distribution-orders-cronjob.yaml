@@ -1,0 +1,23 @@
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: execute-distribution-orders
+spec:
+  schedule: "0 12,16,20 * * *"
+  timeZone: "Europe/Copenhagen"
+  concurrencyPolicy: Forbid
+  failedJobsHistoryLimit: 1
+  successfulJobsHistoryLimit: 3
+  jobTemplate:
+    spec:
+      backoffLimit: 3
+      template:
+        spec:
+          containers:
+            - name: execute-distribution-orders
+              image: curlimages/curl:8.3.0
+              args:
+                - /bin/sh
+                - -ec
+                - "curl -X POST  \"http://{{ template "fullname" . }}:8080/v1/jobs/execute-distribution-orders\""
+          restartPolicy: Never

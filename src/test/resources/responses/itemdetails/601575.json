@@ -1,0 +1,23 @@
+{
+    "trackingId": "6572bd886deb0ca39e41a35478b9dd8f",
+    "result": "SUCCESS",
+    "message": "Item found",
+    "itemDetails": {
+        "itemNumber": "601575",
+        "description": "iPhone 13 128GB Midnat",
+        "manufacturer": "APPLE DISTRIBUTION I",
+        "productType": "Terminals",
+        "itemGroup": "RA09",
+        "itemGroupDescription": "Terminaler Apple",
+        "assortmentStatus": "ASSORTMENT",
+        "itemSerialType": "IMEI",
+        "ean": "194252707203",
+        "ean2": "",
+        "eanOverrides": [],
+        "automaticReplenishment": false,
+        "manualReplenishmentAllowed": true,
+        "costPrice": 4177,
+        "currentValue": 1670.8,
+        "availabilityDate": "2023-12-11"
+    }
+}

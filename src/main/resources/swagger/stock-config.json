@@ -1,0 +1,10 @@
+{
+    "dateLibrary": "java8-localdatetime",
+    "serializableModel": true,
+    "library": "resttemplate",
+    "modelPackage": "dk.nuuday.smrbo.model.stock",
+    "apiPackage": "dk.nuuday.smrbo.stock",
+    "invokerPackage": "dk.nuuday.smrbo.stock",
+    "useTags": true,
+    "java8": true
+}

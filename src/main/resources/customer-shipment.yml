@@ -1,0 +1,124 @@
+databaseChangeLog:
+
+  - changeSet:
+      id: rename-shipment-table
+      author: me
+      changes:
+        - renameTable:
+            oldTableName: shipment
+            newTableName: customer_shipment
+
+  - changeSet:
+      id: change-shipment-reference-datatype
+      author: mileg
+      changes:
+        - modifyDataType:
+            columnName: shipment_reference
+            tableName: customer_shipment
+            newDataType: varchar(100)
+  - changeSet:
+      id: new_column_delivery_method
+      author: anly
+      changes:
+        - addColumn:
+            tableName: customer_shipment
+            columns:
+              - column:
+                  name: delivery_method
+                  type: VARCHAR(50)
+
+  - changeSet:
+      id: add_storeId_column
+      author: akh
+      changes:
+        - addColumn:
+            tableName: customer_shipment
+            columns:
+              - column:
+                  name: store_id
+                  type: INTEGER
+
+  - changeSet:
+      id: new_column_customer_name
+      author: mileg
+      changes:
+        - addColumn:
+            tableName: customer_shipment
+            columns:
+              - column:
+                  name: customer_name
+                  type: VARCHAR(255)
+
+  - changeSet:
+      id: new_column_cancelled_at
+      author: mileg
+      changes:
+        - addColumn:
+            tableName: customer_shipment
+            columns:
+              - column:
+                  name: cancelled_at
+                  type: TIMESTAMP WITHOUT TIME ZONE
+
+  - changeSet:
+      id: add_index_to_customer_shipment_reference
+      author: mileg
+      changes:
+        - createIndex:
+            indexName: idx_customer_shipment_reference
+            tableName: customer_shipment
+            columns:
+              - column:
+                  name: reference
+
+  - changeSet:
+      id: new_column_partial_delivery_allowed
+      author: mileg
+      changes:
+        - addColumn:
+            tableName: customer_shipment
+            columns:
+              - column:
+                  name: partial_delivery_allowed
+                  type: boolean
+
+  - changeSet:
+      id: new_column_customer_mobile_number
+      author: mileg
+      changes:
+        - addColumn:
+            tableName: customer_shipment
+            columns:
+              - column:
+                  name: customer_mobile_number
+                  type: VARCHAR(8)
+
+  - changeSet:
+      id: new_column_customer_email
+      author: mileg
+      changes:
+        - addColumn:
+            tableName: customer_shipment
+            columns:
+              - column:
+                  name: customer_email
+                  type: VARCHAR(60)
+
+  - changeSet:
+      id: new-column-added-update
+      author: m104695
+      changes:
+        - addColumn:
+            tableName: customer_shipment
+            columns:
+              name: quote_number
+              type: VARCHAR(100)
+  - changeSet:
+      id: new-column-added-drop-point-id
+      author: m104695
+      changes:
+        - addColumn:
+            tableName: customer_shipment
+            columns:
+              name: drop_point_id
+              type: INTEGER

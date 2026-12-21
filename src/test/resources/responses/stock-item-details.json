@@ -1,0 +1,2319 @@
+{
+    "trackingId": "64baa0e75f71f73e6063bb3b23240589",
+    "result": "SUCCESS",
+    "message": "items found",
+    "inventoryList": [
+        {
+            "itemDetails": {
+                "itemNumber": "602749",
+                "description": "Frost 10",
+                "manufacturer": "",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": ""
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602750",
+                "description": "Frost 11",
+                "manufacturer": "",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": ""
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602751",
+                "description": "Frost 12",
+                "manufacturer": "",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": ""
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602752",
+                "description": "Frost 13",
+                "manufacturer": "",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": ""
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602753",
+                "description": "Frost 14",
+                "manufacturer": "",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": ""
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602754",
+                "description": "Frost 15",
+                "manufacturer": "",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": ""
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602755",
+                "description": "Frost 16",
+                "manufacturer": "",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": ""
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602756",
+                "description": "Frost 17",
+                "manufacturer": "",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": ""
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602757",
+                "description": "Frost 18",
+                "manufacturer": "",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": ""
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602758",
+                "description": "Frost 19",
+                "manufacturer": "",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": ""
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602759",
+                "description": "Frost 20",
+                "manufacturer": "",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": ""
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602746",
+                "description": "Frost 7",
+                "manufacturer": "",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": ""
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602747",
+                "description": "Frost 8",
+                "manufacturer": "",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": ""
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602748",
+                "description": "Frost 9",
+                "manufacturer": "",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": ""
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "600682",
+                "description": "iPhone 12 128GB Black",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194252031223",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 4904
+            },
+            "inStock": 1,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "600683",
+                "description": "iPhone 12 128GB White",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194252031568",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 4901.69
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "600677",
+                "description": "iPhone 12 64GB Black",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194252029527",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 4540
+            },
+            "inStock": 1,
+            "storeItems": {
+                "7859": {
+                    "SELLABLE": [
+                        {
+                            "storeId": 7859,
+                            "itemNumber": "600677",
+                            "location": "IN_STORE",
+                            "status": "SELLABLE",
+                            "items": [
+                                {
+                                    "type": "IMEI",
+                                    "value": "981416736317109"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "600680",
+                "description": "iPhone 12 64GB Blue",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194252030547",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 4539.89
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "600681",
+                "description": "iPhone 12 64GB Green",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194252030882",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 4535.27
+            },
+            "inStock": 3,
+            "storeItems": {
+                "7859": {
+                    "SELLABLE": [
+                        {
+                            "storeId": 7859,
+                            "itemNumber": "600681",
+                            "location": "IN_STORE",
+                            "status": "SELLABLE",
+                            "items": [
+                                {
+                                    "type": "IMEI",
+                                    "value": "862261988193830"
+                                }
+                            ]
+                        },
+                        {
+                            "storeId": 7859,
+                            "itemNumber": "600681",
+                            "location": "IN_STORE",
+                            "status": "SELLABLE",
+                            "items": [
+                                {
+                                    "type": "IMEI",
+                                    "value": "301506910594474"
+                                }
+                            ]
+                        },
+                        {
+                            "storeId": 7859,
+                            "itemNumber": "600681",
+                            "location": "IN_STORE",
+                            "status": "SELLABLE",
+                            "items": [
+                                {
+                                    "type": "IMEI",
+                                    "value": "332635868561640"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "601196",
+                "description": "iPhone 12 64GB Purple",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194252429983",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 4539.97
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "600679",
+                "description": "iPhone 12 64GB Red",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194252030202",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 4532.75
+            },
+            "inStock": 1,
+            "storeItems": {
+                "7859": {
+                    "SELLABLE": [
+                        {
+                            "storeId": 7859,
+                            "itemNumber": "600679",
+                            "location": "IN_STORE",
+                            "status": "SELLABLE",
+                            "items": [
+                                {
+                                    "type": "IMEI",
+                                    "value": "305917928710653"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "600678",
+                "description": "iPhone 12 64GB White",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194252029862",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 4539.66
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "601579",
+                "description": "iPhone 13 128GB Blå",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194252708286",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 5195
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602029",
+                "description": "iPhone 13 128GB Grøn",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253128939",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 5195
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "601577",
+                "description": "iPhone 13 128GB Lyserød",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194252707746",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 5194.45
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "601575",
+                "description": "iPhone 13 128GB Midnat",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194252707203",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 5195
+            },
+            "inStock": 1,
+            "storeItems": {
+                "7859": {
+                    "SELLABLE": [
+                        {
+                            "storeId": 7859,
+                            "itemNumber": "601575",
+                            "location": "IN_STORE",
+                            "status": "SELLABLE",
+                            "items": [
+                                {
+                                    "type": "IMEI",
+                                    "value": "536918364721072"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "601578",
+                "description": "iPhone 13 128GB Rød",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194252708019",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 5173.68
+            },
+            "inStock": 1,
+            "storeItems": {
+                "7859": {
+                    "SELLABLE": [
+                        {
+                            "storeId": 7859,
+                            "itemNumber": "601578",
+                            "location": "IN_STORE",
+                            "status": "SELLABLE",
+                            "items": [
+                                {
+                                    "type": "IMEI",
+                                    "value": "453808546801497"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "601576",
+                "description": "iPhone 13 128GB Stjerneskær",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194252707470",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 5195
+            },
+            "inStock": 2,
+            "storeItems": {
+                "7859": {
+                    "SELLABLE": [
+                        {
+                            "storeId": 7859,
+                            "itemNumber": "601576",
+                            "location": "IN_STORE",
+                            "status": "SELLABLE",
+                            "items": [
+                                {
+                                    "type": "IMEI",
+                                    "value": "441800781400833"
+                                }
+                            ]
+                        },
+                        {
+                            "storeId": 7859,
+                            "itemNumber": "601576",
+                            "location": "IN_STORE",
+                            "status": "SELLABLE",
+                            "items": [
+                                {
+                                    "type": "IMEI",
+                                    "value": "521071412361645"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "601580",
+                "description": "iPhone 13 256GB Midnat",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194252708552",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 5921.87
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "601581",
+                "description": "iPhone 13 256GB Stjerneskær",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194252708828",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 5913.19
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "601594",
+                "description": "iPhone 13 mini 128GB Blå",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194252690710",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 4540
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602032",
+                "description": "iPhone 13 mini 128GB Grøn",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253121152",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 4540
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "601592",
+                "description": "iPhone 13 mini 128GB Lyserød",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194252690178",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 4540
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "601590",
+                "description": "iPhone 13 mini 128GB Midnat",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194252689639",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 4540
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "601593",
+                "description": "iPhone 13 mini 128GB Rød",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194252690444",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 4539.98
+            },
+            "inStock": 2,
+            "storeItems": {
+                "7859": {
+                    "SELLABLE": [
+                        {
+                            "storeId": 7859,
+                            "itemNumber": "601593",
+                            "location": "IN_STORE",
+                            "status": "SELLABLE",
+                            "items": [
+                                {
+                                    "type": "IMEI",
+                                    "value": "511484243607486"
+                                }
+                            ]
+                        },
+                        {
+                            "storeId": 7859,
+                            "itemNumber": "601593",
+                            "location": "IN_STORE",
+                            "status": "SELLABLE",
+                            "items": [
+                                {
+                                    "type": "IMEI",
+                                    "value": "868240660096812"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "601591",
+                "description": "iPhone 13 mini 128GB Stjerneskær",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194252689905",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 4540
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "601595",
+                "description": "iPhone 13 mini 256GB Midnat",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194252690987",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 5267
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "601596",
+                "description": "iPhone 13 mini 256GB Stjerneskær",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194252691250",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 5259.65
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602156",
+                "description": "iPhone 14 128GB Blå",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253409489",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 5995
+            },
+            "inStock": 1,
+            "storeItems": {
+                "7859": {
+                    "SELLABLE": [
+                        {
+                            "storeId": 7859,
+                            "itemNumber": "602156",
+                            "location": "IN_STORE",
+                            "status": "SELLABLE",
+                            "items": [
+                                {
+                                    "type": "IMEI",
+                                    "value": "449666015511733"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602198",
+                "description": "iPhone 14 128GB Blue (Demo)",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253407898",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 4496.25
+            },
+            "inStock": 1,
+            "storeItems": {
+                "7859": {
+                    "SELLABLE": [
+                        {
+                            "storeId": 7859,
+                            "itemNumber": "602198",
+                            "location": "IN_STORE",
+                            "status": "SELLABLE",
+                            "items": [
+                                {
+                                    "type": "IMEI",
+                                    "value": "495735434029503"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602154",
+                "description": "iPhone 14 128GB Lilla",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253408826",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 5995
+            },
+            "inStock": 2,
+            "storeItems": {
+                "7859": {
+                    "SELLABLE": [
+                        {
+                            "storeId": 7859,
+                            "itemNumber": "602154",
+                            "location": "IN_STORE",
+                            "status": "SELLABLE",
+                            "items": [
+                                {
+                                    "type": "IMEI",
+                                    "value": "981924840097285"
+                                }
+                            ]
+                        },
+                        {
+                            "storeId": 7859,
+                            "itemNumber": "602154",
+                            "location": "IN_STORE",
+                            "status": "SELLABLE",
+                            "items": [
+                                {
+                                    "type": "IMEI",
+                                    "value": "515518520288589"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602152",
+                "description": "iPhone 14 128GB Midnat",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "imageUrl": "image.url",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "planogram": "a5 - c1",
+                "ean": "194253408161",
+                "preSale": true,
+                "preOrder": "2023-03-13T00:00:00",
+                "estimatedDeliveryDate": "2023-03-13T00:00:00",
+                "preOrderQuantity": 5,
+                "automaticReplenishment": true,
+                "backOrder": true,
+                "manualReplenishmentAllowed": true,
+                "costPrice": 5995,
+                "replacesItemNumber": "602152",
+                "replacedByItemNumber": "602152",
+                "postingInformation": "something"
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602155",
+                "description": "iPhone 14 128GB Rød",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253409151",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 5995
+            },
+            "inStock": 1,
+            "storeItems": {
+                "7859": {
+                    "SELLABLE": [
+                        {
+                            "storeId": 7859,
+                            "itemNumber": "602155",
+                            "location": "IN_STORE",
+                            "status": "SELLABLE",
+                            "items": [
+                                {
+                                    "type": "IMEI",
+                                    "value": "915223165758519"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602153",
+                "description": "iPhone 14 128GB Stjerneskær",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253408499",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 5995
+            },
+            "inStock": 3,
+            "storeItems": {
+                "7859": {
+                    "SELLABLE": [
+                        {
+                            "storeId": 7859,
+                            "itemNumber": "602153",
+                            "location": "IN_STORE",
+                            "status": "SELLABLE",
+                            "items": [
+                                {
+                                    "type": "IMEI",
+                                    "value": "334551262849945"
+                                }
+                            ]
+                        },
+                        {
+                            "storeId": 7859,
+                            "itemNumber": "602153",
+                            "location": "IN_STORE",
+                            "status": "SELLABLE",
+                            "items": [
+                                {
+                                    "type": "IMEI",
+                                    "value": "351843784646091"
+                                }
+                            ]
+                        },
+                        {
+                            "storeId": 7859,
+                            "itemNumber": "602153",
+                            "location": "IN_STORE",
+                            "status": "SELLABLE",
+                            "items": [
+                                {
+                                    "type": "IMEI",
+                                    "value": "535439713648974"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602740",
+                "description": "iPhone 14 128GB Yellow",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253750161",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 5995
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602161",
+                "description": "iPhone 14 256GB Blå",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253411130",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 6722
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602159",
+                "description": "iPhone 14 256GB Lilla",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253410478",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 6722
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602157",
+                "description": "iPhone 14 256GB Midnat",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253409816",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 6722
+            },
+            "inStock": 2,
+            "storeItems": {
+                "7859": {
+                    "SELLABLE": [
+                        {
+                            "storeId": 7859,
+                            "itemNumber": "602157",
+                            "location": "IN_STORE",
+                            "status": "SELLABLE",
+                            "items": [
+                                {
+                                    "type": "IMEI",
+                                    "value": "986502298265748"
+                                }
+                            ]
+                        },
+                        {
+                            "storeId": 7859,
+                            "itemNumber": "602157",
+                            "location": "IN_STORE",
+                            "status": "SELLABLE",
+                            "items": [
+                                {
+                                    "type": "IMEI",
+                                    "value": "534840015688488"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602160",
+                "description": "iPhone 14 256GB Rød",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253410805",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 6722
+            },
+            "inStock": 1,
+            "storeItems": {
+                "7859": {
+                    "SELLABLE": [
+                        {
+                            "storeId": 7859,
+                            "itemNumber": "602160",
+                            "location": "IN_STORE",
+                            "status": "SELLABLE",
+                            "items": [
+                                {
+                                    "type": "IMEI",
+                                    "value": "104372849853682"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602158",
+                "description": "iPhone 14 256GB Stjerneskær",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253410140",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 6722
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602741",
+                "description": "iPhone 14 256GB Yellow",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253750376",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 6722
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602166",
+                "description": "iPhone 14 512GB Blå",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253412786",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 8177
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602164",
+                "description": "iPhone 14 512GB Lilla",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253412120",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 8177
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602162",
+                "description": "iPhone 14 512GB Midnat",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253411468",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 8177
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602165",
+                "description": "iPhone 14 512GB Rød",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253412458",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 8177
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602163",
+                "description": "iPhone 14 512GB Stjerneskær",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253411796",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 8177
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602742",
+                "description": "iPhone 14 512GB Yellow",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253750581",
+                "manualReplenishmentAllowed": true
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602171",
+                "description": "iPhone 14 Plus 128GB Blå",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253374305",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 6722
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602169",
+                "description": "iPhone 14 Plus 128GB Lilla",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253373841",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 6722
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602167",
+                "description": "iPhone 14 Plus 128GB Midnat",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253373384",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 6722
+            },
+            "inStock": 1,
+            "storeItems": {
+                "7859": {
+                    "SELLABLE": [
+                        {
+                            "storeId": 7859,
+                            "itemNumber": "602167",
+                            "location": "IN_STORE",
+                            "status": "SELLABLE",
+                            "items": [
+                                {
+                                    "type": "IMEI",
+                                    "value": "441224738972739"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602201",
+                "description": "iPhone 14 Plus 128GB Purple (Demo)",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253371410",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 5041.5
+            },
+            "inStock": 1,
+            "storeItems": {
+                "7859": {
+                    "SELLABLE": [
+                        {
+                            "storeId": 7859,
+                            "itemNumber": "602201",
+                            "location": "IN_STORE",
+                            "status": "SELLABLE",
+                            "items": [
+                                {
+                                    "type": "IMEI",
+                                    "value": "866569510765156"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602170",
+                "description": "iPhone 14 Plus 128GB Rød",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253374077",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 6722
+            },
+            "inStock": 1,
+            "storeItems": {
+                "7859": {
+                    "SELLABLE": [
+                        {
+                            "storeId": 7859,
+                            "itemNumber": "602170",
+                            "location": "IN_STORE",
+                            "status": "SELLABLE",
+                            "items": [
+                                {
+                                    "type": "IMEI",
+                                    "value": "447371199328481"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602168",
+                "description": "iPhone 14 Plus 128GB Stjerneskær",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253373612",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 6722
+            },
+            "inStock": 2,
+            "storeItems": {
+                "7859": {
+                    "SELLABLE": [
+                        {
+                            "storeId": 7859,
+                            "itemNumber": "602168",
+                            "location": "IN_STORE",
+                            "status": "SELLABLE",
+                            "items": [
+                                {
+                                    "type": "IMEI",
+                                    "value": "546262410891748"
+                                }
+                            ]
+                        },
+                        {
+                            "storeId": 7859,
+                            "itemNumber": "602168",
+                            "location": "IN_STORE",
+                            "status": "SELLABLE",
+                            "items": [
+                                {
+                                    "type": "IMEI",
+                                    "value": "492701782088254"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602743",
+                "description": "iPhone 14 Plus 128GB Yellow",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253748953",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 6722
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602176",
+                "description": "iPhone 14 Plus 256GB Blå",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253375456",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 7449
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602174",
+                "description": "iPhone 14 Plus 256GB Lilla",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253374992",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 7449
+            },
+            "inStock": 1,
+            "storeItems": {
+                "7859": {
+                    "SELLABLE": [
+                        {
+                            "storeId": 7859,
+                            "itemNumber": "602174",
+                            "location": "IN_STORE",
+                            "status": "SELLABLE",
+                            "items": [
+                                {
+                                    "type": "IMEI",
+                                    "value": "499116852698564"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602172",
+                "description": "iPhone 14 Plus 256GB Midnat",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253374534",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 7449
+            },
+            "inStock": 1,
+            "storeItems": {
+                "7859": {
+                    "SELLABLE": [
+                        {
+                            "storeId": 7859,
+                            "itemNumber": "602172",
+                            "location": "IN_STORE",
+                            "status": "SELLABLE",
+                            "items": [
+                                {
+                                    "type": "IMEI",
+                                    "value": "337836900907529"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602175",
+                "description": "iPhone 14 Plus 256GB Rød",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253375227",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 7449
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602173",
+                "description": "iPhone 14 Plus 256GB Stjerneskær",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253374763",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 7449
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602744",
+                "description": "iPhone 14 Plus 256GB Yellow",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253749165",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 7449
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602181",
+                "description": "iPhone 14 Plus 512GB Blå",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253376606",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 8904
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602179",
+                "description": "iPhone 14 Plus 512GB Lilla",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253376149",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 8904
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602177",
+                "description": "iPhone 14 Plus 512GB Midnat",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253375685",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 8904
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602180",
+                "description": "iPhone 14 Plus 512GB Rød",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253376378",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 8904
+            },
+            "inStock": 1,
+            "storeItems": {
+                "7859": {
+                    "SELLABLE": [
+                        {
+                            "storeId": 7859,
+                            "itemNumber": "602180",
+                            "location": "IN_STORE",
+                            "status": "SELLABLE",
+                            "items": [
+                                {
+                                    "type": "IMEI",
+                                    "value": "495863533860378"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602178",
+                "description": "iPhone 14 Plus 512GB Stjerneskær",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253375913",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 8904
+            },
+            "inStock": 1,
+            "storeItems": {
+                "7859": {
+                    "SELLABLE": [
+                        {
+                            "storeId": 7859,
+                            "itemNumber": "602178",
+                            "location": "IN_STORE",
+                            "status": "SELLABLE",
+                            "items": [
+                                {
+                                    "type": "IMEI",
+                                    "value": "991117409913442"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602745",
+                "description": "iPhone 14 Plus 512GB Yellow",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253749370",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 0
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602184",
+                "description": "iPhone 14 Pro 128GB Guld",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253401742",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 7595
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602185",
+                "description": "iPhone 14 Pro 128GB Lilla",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253402077",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 7595
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602183",
+                "description": "iPhone 14 Pro 128GB Sølv",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253401414",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 7595
+            },
+            "inStock": 1,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602182",
+                "description": "iPhone 14 Pro 128GB Sort",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253401087",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 7595
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602199",
+                "description": "iPhone 14 Pro 128GB Space Black (Demo)",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253399735",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 5696.25
+            },
+            "inStock": 1,
+            "storeItems": {
+                "7859": {
+                    "SELLABLE": [
+                        {
+                            "storeId": 7859,
+                            "itemNumber": "602199",
+                            "location": "IN_STORE",
+                            "status": "SELLABLE",
+                            "items": [
+                                {
+                                    "type": "IMEI",
+                                    "value": "993532015444095"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602196",
+                "description": "iPhone 14 Pro 1TB Guld",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253405702",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 11231
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602197",
+                "description": "iPhone 14 Pro 1TB Lilla",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253406037",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 11231
+            },
+            "inStock": 1,
+            "storeItems": {
+                "7859": {
+                    "SELLABLE": [
+                        {
+                            "storeId": 7859,
+                            "itemNumber": "602197",
+                            "location": "IN_STORE",
+                            "status": "SELLABLE",
+                            "items": [
+                                {
+                                    "type": "IMEI",
+                                    "value": "992133880063101"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602195",
+                "description": "iPhone 14 Pro 1TB Sølv",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253405375",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 11231
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602194",
+                "description": "iPhone 14 Pro 1TB Sort",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253405047",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 11231
+            },
+            "inStock": 1,
+            "storeItems": {
+                "7859": {
+                    "SELLABLE": [
+                        {
+                            "storeId": 7859,
+                            "itemNumber": "602194",
+                            "location": "IN_STORE",
+                            "status": "SELLABLE",
+                            "items": [
+                                {
+                                    "type": "IMEI",
+                                    "value": "516894497884588"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602188",
+                "description": "iPhone 14 Pro 256GB Guld",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253403067",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 8322
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602189",
+                "description": "iPhone 14 Pro 256GB Lilla",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253403395",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 8322
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602187",
+                "description": "iPhone 14 Pro 256GB Sølv",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253402732",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 8322
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602186",
+                "description": "iPhone 14 Pro 256GB Sort",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253402404",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 8322
+            },
+            "inStock": 1,
+            "storeItems": {
+                "7859": {
+                    "SELLABLE": [
+                        {
+                            "storeId": 7859,
+                            "itemNumber": "602186",
+                            "location": "IN_STORE",
+                            "status": "SELLABLE",
+                            "items": [
+                                {
+                                    "type": "IMEI",
+                                    "value": "912288322117613"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602192",
+                "description": "iPhone 14 Pro 512GB Guld",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253404385",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 9777
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602193",
+                "description": "iPhone 14 Pro 512GB Lilla",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253404712",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 9777
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602191",
+                "description": "iPhone 14 Pro 512GB Sølv",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253404057",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 9777
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602190",
+                "description": "iPhone 14 Pro 512GB Sort",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253403722",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 9777
+            },
+            "inStock": 2,
+            "storeItems": {
+                "7859": {
+                    "SELLABLE": [
+                        {
+                            "storeId": 7859,
+                            "itemNumber": "602190",
+                            "location": "IN_STORE",
+                            "status": "SELLABLE",
+                            "items": [
+                                {
+                                    "type": "IMEI",
+                                    "value": "548984205486354"
+                                }
+                            ]
+                        },
+                        {
+                            "storeId": 7859,
+                            "itemNumber": "602190",
+                            "location": "IN_STORE",
+                            "status": "SELLABLE",
+                            "items": [
+                                {
+                                    "type": "IMEI",
+                                    "value": "338867600604149"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602200",
+                "description": "iPhone 14 Pro Max 128GB Deep Purple (Demo)",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253378297",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 6241.5
+            },
+            "inStock": 2,
+            "storeItems": {
+                "7859": {
+                    "SELLABLE": [
+                        {
+                            "storeId": 7859,
+                            "itemNumber": "602200",
+                            "location": "IN_STORE",
+                            "status": "SELLABLE",
+                            "items": [
+                                {
+                                    "type": "IMEI",
+                                    "value": "012005794784871"
+                                }
+                            ]
+                        },
+                        {
+                            "storeId": 7859,
+                            "itemNumber": "602200",
+                            "location": "IN_STORE",
+                            "status": "SELLABLE",
+                            "items": [
+                                {
+                                    "type": "IMEI",
+                                    "value": "868000545804727"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602419",
+                "description": "iPhone 14 Pro Max 128GB Guld",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253380313",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 8322
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602420",
+                "description": "iPhone 14 Pro Max 128GB Lilla",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253380542",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 8322
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602418",
+                "description": "iPhone 14 Pro Max 128GB Sølv",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253380085",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 8322
+            },
+            "inStock": 1,
+            "storeItems": {
+                "7859": {
+                    "SELLABLE": [
+                        {
+                            "storeId": 7859,
+                            "itemNumber": "602418",
+                            "location": "IN_STORE",
+                            "status": "SELLABLE",
+                            "items": [
+                                {
+                                    "type": "IMEI",
+                                    "value": "453428134308357"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602417",
+                "description": "iPhone 14 Pro Max 128GB Sort",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253379850",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 8322
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602431",
+                "description": "iPhone 14 Pro Max 1TB Guld",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253383079",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 11958
+            },
+            "inStock": 0,
+            "storeItems": {}
+        },
+        {
+            "itemDetails": {
+                "itemNumber": "602432",
+                "description": "iPhone 14 Pro Max 1TB Lilla",
+                "manufacturer": "APPLE DISTRIBUTION I",
+                "productType": "Terminals",
+                "itemGroup": "RA09",
+                "itemGroupDescription": "Terminaler Apple",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "IMEI",
+                "ean": "194253383307",
+                "manualReplenishmentAllowed": true,
+                "costPrice": 11958
+            },
+            "inStock": 0,
+            "storeItems": {}
+        }
+    ],
+    "pageNumber": 0,
+    "pageSize": 100,
+    "totalNumberOfPages": 2,
+    "totalNumberOfItems": 134,
+    "lastPage": false
+}

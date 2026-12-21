@@ -1,0 +1,62 @@
+{
+    "trackingId": "65086ff7652edcf894d930e88c04987b",
+    "result": "SUCCESS",
+    "message": "items found",
+    "inventoryList": [
+        {
+            "itemDetails": {
+                "itemNumber": "349439",
+                "description": "Airties YouSee WiFi Extender Dual 4930D",
+                "manufacturer": "AIRTIES KABLOSUZ ILE",
+                "productType": "Extenders",
+                "itemGroup": "AM35",
+                "itemGroupDescription": "Modem  og tilbehør",
+                "assortmentStatus": "ASSORTMENT",
+                "itemSerialType": "NONE",
+                "ean": "570724102009",
+                "automaticReplenishment": true,
+                "manualReplenishmentAllowed": true,
+                "costPrice": 274.76,
+                "backOrderAlwaysAllow": true,
+                "backOrderMaxCount": 6,
+                "backOrderFromDate": "2023-08-10"
+            },
+            "inStock": 3,
+            "storeItems": {
+                "7859": {
+                    "PENDING_SHIPMENT": [
+                        {
+                            "stockItemId": 212541,
+                            "storeId": 7859,
+                            "itemNumber": "349439",
+                            "location": "IN_STORE",
+                            "status": "PENDING_SHIPMENT",
+                            "items": []
+                        },
+                        {
+                            "stockItemId": 212562,
+                            "storeId": 7859,
+                            "itemNumber": "349439",
+                            "location": "IN_STORE",
+                            "status": "PENDING_SHIPMENT",
+                            "items": []
+                        },
+                        {
+                            "stockItemId": 212566,
+                            "storeId": 7859,
+                            "itemNumber": "349439",
+                            "location": "IN_STORE",
+                            "status": "PENDING_SHIPMENT",
+                            "items": []
+                        }
+                    ]
+                }
+            }
+        }
+    ],
+    "pageNumber": 0,
+    "pageSize": 100,
+    "totalNumberOfPages": 1,
+    "totalNumberOfItems": 1,
+    "lastPage": true
+}

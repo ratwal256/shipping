@@ -1,0 +1,134 @@
+databaseChangeLog:
+  - changeSet:
+      id: store-order-item-1
+      author: mileg
+      changes:
+        - createTable:
+            columns:
+              - column:
+                  constraints:
+                    nullable: false
+                    primaryKey: true
+                    primaryKeyName: pk_store_order_item
+                  name: reference
+                  type: VARCHAR(36)
+              - column:
+                  constraints:
+                    nullable: false
+                  name: store_order_reference
+                  type: VARCHAR(36)
+              - column:
+                  name: created_at
+                  type: TIMESTAMP WITHOUT TIME ZONE
+              - column:
+                  name: updated_at
+                  type: TIMESTAMP WITHOUT TIME ZONE
+              - column:
+                  constraints:
+                    nullable: false
+                  name: item_number
+                  type: VARCHAR(10)
+              - column:
+                  constraints:
+                    nullable: false
+                  name: quantity
+                  type: INTEGER
+            tableName: store_order_item
+
+  - changeSet:
+      id: store-order-item-2
+      author: mileg
+      changes:
+        - addForeignKeyConstraint:
+            baseColumnNames: store_order_reference
+            baseTableName: store_order_item
+            constraintName: fk_store_order_item_reference
+            referencedColumnNames: reference
+            referencedTableName: store_order
+            validate: true
+
+  - changeSet:
+      id: rename-column-store_order_reference-to-store_order-store_order_item
+      author: mileg
+      changes:
+        - renameColumn:
+            tableName: store_order_item
+            oldColumnName: store_order_reference
+            newColumnName: store_order
+
+  - changeSet:
+      id: add_expected_delivery_date_column
+      author: mileg
+      changes:
+        - addColumn:
+            tableName: store_order_item
+            columns:
+              - column:
+                  name: expected_delivery_date
+                  type: date
+
+  - changeSet:
+      id: add_basket_etails
+      author: mileg
+      changes:
+        - addColumn:
+            tableName: store_order_item
+            columns:
+              - column:
+                  name: created_by
+                  type: VARCHAR(255)
+              - column:
+                  name: quantity_shipped
+                  type: integer
+                  defaultValueNumeric: 0
+                  constraints:
+                    nullable: false
+              - column:
+                  name: manual_quantity
+                  type: integer
+                  defaultValueNumeric: 0
+                  constraints:
+                    nullable: false
+              - column:
+                  name: automatic_quantity
+                  type: integer
+                  defaultValueNumeric: 0
+                  constraints:
+                    nullable: false
+              - column:
+                  name: headquarter_quantity
+                  type: integer
+                  defaultValueNumeric: 0
+                  constraints:
+                    nullable: false
+              - column:
+                  name: description
+                  type: varchar(255)
+                  defaultValue: ''
+                  constraints:
+                    nullable: false
+
+  - changeSet:
+      id: add_status-and-error-column
+      author: mileg
+      changes:
+        - addColumn:
+            tableName: store_order_item
+            columns:
+              - column:
+                  name: status
+                  type: varchar(20)
+                  defaultValue: 'CREATED'
+              - column:
+                  name: error
+                  type: varchar(255)
+
+  - changeSet:
+      id: dropNotNullConstraint
+      author: m104695
+      changes:
+        - dropNotNullConstraint:
+            columnDataType: varchar(255)
+            columnName: description
+            tableName: store_order_item
+            nullable: true

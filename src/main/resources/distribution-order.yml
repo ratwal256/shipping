@@ -1,0 +1,104 @@
+databaseChangeLog:
+
+  - changeSet:
+      id: create-distribution-order
+      author: mileg
+      changes:
+        - createTable:
+            columns:
+              - column:
+                  constraints:
+                    nullable: false
+                    primaryKey: true
+                    primaryKeyName: pk_distribution_order
+                  name: id
+                  type: BIGINT
+              - column:
+                  name: item_number
+                  type: VARCHAR(10)
+                  constraints:
+                    nullable: false
+              - column:
+                  name: item_description
+                  type: VARCHAR(255)
+                  constraints:
+                    nullable: false
+              - column:
+                  name: item_group_id
+                  type: VARCHAR(5)
+                  constraints:
+                    nullable: false
+              - column:
+                  name: quantity
+                  type: INTEGER
+                  constraints:
+                    nullable: false
+              - column:
+                  name: distribution_key_id
+                  type: BIGINT
+                  constraints:
+                    nullable: false
+              - column:
+                  name: status
+                  type: varchar(10)
+                  constraints:
+                    nullable: false
+              - column:
+                  name: requested_delivery_date
+                  type: date
+                  constraints:
+                    nullable: true
+              - column:
+                  name: order_date
+                  type: date
+                  constraints:
+                    nullable: true
+              - column:
+                  name: deduct_sellable_stock
+                  type: boolean
+              - column:
+                  constraints:
+                    nullable: false
+                  name: created_at
+                  type: TIMESTAMP WITHOUT TIME ZONE
+              - column:
+                  constraints:
+                    nullable: false
+                  name: created_by
+                  type: VARCHAR(255)
+              - column:
+                  constraints:
+                    nullable: false
+                  name: updated_at
+                  type: TIMESTAMP WITHOUT TIME ZONE
+              - column:
+                  constraints:
+                    nullable: false
+                  name: updated_by
+                  type: VARCHAR(255)
+            tableName: distribution_order
+
+  - changeSet:
+      id: create-distribution-order-sequence
+      author: mileg
+      changes:
+        - createSequence:
+            cacheSize: 1
+            cycle: false
+            dataType: bigint
+            incrementBy: 1
+            maxValue: 9223372036854775807
+            minValue: 1
+            sequenceName: distribution_order_id_seq
+            startValue: 10000
+
+  - changeSet:
+      id: create-foreign-key
+      author: mileg
+      changes:
+        - addForeignKeyConstraint:
+            baseTableName: distribution_order
+            baseColumnNames: distribution_key_id
+            constraintName: fk_distribution_order_distribution_key
+            referencedTableName: distribution_key
+            referencedColumnNames: id

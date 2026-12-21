@@ -1,0 +1,98 @@
+databaseChangeLog:
+  - changeSet:
+      id: 1665052951284-1
+      author: mileg
+      changes:
+        - createTable:
+            columns:
+              - column:
+                  constraints:
+                    nullable: false
+                    primaryKey: true
+                    primaryKeyName: shipment_pkey
+                  name: reference
+                  type: VARCHAR(36)
+              - column:
+                  constraints:
+                    nullable: false
+                  name: shipment_reference
+                  type: VARCHAR(36)
+              - column:
+                  name: created_at
+                  type: TIMESTAMP WITHOUT TIME ZONE
+              - column:
+                  name: updated_at
+                  type: TIMESTAMP WITHOUT TIME ZONE
+              - column:
+                  constraints:
+                    nullable: false
+                  name: sku
+                  type: VARCHAR(10)
+              - column:
+                  constraints:
+                    nullable: false
+                  name: quantity
+                  type: INTEGER
+              - column:
+                  name: delivery_date
+                  type: DATE
+              - column:
+                  constraints:
+                    nullable: false
+                  name: status
+                  type: VARCHAR(20)
+              - column:
+                  name: track_and_trace
+                  type: VARCHAR(60)
+              - column:
+                  name: shipped_date
+                  type: DATE
+              - column:
+                  name: released_date
+                  type: DATE
+              - column:
+                  name: released_quantity
+                  type: INTEGER
+              - column:
+                  name: remaining_quantity
+                  type: INTEGER
+              - column:
+                  name: error
+                  type: VARCHAR(80)
+            tableName: shipment_item
+
+  - changeSet:
+      id: 1665052951284-2
+      author: mileg
+      changes:
+        - addForeignKeyConstraint:
+            baseColumnNames: shipment_reference
+            baseTableName: shipment_item
+            constraintName: fk_shipment_item_shipment
+            referencedColumnNames: shipment_reference
+            referencedTableName: shipment
+            validate: true
+
+  - changeSet:
+      id: 1665052951284-3
+      author: mileg
+      changes:
+        - addColumn:
+            tableName: shipment_item
+            columns:
+              - column:
+                  name: serial_number
+                  type: VARCHAR(40)
+              - column:
+                  name: shipped_quantity
+                  type: INTEGER
+
+  - changeSet:
+      id: 1665052951284-4
+      author: mileg
+      changes:
+        - renameColumn:
+            columnDataType: VARCHAR(10)
+            newColumnName: item_number
+            oldColumnName: sku
+            tableName: shipment_item

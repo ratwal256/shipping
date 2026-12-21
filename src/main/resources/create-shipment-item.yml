@@ -1,0 +1,57 @@
+databaseChangeLog:
+
+  - changeSet:
+      id: create-shipment-item-sequence
+      author: mileg
+      changes:
+        - createSequence:
+            cacheSize: 1
+            dataType: bigint
+            incrementBy: 1
+            sequenceName: create_shipment_item_id_seq
+            startValue: 1
+
+  - changeSet:
+      id: create_shipment_item_table
+      author: mileg
+      changes:
+        - createTable:
+            tableName: create_shipment_item
+            columns:
+              - column:
+                  constraints:
+                    nullable: false
+                    primaryKey: true
+                    primaryKeyName: create_shipment_item_pk
+                  name: id
+                  type: BIGINT
+              - column:
+                  constraints:
+                    nullable: false
+                  name: create_shipment_id
+                  type: BIGINT
+              - column:
+                  name: item_number
+                  type: VARCHAR(10)
+                  constraints:
+                    nullable: false
+              - column:
+                  name: serial_number
+                  type: VARCHAR(64)
+              - column:
+                  name: created_at
+                  type: TIMESTAMP WITHOUT TIME ZONE
+                  constraints:
+                    nullable: false
+
+  - changeSet:
+      id: create-foreign-key
+      author: mileg
+      changes:
+        - addForeignKeyConstraint:
+            baseTableName: create_shipment_item
+            baseColumnNames: create_shipment_id
+            constraintName: fk_create_shipment_item_create_shipment
+            referencedTableName: create_shipment
+            referencedColumnNames: id
+

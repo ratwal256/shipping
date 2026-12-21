@@ -1,0 +1,39 @@
+databaseChangeLog:
+  - changeSet:
+      id: store-order-1
+      author: mileg
+      changes:
+        - createTable:
+            columns:
+              - column:
+                  constraints:
+                    nullable: false
+                    primaryKey: true
+                    primaryKeyName: pk_store_order
+                  name: reference
+                  type: VARCHAR(36)
+              - column:
+                  constraints:
+                    nullable: false
+                  name: store_id
+                  type: number
+              - column:
+                  name: created_at
+                  type: TIMESTAMP WITHOUT TIME ZONE
+              - column:
+                  name: updated_at
+                  type: TIMESTAMP WITHOUT TIME ZONE
+            tableName: store_order
+
+  - changeSet:
+      id: add_requisition_number_column
+      author: mileg
+      changes:
+        - addColumn:
+            tableName: store_order
+            columns:
+              - column:
+                  name: requisition_number
+                  type: int
+
+

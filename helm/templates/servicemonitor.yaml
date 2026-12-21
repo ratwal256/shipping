@@ -1,0 +1,21 @@
+apiVersion: monitoring.coreos.com/v1
+kind: ServiceMonitor
+metadata:
+    annotations:
+        application_service: "{{ .Values.team.name }}"
+        spoc: "{{ .Values.team.spoc }}"
+    labels:
+        app: {{ template "fullname" . }}
+    name: {{ template "fullname" . }}
+    namespace: {{ .Release.Namespace }}
+spec:
+    endpoints:
+        - interval: 30s
+          path: /actuator/prometheus
+          port: http-management
+    namespaceSelector:
+        matchNames:
+            - {{ .Release.Namespace }}
+    selector:
+        matchLabels:
+            app: {{ template "fullname" . }}

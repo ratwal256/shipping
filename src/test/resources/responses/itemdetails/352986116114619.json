@@ -1,0 +1,33 @@
+{
+    "trackingId": "6503112b42f2b31133de865995adf74d",
+    "result": "SUCCESS",
+    "message": "Item found",
+    "unitDetails": {
+        "itemNumber": "600631",
+        "itemGroup": "RA09",
+        "itemGroupDescription": "Terminaler Apple",
+        "description": "iPhone 12 mini 64GB Red",
+        "ean": "194252013809",
+        "location": "BACK_ROOM",
+        "assortmentStatus": "END_OF_SALES",
+        "statusType": "PENDING_SHIPMENT",
+        "serialDetail": {
+            "type": "SERIALNO",
+            "value": "352986116114619"
+        },
+        "stockItemEvents": [
+            {
+                "id": 336,
+                "storeId": 7878,
+                "event": "OWNED_ITEM_RETURNED_BY_CUSTOMER",
+                "key": "ORDER_ID",
+                "value": "bfa63a1d-e492-4d0b-990a-0aa18eb547c2",
+                "secondaryKey": "REASON",
+                "secondaryValue": "CHANGE_OF_MIND",
+                "createdBy": "system",
+                "createdAt": "2023-05-03T12:32:47.065194",
+                "updatedAt": "2023-05-03T12:32:47.065194"
+            }
+        ]
+    }
+}

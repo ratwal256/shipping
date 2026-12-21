@@ -1,0 +1,130 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  namespace: {{ .Release.Namespace }}
+  name: {{ template "fullname" . }}
+  annotations:
+    application_service: "{{ .Values.team.name }}"
+    spoc: "{{ .Values.team.spoc }}"
+  labels:
+    app: {{ template "fullname" . }}
+    chart: {{ template "chart" . }}
+    version: {{ .Values.image.tag }}
+spec:
+  replicas: {{ .Values.replicaCount }}
+  selector:
+    matchLabels:
+      app: {{ template "fullname" . }}
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxSurge: 1
+      maxUnavailable: 0
+  template:
+    metadata:
+      annotations:
+        application_service: "{{ .Values.team.name }}"
+        spoc: "{{ .Values.team.spoc }}"
+      labels:
+        app: {{ template "fullname" . }}
+        version: {{ .Values.image.tag }}
+        deployment: {{ template "fullname" . }}-{{ .Values.image.tag }}
+        azure.workload.identity/use: "true"
+    spec:
+      serviceAccountName: backendservice
+      securityContext:
+        runAsUser: 101
+      terminationGracePeriodSeconds: 600
+      tolerations:
+      - effect: NoSchedule
+        key: kubernetes.io/arch
+        operator: Equal
+        value: arm64
+      containers:
+        - name: {{ .Chart.Name }}
+          env:
+          - name: NODE_NAME
+            valueFrom:
+              fieldRef:
+                fieldPath: spec.nodeName
+          - name: POD_ID
+            valueFrom:
+              fieldRef:
+                fieldPath: metadata.name
+          - name: TZ
+            value: {{ .Values.timezone }}
+          - name: LOG4J_FORMAT_MSG_NO_LOOKUPS
+            value: "true"
+          - name: JAVA_TOOL_OPTIONS
+            value: >-
+              -XX:+UseContainerSupport
+              -XX:MaxRAMPercentage=75
+              -XX:+UseParallelGC
+              -Dhazelcast.shutdownhook.policy=GRACEFUL
+              -Dhazelcast.graceful.shutdown.max.wait=120
+              -Dspring.application.name={{ .Chart.Name }}
+              {{ required "Spring boot application needs .Values.configserver to be installed!" .Values.configserver | printf "-Dspring.config.import=optional:configserver:%s" }}
+              {{- if not ( empty .Values.profiles) }}
+              {{ printf "-Dspring.profiles.active=%s" .Values.profiles }}
+              {{- end }}
+              {{- if not (empty .Values.java.opts) }}
+              {{.Values.java.opts}}
+              {{- end }}
+          {{- range $name, $value := .Values.env }}
+          {{- if not (empty $value) }}
+          - name: {{ $name | quote }}
+            value: {{ $value | quote }}
+          {{- end }}
+          {{- end }}
+          image: {{ required "No image repository have been set .Values.image.repository!" .Values.image.repository}}{{ template "tag" . }}
+          imagePullPolicy: {{ .Values.image.pullPolicy }}
+          ports:
+            - name: http
+              containerPort: {{ .Values.service.port }}
+              protocol: TCP
+            - name: http-management
+              containerPort: 8081
+              protocol: TCP
+            - name: tcp-hazelcast
+              containerPort: 5701
+              protocol: TCP
+          livenessProbe:
+            initialDelaySeconds: {{ .Values.health.delay }}
+            timeoutSeconds: {{ .Values.health.timeout }}
+            failureThreshold: {{ .Values.health.livenessFailureThreshold }}
+            httpGet:
+              path: {{ .Values.health.endpoint }}/liveness
+              port: http-management
+          readinessProbe:
+            timeoutSeconds: {{ .Values.health.timeout }}
+            failureThreshold: {{ .Values.health.readinessFailureThreshold }}
+            httpGet:
+              path: {{ .Values.health.endpoint }}/readiness
+              port: http-management
+          resources:
+            limits:
+              cpu: {{ .Values.resources.limits.cpu }}
+              memory: {{ .Values.resources.limits.memory }}Mi
+            requests:
+              cpu: {{ .Values.resources.requests.cpu }}
+              memory: {{ .Values.resources.requests.memory }}Mi
+          lifecycle:
+            preStop:
+              exec:
+                command: ["sh", "-c", "sleep 15"]
+          securityContext:
+            allowPrivilegeEscalation: false
+            capabilities:
+              drop:
+                - ALL
+            runAsNonRoot: true
+            seccompProfile:
+              type: RuntimeDefault
+      subdomain: {{ template "fullname" . }}
+      topologySpreadConstraints:
+        - maxSkew: 1
+          topologyKey: kubernetes.io/hostname
+          whenUnsatisfiable: DoNotSchedule
+          labelSelector:
+            matchLabels:
+              app: {{ template "fullname" . }}

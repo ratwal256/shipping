@@ -1,0 +1,18 @@
+{
+    "trackingId": "651402b02522ac7bd6c39d9846c23aec",
+    "result": "SUCCESS",
+    "message": "Item found",
+    "itemDetails": {
+        "itemNumber": "600282",
+        "description": "Demo iPhone SE 64GB Black",
+        "productType": "Terminals",
+        "itemGroup": "RA09",
+        "itemGroupDescription": "Terminaler Apple",
+        "assortmentStatus": "END_OF_SALES",
+        "itemSerialType": "IMEI",
+        "ean": "190199502635",
+        "manualReplenishmentAllowed": true,
+        "costPrice": 2018,
+        "currentValue": 2018
+    }
+}

@@ -1,0 +1,92 @@
+databaseChangeLog:
+  - changeSet:
+      id: shipment_store-1
+      author: m93335
+      changes:
+        - createSequence:
+            cacheSize: 1
+            dataType: bigint
+            incrementBy: 1
+            sequenceName: shipment_address_id_seq
+            startValue: 1
+        - createTable:
+            columns:
+              - column:
+                  constraints:
+                    nullable: false
+                    primaryKey: true
+                    primaryKeyName: shipment_store_pkey
+                  name: id
+                  type: BIGINT
+              - column:
+                  name: ao_id
+                  type: INTEGER
+              - column:
+                  name: name
+                  type: VARCHAR(255)
+              - column:
+                  name: description
+                  type: VARCHAR(255)
+              - column:
+                  name: address_1
+                  type: VARCHAR(255)
+              - column:
+                  name: address_2
+                  type: VARCHAR(255)
+              - column:
+                  name: city
+                  type: VARCHAR(255)
+              - column:
+                  name: postal
+                  type: VARCHAR(255)
+              - column:
+                  name: phone
+                  type: VARCHAR(11)
+              - column:
+                  name: email
+                  type: VARCHAR(255)
+              - column:
+                  name: created_by
+                  type: VARCHAR(255)
+              - column:
+                  name: updated_by
+                  type: VARCHAR(255)
+              - column:
+                  name: created_at
+                  constraints:
+                    nullable: false
+                  type: TIMESTAMP WITHOUT TIME ZONE
+              - column:
+                  name: updated_at
+                  constraints:
+                    nullable: false
+                  type: TIMESTAMP WITHOUT TIME ZONE
+            tableName: shipment_address
+
+  - changeSet:
+      id: add-delivery-note
+      author: mileg
+      changes:
+        - addColumn:
+            tableName: shipment_address
+            columns:
+              - column:
+                  name: delivery_note
+                  type: varchar(25)
+                  defaultValue: 'DEFAULT'
+                  constraints:
+                    nullable: false
+
+  - changeSet:
+      id: add-event
+      author: mileg
+      changes:
+        - addColumn:
+            tableName: shipment_address
+            columns:
+              - column:
+                  name: event
+                  type: varchar(255)
+                  defaultValue: 'ITEM_RETURNED_TO_SUPPLIER'
+                  constraints:
+                    nullable: false

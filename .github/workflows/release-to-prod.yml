@@ -1,0 +1,65 @@
+name: Deploy a release to production
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Version number to release'
+        required: true
+        type: string
+
+env:
+  AKS_NAMESPACE: smrbo-prod
+  AKS_CLIENT_ID: c1b0784f-866d-453e-9815-8e8110773588
+  AKS_TENANT_ID: c95a25de-f20a-4216-bc84-99694442c1b5
+  AKS_SUBSCRIPTION_ID: 0d2951c5-2993-4b44-a56c-b86c6104560b
+  IMAGE_NAME: smrbo-shipping-service
+  APPLICATION_NAME: shipping-service
+
+permissions:
+  contents: read
+  packages: read
+  id-token: write
+
+jobs:
+  deploy:
+
+    runs-on: ubuntu-latest
+    environment: Production
+    steps:
+    - uses: actions/checkout@v4
+
+    - name: Azure registry login
+      uses: docker/login-action@v3
+      with:
+        registry: oneshopregistryprod.azurecr.io
+        username: oneshopregistryprod
+        password: ${{secrets.AZURE_IMAGE_REGISTRY}}
+
+    - name: Get kubelogin
+      run: |
+        curl -LO https://github.com/Azure/kubelogin/releases/download/v0.0.20/kubelogin-linux-amd64.zip
+        sudo unzip -j kubelogin-linux-amd64.zip -d /usr/local/bin
+        rm -f kubelogin-linux-amd64.zip
+        kubelogin --version
+
+    - name: Azure Login
+      uses: azure/login@v1
+      with:
+        client-id: ${{ env.AKS_CLIENT_ID }}
+        tenant-id: ${{ env.AKS_TENANT_ID }}
+        subscription-id: ${{ env.AKS_SUBSCRIPTION_ID }}
+        allow-no-subscriptions: true
+
+    - name: Set KUBECONFIG env variable
+      run: echo "KUBECONFIG=${RUNNER_TEMP}/kubeconfig-$(date +%s)" >> $GITHUB_ENV
+
+    - name: Set AKS cluster context
+      run: |
+          az account show
+          az aks get-credentials --subscription "${{ env.AKS_SUBSCRIPTION_ID }}" --resource-group "managed-aks-prod" --name "managedprod" -f ${KUBECONFIG}
+          kubelogin convert-kubeconfig -l azurecli  # this is required for me because of AAD and Azure RBAC integration
+
+    - name: Helm Deploy Application
+      run: |
+        helm upgrade --install ${{ env.APPLICATION_NAME }} --debug --set configserver="http://configserver:8080" --set replicaCount="2" --set profiles="production" --set subDomain="smrbo" --set domain="nuuazure.dk" --set environment="prod" --set image.tag="${{ inputs.version }}" --namespace=${{env.AKS_NAMESPACE}} --values helm/values.yaml helm

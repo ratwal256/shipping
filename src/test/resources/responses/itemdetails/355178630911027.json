@@ -1,0 +1,51 @@
+{
+    "trackingId": "650312dca16a95263b19ab6f7669f881",
+    "result": "SUCCESS",
+    "message": "Item found",
+    "unitDetails": {
+        "itemNumber": "601580",
+        "itemGroup": "RA09",
+        "itemGroupDescription": "Terminaler Apple",
+        "description": "iPhone 13 256GB Midnat",
+        "ean": "194252708552",
+        "location": "IN_STORE",
+        "assortmentStatus": "ASSORTMENT",
+        "statusType": "PENDING_SHIPMENT",
+        "serialDetail": {
+            "type": "IMEI",
+            "value": "355178630911027"
+        },
+        "stockItemEvents": [
+            {
+                "id": 18287,
+                "storeId": 7878,
+                "event": "OTHER_EVENTS",
+                "key": "COMMENT",
+                "value": "Test Sellable",
+                "createdBy": "rakb@nuuday.dk",
+                "createdAt": "2023-08-09T08:44:44.119532",
+                "updatedAt": "2023-08-09T08:44:44.119532"
+            },
+            {
+                "id": 18288,
+                "storeId": 7878,
+                "event": "ITEM_MOVED_TO_VISITATION",
+                "key": "COMMENT",
+                "value": "Test Sellable",
+                "createdBy": "rakb@nuuday.dk",
+                "createdAt": "2023-08-09T08:44:44.126916",
+                "updatedAt": "2023-08-09T08:44:44.126916"
+            },
+            {
+                "id": 18289,
+                "storeId": 7878,
+                "event": "OTHER_EVENTS",
+                "key": "COMMENT",
+                "value": "",
+                "createdBy": "rakb@nuuday.dk",
+                "createdAt": "2023-08-10T09:10:18.230861",
+                "updatedAt": "2023-08-10T09:10:18.230861"
+            }
+        ]
+    }
+}
