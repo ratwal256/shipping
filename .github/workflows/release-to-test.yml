@@ -58,7 +58,7 @@ jobs:
         kubelogin --version
 
     - name: Azure Login
-      uses: azure/login@v1
+      uses: azure/login@v3
       with:
         client-id: ${{ env.AKS_CLIENT_ID }}
         tenant-id: ${{ env.AKS_TENANT_ID }}
